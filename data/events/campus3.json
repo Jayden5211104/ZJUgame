@@ -1,0 +1,755 @@
+{
+  "category": "campus3",
+  "events": [
+    {
+      "id": "event_campus_041",
+      "title": "实验课的神奇操作",
+      "trigger": { "slots": ["study"], "probability": 0.25 },
+      "location": { "name": "实验楼", "icon": "🧪" },
+      "scene": {
+        "text": "化学实验，你误把试剂倒错，试管变彩虹色...",
+        "tags": ["学术事故", "实验课"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "报告老师，诚实认错",
+          "hint": "坦诚面对",
+          "result": {
+            "text": "老师惊呼"你发明了新反应？"意外获得论文署名机会！",
+            "effects": { "gpa": 12, "network": 8, "happiness": 10 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "偷偷倒水槽，假装无事",
+          "hint": "碰运气",
+          "result": {
+            "text": "未被察觉，无事发生",
+            "effects": { "happiness": 3 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_042",
+      "title": "毕业典礼的鞋跟危机",
+      "trigger": { "slots": ["special"], "probability": 0.15 },
+      "location": { "name": "大礼堂", "icon": "👠" },
+      "scene": {
+        "text": "穿高跟鞋参加典礼，走到红毯中央，鞋跟断了...",
+        "tags": ["大型社死现场", "毕业典礼"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "强装镇定，单脚跳完",
+          "hint": "硬着头皮上",
+          "result": {
+            "text": "姿势魔性被拍成鬼畜视频，但被赞"临危不乱"，校友会好评大增！",
+            "effects": { "network": 20, "happiness": -10 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "直接蹲下，求助工作人员",
+          "hint": "求助",
+          "result": {
+            "text": "避免出丑！工作人员是暗恋对象，解锁"救命恩人"剧情",
+            "effects": { "network": 10, "happiness": 8 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_043",
+      "title": "校友会重逢的打脸时刻",
+      "trigger": { "slots": ["special"], "probability": 0.1 },
+      "location": { "name": "校园", "icon": "🤝" },
+      "scene": {
+        "text": "十年后返校，你西装革履，却撞见当年举报你作弊的班长...",
+        "tags": ["因果律", "校友会"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "假装不认识，快步离开",
+          "hint": "逃避",
+          "result": {
+            "text": "班长冷笑，心情值下降，错过合作机会",
+            "effects": { "happiness": -10, "network": -5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "大方握手，说"当年多亏你让我学会诚信"",
+          "hint": "大度面对",
+          "result": {
+            "text": "班长羞愧！解锁"商业伙伴"羁绊，被旁人称赞大度",
+            "effects": { "network": 15, "happiness": 10, "money": 1000 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_044",
+      "title": "答辩时的设备暴击",
+      "trigger": { "slots": ["study"], "probability": 0.25 },
+      "location": { "name": "教学楼", "icon": "💻" },
+      "scene": {
+        "text": "毕业答辩，PPT突然卡成马赛克，全场寂静...",
+        "tags": ["墨菲定律", "答辩"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "急中生智，即兴演讲",
+          "hint": "临场发挥",
+          "result": {
+            "text": "表现惊艳！评分大增！",
+            "effects": { "gpa": 15, "happiness": 10, "network": 5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "诚实认错，请求重试",
+          "hint": "如实说明",
+          "result": {
+            "text": "恢复成功，无事发生",
+            "effects": { "gpa": 5, "happiness": -3 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_045",
+      "title": "校园歌手大赛的翻车现场",
+      "trigger": { "slots": ["social"], "probability": 0.2 },
+      "location": { "name": "体育馆", "icon": "🎤" },
+      "scene": {
+        "text": "决赛唱《告白气球》，话筒突然没声，你清唱破音...",
+        "tags": ["舞台事故", "歌手大赛"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "尬舞救场，假装设计",
+          "hint": "随机应变",
+          "result": {
+            "text": "成功！观众欢呼！",
+            "effects": { "network": 15, "happiness": 12 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "鞠躬道歉，请求重来",
+          "hint": "诚恳道歉",
+          "result": {
+            "text": "评委宽容，被认出"真性情"，意外涨粉",
+            "effects": { "network": 8, "happiness": 5 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_046",
+      "title": "期末复习的玄学仪式",
+      "trigger": { "slots": ["study"], "probability": 0.25 },
+      "location": { "name": "宿舍", "icon": "🕯️" },
+      "scene": {
+        "text": "期末周，通宵复习高数，室友突然提议"祭拜公式"...",
+        "tags": ["学渣迷信", "期末"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "摆蜡烛水果祭拜微积分",
+          "hint": "玄学加持",
+          "result": {
+            "text": "被宿管发现触发"学术祭祀"警告，但意外获得"神秘学霸附体"buff，次日考试正确率+20%！",
+            "effects": { "gpa": 10, "happiness": 5, "network": -3 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "怒斥室友，科学复习",
+          "hint": "理性复习",
+          "result": {
+            "text": "专注度提升！但室友祭拜后考高分，嫉妒值上升",
+            "effects": { "gpa": 8, "happiness": -5 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_047",
+      "title": "课堂点名的灵魂画手",
+      "trigger": { "slots": ["study"], "probability": 0.3 },
+      "location": { "name": "教学楼", "icon": "✍️" },
+      "scene": {
+        "text": "水课老师点名，你名字太复杂，代答同学画抽象符号...",
+        "tags": ["艺术签名", "点名"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "承认这是你的名字",
+          "hint": "将错就错",
+          "result": {
+            "text": "老师大笑！课堂参与分+5！但被同学做成表情包，永久绑定"灵魂画手"称号",
+            "effects": { "gpa": 5, "network": 8, "happiness": 3 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "否认并当场改名",
+          "hint": "纠正错误",
+          "result": {
+            "text": "老师生气，点名分-3！但新名字被夸"有创意"",
+            "effects": { "gpa": -3, "network": 5 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_048",
+      "title": "论文查重的魔幻时刻",
+      "trigger": { "slots": ["study"], "probability": 0.25 },
+      "location": { "name": "宿舍", "icon": "📄" },
+      "scene": {
+        "text": "提交论文前查重，发现重复率90%，急得抓狂...",
+        "tags": ["学术危机", "查重"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "疯狂替换"的""了"等虚词",
+          "hint": "垂死挣扎",
+          "result": {
+            "text": "重复率降为89%！获得"废话文学大师"成就！但导师吐槽"通篇病句"",
+            "effects": { "gpa": -5, "happiness": -8, "hair": -5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "熬夜重写核心段落",
+          "hint": "认真对待",
+          "result": {
+            "text": "重复率降到15%！导师赞赏！",
+            "effects": { "gpa": 10, "hair": -8, "body": -5 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_049",
+      "title": "社团聚餐的劝酒大戏",
+      "trigger": { "slots": ["social"], "probability": 0.25 },
+      "location": { "name": "餐厅", "icon": "🍺" },
+      "scene": {
+        "text": "社团迎新会，学长疯狂劝酒，你已头晕...",
+        "tags": ["职场初体验", "劝酒"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "表演"醉拳"蒙混过关",
+          "hint": "演技救命",
+          "result": {
+            "text": "成功逗笑全场！人缘大增！",
+            "effects": { "network": 15, "happiness": 8 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "偷偷把酒倒进盆栽",
+          "hint": "偷偷处理",
+          "result": {
+            "text": "未被发现！但盆栽因此枯萎，触发"被诅咒的社团传说"",
+            "effects": { "happiness": 5, "network": -3 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_050",
+      "title": "表白墙社死接力赛",
+      "trigger": { "slots": ["social"], "probability": 0.2 },
+      "location": { "name": "宿舍", "icon": "📱" },
+      "scene": {
+        "text": "帮室友发表白墙求crush微信，手滑发成自己的账号...",
+        "tags": ["互联网灾难", "表白墙"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "立刻注销账号装死",
+          "hint": "亡羊补牢",
+          "result": {
+            "text": "无人察觉，无事发生",
+            "effects": { "happiness": 3 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "反向操作，主动联系crush",
+          "hint": "将错就错",
+          "result": {
+            "text": "crush感动！好感度暴涨！",
+            "effects": { "network": 20, "happiness": 25 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_051",
+      "title": "操场搭讪的意外转折",
+      "trigger": { "slots": ["social"], "probability": 0.2 },
+      "location": { "name": "操场", "icon": "💕" },
+      "scene": {
+        "text": "操场看台，心动crush在看书，你准备搭讪...",
+        "tags": ["校园偶像剧", "搭讪"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "递水并说"你好像我的初恋"",
+          "hint": "土味情话",
+          "result": {
+            "text": "crush脸红！好感度大增！",
+            "effects": { "network": 15, "happiness": 18 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "假装路过，自然打招呼",
+          "hint": "自然一点",
+          "result": {
+            "text": "成功开启话题，解锁"不打不相识"剧情",
+            "effects": { "network": 10, "happiness": 8 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_052",
+      "title": "健身房社牛的自我修养",
+      "trigger": { "slots": ["sports"], "probability": 0.25 },
+      "location": { "name": "体育馆", "icon": "💪" },
+      "scene": {
+        "text": "第一次去健身房，私教热情推销，你囊中羞涩...",
+        "tags": ["韭菜预警", "健身房"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "咬牙买课，立健身flag",
+          "hint": "投资自己",
+          "result": {
+            "text": "坚持锻炼！健康值大增！",
+            "effects": { "body": 20, "money": -2000, "happiness": 8 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "大喊"我练的是中华传统武术！"并表演广播体操",
+          "hint": "社牛出击",
+          "result": {
+            "text": "成功脱身！获得"社牛认证"！",
+            "effects": { "network": 8, "happiness": 10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_053",
+      "title": "通宵开黑的健康危机",
+      "trigger": { "slots": ["life"], "probability": 0.3 },
+      "location": { "name": "宿舍", "icon": "🎮" },
+      "scene": {
+        "text": "LOL晋级赛关键时刻，室友递来第5杯咖啡...",
+        "tags": ["网瘾少年", "通宵"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "干杯！为胜利燃烧生命",
+          "hint": "冲！",
+          "result": {
+            "text": "晋级成功！快乐值爆棚！但突发心悸...",
+            "effects": { "happiness": 20, "body": -25, "hair": -5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "果断睡觉，保命要紧",
+          "hint": "健康第一",
+          "result": {
+            "text": "游戏失败，愤怒值上升！但室友五杀翻盘了",
+            "effects": { "happiness": -8, "body": 10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_054",
+      "title": "减肥计划的魔幻崩盘",
+      "trigger": { "slots": ["food"], "probability": 0.3 },
+      "location": { "name": "堕落街", "icon": "🍖" },
+      "scene": {
+        "text": "立flag减肥第3天，路过堕落街，闻到烧烤香...",
+        "tags": ["吃货本能", "减肥"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "怒买10串，边吃边哭",
+          "hint": "放纵一下",
+          "result": {
+            "text": "快乐值爆棚！但被室友拍下对比照，减肥群公开处刑...",
+            "effects": { "happiness": 15, "body": -8, "network": -5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "忍痛离开，跑步发泄",
+          "hint": "坚持住",
+          "result": {
+            "text": "毅力提升！健康增加！",
+            "effects": { "body": 10, "happiness": 5 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_055",
+      "title": "躺平哲学的终极实践",
+      "trigger": { "slots": ["life"], "probability": 0.35 },
+      "location": { "name": "宿舍", "icon": "🛏️" },
+      "scene": {
+        "text": "早八课，闹钟响第5遍，你选择继续装死...",
+        "tags": ["摆烂达人", "早八"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "用被子裹成木乃伊，假装生病",
+          "hint": "演技派",
+          "result": {
+            "text": "成功逃课！躺平值大增！但被室友揭穿，教授亲自探望...",
+            "effects": { "happiness": 10, "gpa": -8, "network": -5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "直接关机，假装没听见",
+          "hint": "无视一切",
+          "result": {
+            "text": "无事发生，但错过重要通知，触发"补考+重修"套餐",
+            "effects": { "gpa": -10, "happiness": -5 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_056",
+      "title": "拖延症的终极对决",
+      "trigger": { "slots": ["study"], "probability": 0.35 },
+      "location": { "name": "宿舍", "icon": "⏰" },
+      "scene": {
+        "text": "DDL前1小时，论文还剩半页，你瘫在床上...",
+        "tags": ["时间管理大师", "DDL"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "疯狂复制粘贴，糊弄过关",
+          "hint": "垂死挣扎",
+          "result": {
+            "text": "通过了！获得"垃圾制造者"称号！",
+            "effects": { "gpa": -3, "happiness": 5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "破罐破摔，申请延期",
+          "hint": "诚实面对",
+          "result": {
+            "text": "成功延期！同学帮忙补作业",
+            "effects": { "network": 5, "happiness": 3 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_057",
+      "title": "躺平与内卷的史诗对决",
+      "trigger": { "slots": ["life"], "probability": 0.3 },
+      "location": { "name": "宿舍", "icon": "⚔️" },
+      "scene": {
+        "text": "室友卷到凌晨，你瘫在椅子上刷剧，内心纠结...",
+        "tags": ["生存哲学", "内卷"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "怒斥室友："卷王退散！"",
+          "hint": "躺平宣言",
+          "result": {
+            "text": "室友停止了！躺平值大增！但被冷笑"你迟早后悔"",
+            "effects": { "happiness": 15, "network": -5, "gpa": -3 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "默默加入，卷到飞起",
+          "hint": "加入内卷",
+          "result": {
+            "text": "GPA大增！但熬夜爆痘，魅力值下降",
+            "effects": { "gpa": 8, "body": -5, "hair": -5, "happiness": -3 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_058",
+      "title": "约会迟到的魔幻操作",
+      "trigger": { "slots": ["social"], "probability": 0.2 },
+      "location": { "name": "校外", "icon": "💑" },
+      "scene": {
+        "text": "首次约会，堵车严重，眼看迟到1小时...",
+        "tags": ["爱情灾难片", "约会"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "视频通话哭诉，卖惨求原谅",
+          "hint": "真诚道歉",
+          "result": {
+            "text": "crush心软！好感度上升！",
+            "effects": { "network": 10, "happiness": 8 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "谎称"被外星人绑架"",
+          "hint": "脑洞大开",
+          "result": {
+            "text": "crush觉得有趣！触发"脑洞情侣"羁绊",
+            "effects": { "network": 12, "happiness": 15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_059",
+      "title": "恋爱脑的瞬间清醒",
+      "trigger": { "slots": ["social"], "probability": 0.15 },
+      "location": { "name": "宿舍", "icon": "💔" },
+      "scene": {
+        "text": "为crush熬夜做99页PPT表白，室友劝你冷静...",
+        "tags": ["爱情与理智", "表白"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "怒吼："我的爱不需要理智！"",
+          "hint": "勇敢表白",
+          "result": {
+            "text": "成功！解锁"恋爱战神"成就！",
+            "effects": { "network": 20, "happiness": 30, "hair": -10, "body": -8 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "突然害怕，连夜销毁",
+          "hint": "临阵退缩",
+          "result": {
+            "text": "避免社死！但crush次日问起，好感度下降",
+            "effects": { "network": -8, "happiness": -10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_060",
+      "title": "恋爱与学业的终极抉择",
+      "trigger": { "slots": ["social", "study"], "probability": 0.2 },
+      "location": { "name": "宿舍", "icon": "📚💕" },
+      "scene": {
+        "text": "期末考试周，crush求你陪看电影...",
+        "tags": ["人生选择题", "恋爱vs学业"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "怒斥："考完再谈！"",
+          "hint": "学业优先",
+          "result": {
+            "text": "GPA大增！但crush生气，好感度下降",
+            "effects": { "gpa": 10, "network": -10, "happiness": -5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "抛下书本，奔赴爱情",
+          "hint": "爱情优先",
+          "result": {
+            "text": "好感度暴涨！但挂科了...",
+            "effects": { "network": 15, "happiness": 20, "gpa": -15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_061",
+      "title": "情侣吵架的魔幻和解",
+      "trigger": { "slots": ["social"], "probability": 0.2 },
+      "location": { "name": "宿舍楼下", "icon": "🧋" },
+      "scene": {
+        "text": "和crush冷战3天，你决定破冰...",
+        "tags": ["爱情博弈", "和解"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "买奶茶求和，附纸条"我错了"",
+          "hint": "主动认错",
+          "result": {
+            "text": "和解！甜蜜值大增！但被室友看见，全楼围观...",
+            "effects": { "network": 8, "happiness": 15, "money": -18 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "发消息："我们打一架吧！"",
+          "hint": "另辟蹊径",
+          "result": {
+            "text": "打笑了！解锁"欢喜冤家"羁绊",
+            "effects": { "network": 12, "happiness": 18 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_062",
+      "title": "毕业季的分手魔咒",
+      "trigger": { "slots": ["special"], "probability": 0.15 },
+      "location": { "name": "校园", "icon": "💔" },
+      "scene": {
+        "text": "毕业典礼前，crush说"我们可能不适合"...",
+        "tags": ["青春伤痛文学", "分手"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "痛哭挽留，求不要分手",
+          "hint": "努力挽回",
+          "result": {
+            "text": "挽回成功！感情更深！",
+            "effects": { "network": 15, "happiness": 10 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "冷笑："正好，我也腻了。"",
+          "hint": "装酷",
+          "result": {
+            "text": "装酷成功！魅力值上升！但深夜崩溃发13条伤感语录",
+            "effects": { "network": 5, "happiness": -15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_063",
+      "title": "暗恋的终极坦白时刻",
+      "trigger": { "slots": ["special"], "probability": 0.1 },
+      "location": { "name": "大礼堂", "icon": "🚁" },
+      "scene": {
+        "text": "暗恋crush四年，毕业典礼当天，你决定最后冲一次...",
+        "tags": ["青春收尾战", "表白"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "用无人机拉横幅表白",
+          "hint": "豪赌一把",
+          "result": {
+            "text": "成功！全校祝福！",
+            "effects": { "network": 30, "happiness": 50, "money": -500 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "默默递信，转身离开",
+          "hint": "含蓄表达",
+          "result": {
+            "text": "十年后crush回信！解锁"迟来的幸福"隐藏结局",
+            "effects": { "happiness": 20, "network": 10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_064",
+      "title": "恋爱与健康的生死抉择",
+      "trigger": { "slots": ["social"], "probability": 0.2 },
+      "location": { "name": "校外", "icon": "💊" },
+      "scene": {
+        "text": "crush生病，你连夜送药，但自己也感冒中...",
+        "tags": ["爱情牺牲", "送药"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "坚持送药，发烧也不说",
+          "hint": "无私奉献",
+          "result": {
+            "text": "好感度暴涨！但因此高烧住院，crush病床陪护",
+            "effects": { "network": 20, "body": -20, "happiness": 15 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "坦白自己生病，求crush自保",
+          "hint": "诚实相告",
+          "result": {
+            "text": "crush心疼！解锁"双向奔赴"羁绊",
+            "effects": { "network": 15, "happiness": 12 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_065",
+      "title": "毕业恋人的魔幻抉择",
+      "trigger": { "slots": ["special"], "probability": 0.1 },
+      "location": { "name": "机场", "icon": "✈️" },
+      "scene": {
+        "text": "毕业季，crush要去国外，你纠结是否挽留...",
+        "tags": ["命运分叉口", "毕业"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": ""我陪你出国！"",
+          "hint": "追随爱情",
+          "result": {
+            "text": "crush感动！解锁"跨国恋"剧情！",
+            "effects": { "network": 25, "happiness": 30, "money": -3000 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "微笑放手，祝其安好",
+          "hint": "成全对方",
+          "result": {
+            "text": "crush回国！触发"破镜重圆"结局！获得"成长值+100"",
+            "effects": { "happiness": 10, "gpa": 10, "network": 5 }
+          }
+        }
+      ]
+    }
+  ]
+}

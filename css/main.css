@@ -1,0 +1,1210 @@
+/**
+ * ZJU Simulator - Main Stylesheet
+ * 玻璃拟态风格 + GTA 地图风格
+ */
+
+/* ========================================
+   基础重置与变量
+   ======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+:root {
+    /* 主题色 */
+    --color-primary: #00d4ff;
+    --color-secondary: #a855f7;
+    --color-accent: #ff6b6b;
+
+    /* GTA 风格色 */
+    --gta-yellow: #F3FF08;
+    --gta-cyan: #00FFFF;
+
+    /* 状态色 */
+    --color-positive: #2ecc71;
+    --color-negative: #e74c3c;
+
+    /* 背景渐变 */
+    --bg-gradient: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    --gradient-primary: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+
+    /* 玻璃效果 */
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --glass-dark-bg: rgba(0, 0, 0, 0.3);
+    --glass-dark-border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    overflow: hidden;
+    background: var(--bg-gradient);
+    min-height: 100vh;
+}
+
+/* ========================================
+   玻璃拟态组件
+   ======================================== */
+.glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.glass-dark {
+    background: var(--glass-dark-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-dark-border);
+    border-radius: 16px;
+}
+
+/* ========================================
+   顶部状态栏
+   ======================================== */
+#status-bar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    padding: 12px 24px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.stat-icon {
+    font-size: 18px;
+}
+
+.stat-value {
+    font-size: 13px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.stat-bar-mini {
+    width: 45px;
+    height: 5px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.stat-fill-mini {
+    height: 100%;
+    border-radius: 3px;
+    transition: width 0.5s ease;
+}
+
+.stat-fill-mini.hair { background: linear-gradient(90deg, #ff6b6b, #feca57); }
+.stat-fill-mini.body { background: linear-gradient(90deg, #00d4ff, #0099ff); }
+.stat-fill-mini.gpa { background: linear-gradient(90deg, #5f27cd, #a55eea); }
+.stat-fill-mini.happiness { background: linear-gradient(90deg, #00d2d3, #54a0ff); }
+.stat-fill-mini.network { background: linear-gradient(90deg, #ff9ff3, #f368e0); }
+
+/* ========================================
+   开始屏幕
+   ======================================== */
+#start-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--bg-gradient);
+    z-index: 5000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+#start-screen.hidden {
+    display: none;
+}
+
+.game-title {
+    font-size: 56px;
+    font-weight: bold;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary), var(--color-accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 12px;
+}
+
+.game-subtitle {
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 30px;
+}
+
+/* 玩家名字输入框 (yb功能) */
+.player-name-input-container {
+    margin-bottom: 25px;
+}
+
+#player-name-input {
+    padding: 12px 24px;
+    font-size: 18px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 25px;
+    color: #fff;
+    text-align: center;
+    width: 250px;
+    transition: all 0.3s ease;
+}
+
+#player-name-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+#player-name-input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+}
+
+.start-btn {
+    padding: 18px 50px;
+    font-size: 22px;
+    background: var(--gradient-primary);
+    border: none;
+    border-radius: 35px;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 40px rgba(0, 212, 255, 0.3);
+}
+
+.start-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 50px rgba(0, 212, 255, 0.5);
+}
+
+.stats-preview {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.stat-preview-item {
+    text-align: center;
+}
+
+.stat-preview-item .icon {
+    font-size: 26px;
+    margin-bottom: 4px;
+}
+
+.stat-preview-item .name {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* 标题粒子效果 (yb功能) */
+.title-particles {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.particle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: rgba(0, 212, 255, 0.4);
+    border-radius: 50%;
+    animation: floatParticle 8s infinite linear;
+}
+
+@keyframes floatParticle {
+    0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { transform: translateY(-100vh) rotate(720deg); opacity: 0; }
+}
+
+/* ========================================
+   游戏主容器 - 左右分栏布局
+   ======================================== */
+#game-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+}
+
+#game-container.active {
+    display: block;
+}
+
+/* 主布局容器 */
+.main-layout {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 80px 20px 20px 20px;
+    gap: 20px;
+}
+
+/* 左侧主区域 - 事件交互 */
+.main-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+/* 右侧边栏 - 地图和时间 */
+.side-panel {
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex-shrink: 0;
+}
+
+/* ========================================
+   小地图容器
+   ======================================== */
+.mini-map-container {
+    position: relative;
+    height: 280px;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--glass-border);
+}
+
+#mini-map {
+    width: 100%;
+    height: 100%;
+    background: #0a0a12;
+}
+
+/* ========================================
+   时间面板
+   ======================================== */
+.time-panel {
+    padding: 16px;
+    color: #fff;
+    text-align: center;
+}
+
+.time-panel .week-num {
+    font-size: 28px;
+    font-weight: bold;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 4px;
+}
+
+.time-panel .semester {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 16px;
+}
+
+.time-panel .days-row {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.time-panel .day-item {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.time-panel .day-item.completed {
+    background: rgba(46, 204, 113, 0.3);
+    color: var(--color-positive);
+}
+
+.time-panel .day-item.current {
+    background: var(--gradient-primary);
+    color: #fff;
+    transform: scale(1.1);
+    box-shadow: 0 0 12px rgba(0, 212, 255, 0.5);
+}
+
+/* ========================================
+   周开始界面
+   ======================================== */
+#week-start {
+    display: none;
+}
+
+#week-start.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.week-start-card {
+    padding: 40px 60px;
+    text-align: center;
+    color: #fff;
+}
+
+.week-start-title {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.week-start-subtitle {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.6);
+    margin-bottom: 30px;
+}
+
+.week-start-btn {
+    padding: 18px 56px;
+    font-size: 20px;
+    background: var(--gradient-primary);
+    border: none;
+    border-radius: 30px;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.week-start-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 212, 255, 0.4);
+}
+
+/* ========================================
+   执行阶段
+   ======================================== */
+#execution-phase {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+#execution-phase.active {
+    display: flex;
+}
+
+/* 等待提示 */
+.waiting-prompt {
+    text-align: center;
+    color: #fff;
+}
+
+.waiting-prompt .icon {
+    font-size: 64px;
+    margin-bottom: 20px;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.waiting-prompt .text {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+/* ========================================
+   事件卡片
+   ======================================== */
+.event-card-wrapper {
+    display: none;
+    width: 100%;
+    max-width: 560px;
+}
+
+.event-card-wrapper.show {
+    display: block;
+}
+
+.event-card {
+    padding: 28px 32px;
+    color: #fff;
+}
+
+.event-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.event-icon {
+    font-size: 42px;
+}
+
+.event-title {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.event-scene {
+    font-size: 15px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 20px;
+}
+
+.event-tags {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.event-tag {
+    padding: 4px 12px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    font-size: 12px;
+    color: var(--color-primary);
+}
+
+.event-choices {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.choice-btn {
+    width: 100%;
+    padding: 16px 20px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    color: #fff;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.choice-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateX(8px);
+    border-color: var(--color-primary);
+}
+
+.choice-text {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.choice-hint {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* ========================================
+   结果卡片
+   ======================================== */
+.result-card-wrapper {
+    display: none;
+    width: 100%;
+    max-width: 520px;
+}
+
+.result-card-wrapper.show {
+    display: block;
+}
+
+.result-card {
+    padding: 28px 32px;
+    color: #fff;
+    text-align: center;
+}
+
+.result-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.result-title .icon {
+    font-size: 28px;
+}
+
+.result-text {
+    font-size: 16px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 24px;
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    border-left: 3px solid var(--color-secondary);
+    text-align: left;
+}
+
+.result-effects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.effect-item {
+    padding: 10px 18px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    animation: effectPop 0.5s ease-out;
+}
+
+.effect-item.positive {
+    background: rgba(46, 204, 113, 0.2);
+    color: var(--color-positive);
+    border: 1px solid rgba(46, 204, 113, 0.3);
+}
+
+.effect-item.negative {
+    background: rgba(231, 76, 60, 0.2);
+    color: var(--color-negative);
+    border: 1px solid rgba(231, 76, 60, 0.3);
+}
+
+@keyframes effectPop {
+    0% { transform: scale(0); opacity: 0; }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.result-continue-btn {
+    padding: 14px 48px;
+    font-size: 16px;
+    background: var(--gradient-primary);
+    border: none;
+    border-radius: 25px;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.result-continue-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 24px rgba(0, 212, 255, 0.4);
+}
+
+/* ========================================
+   GTA 风格地图标记
+   ======================================== */
+.location-marker {
+    width: 28px;
+    height: 28px;
+    background: var(--gta-yellow);
+    border: 2px solid #000;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 0 12px rgba(243, 255, 8, 0.6), 0 2px 6px rgba(0, 0, 0, 0.5);
+    transition: all 0.2s;
+    z-index: 50;
+    animation: gtaPulse 2s ease-in-out infinite;
+}
+
+.location-marker:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 20px rgba(243, 255, 8, 0.9), 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+@keyframes gtaPulse {
+    0%, 100% { box-shadow: 0 0 12px rgba(243, 255, 8, 0.6), 0 2px 6px rgba(0, 0, 0, 0.5); }
+    50% { box-shadow: 0 0 20px rgba(243, 255, 8, 0.9), 0 2px 8px rgba(0, 0, 0, 0.5); }
+}
+
+.location-marker-wrapper {
+    background: transparent !important;
+    border: none !important;
+}
+
+/* GTA 风格 tooltip */
+.leaflet-tooltip {
+    background: rgba(0, 0, 0, 0.9) !important;
+    color: var(--gta-yellow) !important;
+    border: 1px solid var(--gta-yellow) !important;
+    border-radius: 0 !important;
+    font-weight: bold !important;
+    text-shadow: 0 0 8px rgba(243, 255, 8, 0.5);
+    padding: 4px 10px !important;
+}
+
+.leaflet-tooltip::before {
+    border-top-color: var(--gta-yellow) !important;
+}
+
+/* ========================================
+   周总结
+   ======================================== */
+#week-summary {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 2200;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#week-summary.show {
+    display: flex;
+}
+
+.summary-card {
+    width: 90%;
+    max-width: 480px;
+    padding: 28px;
+    text-align: center;
+    color: #fff;
+}
+
+.summary-title {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.summary-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.summary-stat {
+    padding: 14px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+.summary-stat .icon {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.summary-stat .value {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.summary-stat .change {
+    font-size: 11px;
+    margin-top: 3px;
+}
+
+.summary-stat .change.positive {
+    color: var(--color-positive);
+}
+
+.summary-stat .change.negative {
+    color: var(--color-negative);
+}
+
+.next-week-btn {
+    padding: 14px 40px;
+    font-size: 16px;
+    background: var(--gradient-primary);
+    border: none;
+    border-radius: 25px;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* ========================================
+   游戏结束
+   ======================================== */
+#game-over {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--bg-gradient);
+    z-index: 3000;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#game-over.show {
+    display: flex;
+}
+
+.game-over-icon {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.game-over-title {
+    font-size: 42px;
+    font-weight: bold;
+    color: var(--color-negative);
+    margin-bottom: 12px;
+}
+
+.game-over-subtitle {
+    font-size: 22px;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.game-over-message {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.7);
+    max-width: 380px;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.restart-btn {
+    padding: 14px 40px;
+    font-size: 16px;
+    background: var(--gradient-primary);
+    border: none;
+    border-radius: 25px;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* ========================================
+   胜利
+   ======================================== */
+#victory {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #1a3a1a, #163e16);
+    z-index: 3000;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#victory.show {
+    display: flex;
+}
+
+.victory-icon {
+    font-size: 90px;
+    margin-bottom: 20px;
+}
+
+.victory-title {
+    font-size: 42px;
+    font-weight: bold;
+    color: var(--color-positive);
+    margin-bottom: 12px;
+}
+
+.victory-message {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 400px;
+    text-align: center;
+    margin-bottom: 28px;
+    line-height: 1.5;
+}
+
+/* ========================================
+   浮动数字动画
+   ======================================== */
+.float-number {
+    position: fixed;
+    font-size: 22px;
+    font-weight: bold;
+    pointer-events: none;
+    z-index: 4000;
+    animation: floatUp 1.5s ease-out forwards;
+}
+
+.float-number.positive {
+    color: var(--color-positive);
+}
+
+.float-number.negative {
+    color: var(--color-negative);
+}
+
+@keyframes floatUp {
+    0% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(-50px); }
+}
+
+/* ========================================
+   响应式适配
+   ======================================== */
+@media (max-width: 900px) {
+    .main-layout {
+        flex-direction: column;
+        padding: 80px 15px 15px 15px;
+    }
+
+    .side-panel {
+        width: 100%;
+        flex-direction: row;
+        order: -1;
+    }
+
+    .mini-map-container {
+        height: 180px;
+        flex: 1;
+    }
+
+    .time-panel {
+        flex: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    #status-bar {
+        flex-wrap: wrap;
+        padding: 8px 12px;
+        gap: 10px;
+    }
+
+    .game-title {
+        font-size: 32px;
+    }
+
+    .side-panel {
+        flex-direction: column;
+    }
+
+    .mini-map-container {
+        height: 200px;
+    }
+}
+
+/* ========================================
+   大地图模式
+   ======================================== */
+.map-expanded {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    z-index: 9999 !important;
+    border-radius: 0 !important;
+}
+
+.map-close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 10000;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.map-close-btn:hover {
+    background: rgba(0, 0, 0, 0.9);
+    transform: scale(1.1);
+}
+
+/* 小地图点击提示 */
+#mini-map {
+    cursor: pointer;
+}
+
+#mini-map.map-expanded {
+    cursor: grab;
+}
+
+#mini-map.map-expanded:active {
+    cursor: grabbing;
+}
+
+/* ========================================
+   主题切换器
+   ======================================== */
+.theme-switcher {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    z-index: 9999;
+}
+
+.theme-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 20px;
+    background: var(--glass-bg, rgba(255, 255, 255, 0.15));
+    backdrop-filter: blur(10px);
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--glass-border, rgba(255, 255, 255, 0.1));
+}
+
+.theme-btn:hover {
+    transform: scale(1.05);
+    background: var(--glass-bg-hover, rgba(255, 255, 255, 0.25));
+}
+
+.theme-icon {
+    font-size: 18px;
+}
+
+.theme-name {
+    font-weight: 500;
+}
+
+/* ========================================
+   地图模式切换按钮
+   ======================================== */
+.map-mode-btn {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    z-index: 1000;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    backdrop-filter: blur(4px);
+}
+
+.map-mode-btn:hover {
+    background: rgba(0, 0, 0, 0.8);
+    transform: scale(1.1);
+}
+
+.map-mode-btn .icon {
+    line-height: 1;
+}
+
+/* ========================================
+   地图模式布局
+   ======================================== */
+body.map-mode #game-container {
+    position: relative;
+}
+
+body.map-mode .main-layout {
+    position: relative;
+    z-index: 10;
+    padding: 0;
+    height: calc(100vh - 70px);
+}
+
+/* 地图作为全屏背景 */
+body.map-mode .mini-map-container {
+    position: fixed !important;
+    top: 60px !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100vw !important;
+    height: calc(100vh - 60px) !important;
+    z-index: 1 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+}
+
+body.map-mode #mini-map {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* 主区域隐藏 */
+body.map-mode .main-area {
+    display: none;
+}
+
+/* 右侧边栏变为浮动事件面板 */
+body.map-mode .side-panel {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    width: 380px;
+    max-width: 90vw;
+    z-index: 100;
+    flex-direction: column;
+    gap: 15px;
+    background: transparent;
+}
+
+/* 事件卡片浮动显示 */
+body.map-mode .event-floating-panel {
+    display: block;
+    background: rgba(20, 20, 35, 0.95);
+    border-radius: 16px;
+    padding: 20px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+/* 时间面板在地图模式下的样式 */
+body.map-mode .time-panel {
+    background: rgba(20, 20, 35, 0.95);
+    backdrop-filter: blur(12px);
+}
+
+/* 地图模式下的切换按钮 */
+body.map-mode .map-mode-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+    border-radius: 50%;
+    background: rgba(220, 50, 50, 0.8);
+}
+
+body.map-mode .map-mode-btn:hover {
+    background: rgba(220, 50, 50, 1);
+}
+
+/* 地图模式下启用地图交互 */
+body.map-mode #mini-map {
+    cursor: grab;
+}
+
+body.map-mode #mini-map:active {
+    cursor: grabbing;
+}
+
+/* 事件浮动面板（地图模式专用） */
+.event-floating-panel {
+    display: none;
+}
+
+body.map-mode .event-floating-panel {
+    display: block;
+}
+
+.event-floating-panel .event-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #f0f0f0;
+}
+
+.event-floating-panel .event-desc {
+    font-size: 14px;
+    color: #b0b0b0;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.event-floating-panel .event-choices {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.event-floating-panel .choice-btn {
+    padding: 12px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    color: #e0e0e0;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s ease;
+}
+
+.event-floating-panel .choice-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.4);
+}

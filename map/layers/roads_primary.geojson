@@ -1,0 +1,9606 @@
+{
+  "type": "FeatureCollection",
+  "name": "roads_primary",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "layer": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi Road (West)",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.057299,
+            30.2891422
+          ],
+          [
+            120.0569905,
+            30.2891202
+          ],
+          [
+            120.0542733,
+            30.2891396
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi Road (West)",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0497411,
+            30.289154
+          ],
+          [
+            120.0492256,
+            30.2891566
+          ],
+          [
+            120.0490314,
+            30.2891576
+          ],
+          [
+            120.0481919,
+            30.2891435
+          ],
+          [
+            120.0476632,
+            30.2891159
+          ],
+          [
+            120.0474556,
+            30.2891152
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "highway": "motorway",
+        "lanes": "2",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0510679,
+            30.3003396
+          ],
+          [
+            120.051115,
+            30.300402
+          ],
+          [
+            120.0518836,
+            30.3016701
+          ],
+          [
+            120.0522205,
+            30.302335
+          ],
+          [
+            120.0524302,
+            30.3028873
+          ],
+          [
+            120.0526295,
+            30.3034485
+          ],
+          [
+            120.0527352,
+            30.3039707
+          ],
+          [
+            120.0528111,
+            30.3044789
+          ],
+          [
+            120.0528869,
+            30.304987
+          ],
+          [
+            120.052929,
+            30.305571
+          ],
+          [
+            120.0529338,
+            30.305961
+          ],
+          [
+            120.0529183,
+            30.306347
+          ],
+          [
+            120.0528549,
+            30.3069243
+          ],
+          [
+            120.0527541,
+            30.3075419
+          ],
+          [
+            120.0516489,
+            30.3116881
+          ],
+          [
+            120.0514857,
+            30.3123005
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "bridge": "yes",
+        "highway": "motorway",
+        "lanes": "2",
+        "layer": "1",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504",
+        "source": "bing"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0500448,
+            30.3176204
+          ],
+          [
+            120.0491806,
+            30.3207657
+          ],
+          [
+            120.0488488,
+            30.3222803
+          ],
+          [
+            120.0486409,
+            30.3238421
+          ],
+          [
+            120.0485501,
+            30.325835
+          ],
+          [
+            120.0486101,
+            30.3271716
+          ],
+          [
+            120.0487025,
+            30.3280355
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "highway": "motorway",
+        "lanes": "2",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0499144,
+            30.3175873
+          ],
+          [
+            120.0510752,
+            30.3133301
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "bridge": "yes",
+        "highway": "motorway",
+        "lanes": "2",
+        "layer": "1",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504",
+        "source": "bing"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.048587,
+            30.3280355
+          ],
+          [
+            120.0484946,
+            30.3272447
+          ],
+          [
+            120.0484345,
+            30.3258266
+          ],
+          [
+            120.048445,
+            30.3254933
+          ],
+          [
+            120.0484907,
+            30.3240399
+          ],
+          [
+            120.0484946,
+            30.3239152
+          ],
+          [
+            120.0487179,
+            30.3223003
+          ],
+          [
+            120.0488465,
+            30.3216978
+          ],
+          [
+            120.0490342,
+            30.3208184
+          ],
+          [
+            120.0499144,
+            30.3175873
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0932692,
+            30.2970684
+          ],
+          [
+            120.0936556,
+            30.297067
+          ],
+          [
+            120.0941327,
+            30.2970589
+          ],
+          [
+            120.0943996,
+            30.29704
+          ],
+          [
+            120.0947168,
+            30.2970129
+          ],
+          [
+            120.094999,
+            30.2969814
+          ],
+          [
+            120.0954747,
+            30.2968894
+          ],
+          [
+            120.0957902,
+            30.2968146
+          ],
+          [
+            120.0970311,
+            30.2964108
+          ],
+          [
+            120.0973941,
+            30.2962974
+          ],
+          [
+            120.098276,
+            30.2960544
+          ],
+          [
+            120.09869,
+            30.2959506
+          ],
+          [
+            120.0990978,
+            30.2958574
+          ],
+          [
+            120.0994831,
+            30.2957961
+          ],
+          [
+            120.0998927,
+            30.2957611
+          ],
+          [
+            120.1006735,
+            30.2957257
+          ],
+          [
+            120.1017128,
+            30.2956894
+          ],
+          [
+            120.1018617,
+            30.2956884
+          ],
+          [
+            120.1034126,
+            30.2956895
+          ],
+          [
+            120.1034956,
+            30.29569
+          ],
+          [
+            120.1042476,
+            30.295714
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1058243,
+            30.295816
+          ],
+          [
+            120.1079071,
+            30.295816
+          ],
+          [
+            120.1084863,
+            30.2958213
+          ],
+          [
+            120.1087296,
+            30.2958252
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1042101,
+            30.2959723
+          ],
+          [
+            120.1035183,
+            30.2959623
+          ],
+          [
+            120.1021827,
+            30.2959785
+          ],
+          [
+            120.1018401,
+            30.2959559
+          ],
+          [
+            120.1016694,
+            30.2959412
+          ],
+          [
+            120.1009666,
+            30.295894
+          ],
+          [
+            120.1004182,
+            30.2958906
+          ],
+          [
+            120.1000194,
+            30.2959047
+          ],
+          [
+            120.0995444,
+            30.2959345
+          ],
+          [
+            120.0990599,
+            30.2960124
+          ],
+          [
+            120.0974163,
+            30.2964496
+          ],
+          [
+            120.0958781,
+            30.2969278
+          ],
+          [
+            120.095264,
+            30.297063
+          ],
+          [
+            120.0948375,
+            30.2971323
+          ],
+          [
+            120.0944717,
+            30.2971819
+          ],
+          [
+            120.0940764,
+            30.2972085
+          ],
+          [
+            120.0935909,
+            30.2972091
+          ],
+          [
+            120.0933621,
+            30.2972154
+          ],
+          [
+            120.0932694,
+            30.297218
+          ],
+          [
+            120.0930844,
+            30.2972967
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0930837,
+            30.296996
+          ],
+          [
+            120.0930975,
+            30.2964204
+          ],
+          [
+            120.0931129,
+            30.2957815
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0930844,
+            30.2972967
+          ],
+          [
+            120.0930837,
+            30.296996
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0923097,
+            30.2971766
+          ],
+          [
+            120.0903675,
+            30.2971709
+          ],
+          [
+            120.0894668,
+            30.2972158
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name:en": "Fenggu Tunnel",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1058973,
+            30.2959615
+          ],
+          [
+            120.1046415,
+            30.2959079
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "layer": "-1",
+        "name": "丰古隧道",
+        "name:en": "Fenggu Tunnel",
+        "oneway": "yes",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0923091,
+            30.2970921
+          ],
+          [
+            120.0935042,
+            30.2971186
+          ],
+          [
+            120.094056,
+            30.2971011
+          ],
+          [
+            120.0946416,
+            30.2970575
+          ],
+          [
+            120.095007,
+            30.2970162
+          ],
+          [
+            120.0957929,
+            30.2968582
+          ],
+          [
+            120.0974626,
+            30.2963261
+          ],
+          [
+            120.0990144,
+            30.2959205
+          ],
+          [
+            120.0996118,
+            30.2958264
+          ],
+          [
+            120.1004792,
+            30.2957843
+          ],
+          [
+            120.1024805,
+            30.2957897
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0821677,
+            30.2971285
+          ],
+          [
+            120.0816693,
+            30.2970416
+          ],
+          [
+            120.0812304,
+            30.2969187
+          ],
+          [
+            120.0808604,
+            30.2967958
+          ],
+          [
+            120.0802661,
+            30.2965624
+          ],
+          [
+            120.0797903,
+            30.2963338
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0823252,
+            30.2970407
+          ],
+          [
+            120.0828239,
+            30.2970821
+          ],
+          [
+            120.0831204,
+            30.2970705
+          ],
+          [
+            120.0863582,
+            30.2971019
+          ],
+          [
+            120.0876535,
+            30.297111
+          ],
+          [
+            120.0877295,
+            30.2971129
+          ],
+          [
+            120.0879426,
+            30.2970845
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0802421,
+            30.2894921
+          ],
+          [
+            120.0783425,
+            30.2894544
+          ],
+          [
+            120.0776045,
+            30.2894284
+          ],
+          [
+            120.076752,
+            30.2893984
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0809625,
+            30.2893323
+          ],
+          [
+            120.0802421,
+            30.2894921
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0652301,
+            30.2966463
+          ],
+          [
+            120.0654173,
+            30.2966379
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0717022,
+            30.3229133
+          ],
+          [
+            120.0718676,
+            30.3226725
+          ],
+          [
+            120.0718924,
+            30.3225978
+          ],
+          [
+            120.0729468,
+            30.3194169
+          ],
+          [
+            120.0730342,
+            30.3189834
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "trunk",
+        "lanes": "3",
+        "lit": "yes",
+        "motorroad": "yes",
+        "name": "紫金港路隧道",
+        "name:en": "Zijinggang Road",
+        "name:zh": "紫金港路隧道",
+        "name:zh-Latn-pinyin": "Zǐjīnggǎng Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0790752,
+            30.2947253
+          ],
+          [
+            120.0795462,
+            30.2934821
+          ],
+          [
+            120.0796288,
+            30.2932145
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "layer": "-1",
+        "motorroad": "yes",
+        "name": "紫金港路隧道",
+        "oneway": "yes",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0762796,
+            30.307169
+          ],
+          [
+            120.0758284,
+            30.3094606
+          ],
+          [
+            120.0754116,
+            30.3115697
+          ],
+          [
+            120.0751776,
+            30.3126097
+          ],
+          [
+            120.0747709,
+            30.3139824
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0731994,
+            30.3190282
+          ],
+          [
+            120.0720493,
+            30.3225969
+          ],
+          [
+            120.0720239,
+            30.3226756
+          ],
+          [
+            120.0719602,
+            30.3228844
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "layer": "-1",
+        "motorroad": "yes",
+        "name": "紫金港路隧道",
+        "oneway": "yes",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0746518,
+            30.3139543
+          ],
+          [
+            120.0749055,
+            30.3130478
+          ],
+          [
+            120.0750377,
+            30.3125445
+          ],
+          [
+            120.0751562,
+            30.3120409
+          ],
+          [
+            120.0752607,
+            30.3115575
+          ],
+          [
+            120.0756677,
+            30.3095278
+          ],
+          [
+            120.0761162,
+            30.3071199
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0797903,
+            30.2963338
+          ],
+          [
+            120.0788469,
+            30.2958403
+          ],
+          [
+            120.0784891,
+            30.2957565
+          ],
+          [
+            120.078344,
+            30.2957562
+          ],
+          [
+            120.0770415,
+            30.2957537
+          ],
+          [
+            120.0768531,
+            30.2957609
+          ],
+          [
+            120.0764523,
+            30.2957771
+          ],
+          [
+            120.0760037,
+            30.2958075
+          ],
+          [
+            120.0755707,
+            30.2958562
+          ],
+          [
+            120.0753238,
+            30.2958969
+          ],
+          [
+            120.0751991,
+            30.2959174
+          ],
+          [
+            120.0745035,
+            30.2960394
+          ],
+          [
+            120.0740143,
+            30.2961214
+          ],
+          [
+            120.0731265,
+            30.2962741
+          ],
+          [
+            120.0726313,
+            30.2963557
+          ],
+          [
+            120.0723217,
+            30.2964067
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0801112,
+            30.2963219
+          ],
+          [
+            120.0805857,
+            30.2965324
+          ],
+          [
+            120.081145,
+            30.2967518
+          ],
+          [
+            120.0815971,
+            30.2968962
+          ],
+          [
+            120.0823252,
+            30.2970407
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "layer": "-1",
+        "name": "丰古隧道",
+        "name:en": "Fenggu Tunnel",
+        "oneway": "yes",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1024767,
+            30.2958671
+          ],
+          [
+            120.1012736,
+            30.2958565
+          ],
+          [
+            120.1006119,
+            30.2958482
+          ],
+          [
+            120.0999989,
+            30.2958661
+          ],
+          [
+            120.0995154,
+            30.2958914
+          ],
+          [
+            120.0990441,
+            30.2959717
+          ],
+          [
+            120.0974912,
+            30.296384
+          ],
+          [
+            120.0958706,
+            30.2968958
+          ],
+          [
+            120.0952771,
+            30.297025
+          ],
+          [
+            120.0944684,
+            30.2971542
+          ],
+          [
+            120.0940718,
+            30.2971722
+          ],
+          [
+            120.0935335,
+            30.297183
+          ],
+          [
+            120.0923097,
+            30.2971766
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name:en": "Fenggu Tunnel",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1024805,
+            30.2957897
+          ],
+          [
+            120.1042195,
+            30.2957997
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0817124,
+            30.3160082
+          ],
+          [
+            120.0825423,
+            30.3163775
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0938896,
+            30.3212972
+          ],
+          [
+            120.0926439,
+            30.3207846
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0824489,
+            30.3164823
+          ],
+          [
+            120.0820803,
+            30.3163223
+          ],
+          [
+            120.0814922,
+            30.3161196
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0825423,
+            30.3163775
+          ],
+          [
+            120.084423,
+            30.3171733
+          ],
+          [
+            120.0879145,
+            30.3186456
+          ],
+          [
+            120.0908973,
+            30.3199213
+          ],
+          [
+            120.0917447,
+            30.3202801
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0916732,
+            30.320369
+          ],
+          [
+            120.0908338,
+            30.3200096
+          ],
+          [
+            120.0878608,
+            30.3187277
+          ],
+          [
+            120.0843751,
+            30.3172728
+          ],
+          [
+            120.0824489,
+            30.3164823
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "motorway",
+        "layer": "1",
+        "name": "吉鸿路支线",
+        "name:zh-Hant": "吉鴻路支線",
+        "oneway": "yes",
+        "ref": "S44",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0740092,
+            30.3164705
+          ],
+          [
+            120.0735464,
+            30.3179371
+          ],
+          [
+            120.0732468,
+            30.3187819
+          ],
+          [
+            120.0729614,
+            30.3197672
+          ],
+          [
+            120.0723573,
+            30.321565
+          ],
+          [
+            120.0721827,
+            30.3220698
+          ],
+          [
+            120.0716003,
+            30.3239427
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "motorway",
+        "layer": "1",
+        "name": "吉鸿路支线",
+        "name:zh-Hant": "吉鴻路支線",
+        "oneway": "yes",
+        "ref": "S44",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0714976,
+            30.323943
+          ],
+          [
+            120.0722838,
+            30.3215243
+          ],
+          [
+            120.0728783,
+            30.3197112
+          ],
+          [
+            120.0731759,
+            30.3187449
+          ],
+          [
+            120.0734452,
+            30.31791
+          ],
+          [
+            120.0739215,
+            30.3164517
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0957216,
+            30.3219774
+          ],
+          [
+            120.0961307,
+            30.3221452
+          ],
+          [
+            120.09704,
+            30.3225019
+          ],
+          [
+            120.0980657,
+            30.322859
+          ],
+          [
+            120.0987288,
+            30.3230915
+          ],
+          [
+            120.099969,
+            30.3235129
+          ],
+          [
+            120.1012972,
+            30.3239641
+          ],
+          [
+            120.1015406,
+            30.3240493
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "trunk",
+        "lanes": "3",
+        "lit": "yes",
+        "motorroad": "yes",
+        "name": "紫金港路隧道",
+        "name:en": "Zijinggang Road",
+        "name:zh": "紫金港路隧道",
+        "name:zh-Latn-pinyin": "Zǐjīnggǎng Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0798477,
+            30.2928835
+          ],
+          [
+            120.0796601,
+            30.2934804
+          ],
+          [
+            120.0791774,
+            30.2947455
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "紫金港立交",
+        "name:zh": "紫金港立交",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0809472,
+            30.2864
+          ],
+          [
+            120.0809204,
+            30.2867062
+          ],
+          [
+            120.0809119,
+            30.2869306
+          ],
+          [
+            120.0809049,
+            30.2872022
+          ],
+          [
+            120.0809072,
+            30.2878549
+          ],
+          [
+            120.0808952,
+            30.2883181
+          ],
+          [
+            120.0808818,
+            30.2886562
+          ],
+          [
+            120.0808672,
+            30.2888776
+          ],
+          [
+            120.0808484,
+            30.2890884
+          ],
+          [
+            120.0808234,
+            30.2892686
+          ],
+          [
+            120.080805,
+            30.2893829
+          ],
+          [
+            120.0807849,
+            30.2895072
+          ],
+          [
+            120.0807358,
+            30.2897545
+          ],
+          [
+            120.0806669,
+            30.2900917
+          ],
+          [
+            120.0805468,
+            30.2905658
+          ],
+          [
+            120.0803122,
+            30.2913503
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "cycleway": "lane",
+        "highway": "trunk",
+        "lanes": "3",
+        "layer": "1",
+        "lit": "yes",
+        "motorroad": "yes",
+        "name": "紫金港立交",
+        "name:en": "Zijingang Road",
+        "name:zh": "紫金港立交",
+        "name:zh-Latn-pinyin": "Zǐjīngǎng Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0802053,
+            30.2913276
+          ],
+          [
+            120.0803257,
+            30.2909263
+          ],
+          [
+            120.0804347,
+            30.2905647
+          ],
+          [
+            120.0805226,
+            30.2902405
+          ],
+          [
+            120.0805794,
+            30.2900093
+          ],
+          [
+            120.0806263,
+            30.2897996
+          ],
+          [
+            120.0806795,
+            30.2895305
+          ],
+          [
+            120.0807327,
+            30.2892106
+          ],
+          [
+            120.0807675,
+            30.2888986
+          ],
+          [
+            120.0807967,
+            30.2882732
+          ],
+          [
+            120.0807958,
+            30.2875371
+          ],
+          [
+            120.0807962,
+            30.287191
+          ],
+          [
+            120.0808026,
+            30.2868806
+          ],
+          [
+            120.0808275,
+            30.2864831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "3",
+        "lit": "yes",
+        "name": "紫金港路",
+        "name:en": "Zijingang Road",
+        "name:zh": "紫金港路",
+        "name:zh-Latn-pinyin": "Zǐjīngǎng Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0802421,
+            30.2894921
+          ],
+          [
+            120.0803632,
+            30.2890274
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.068292,
+            30.3103616
+          ],
+          [
+            120.0687819,
+            30.3105678
+          ],
+          [
+            120.0690996,
+            30.3107064
+          ],
+          [
+            120.0693773,
+            30.3108244
+          ],
+          [
+            120.070377,
+            30.3112306
+          ],
+          [
+            120.073472,
+            30.3125284
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0817124,
+            30.3160082
+          ],
+          [
+            120.0823153,
+            30.3161985
+          ],
+          [
+            120.0829786,
+            30.3164693
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0814922,
+            30.3161196
+          ],
+          [
+            120.080743,
+            30.3157631
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0960646,
+            30.3222849
+          ],
+          [
+            120.0948837,
+            30.3218787
+          ],
+          [
+            120.0940008,
+            30.321511
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0829786,
+            30.3164693
+          ],
+          [
+            120.0859162,
+            30.3176913
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1014969,
+            30.3241688
+          ],
+          [
+            120.1003915,
+            30.3237872
+          ],
+          [
+            120.0991166,
+            30.3233461
+          ],
+          [
+            120.0983874,
+            30.3231013
+          ],
+          [
+            120.0973639,
+            30.3227511
+          ],
+          [
+            120.096576,
+            30.3224441
+          ],
+          [
+            120.095611,
+            30.3220444
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0652227,
+            30.2968139
+          ],
+          [
+            120.0650684,
+            30.296843
+          ],
+          [
+            120.0650454,
+            30.2968473
+          ],
+          [
+            120.0644712,
+            30.2969564
+          ],
+          [
+            120.0638294,
+            30.2970989
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0594306,
+            30.2978412
+          ],
+          [
+            120.0574073,
+            30.2979321
+          ],
+          [
+            120.056729,
+            30.2980028
+          ],
+          [
+            120.0551827,
+            30.2981292
+          ],
+          [
+            120.0547932,
+            30.2981699
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0635006,
+            30.2970331
+          ],
+          [
+            120.0639969,
+            30.2969166
+          ],
+          [
+            120.0650773,
+            30.2966798
+          ],
+          [
+            120.0652301,
+            30.2966463
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cutting": "both",
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0505881,
+            30.2983734
+          ],
+          [
+            120.0484688,
+            30.2984573
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0512802,
+            30.2982154
+          ],
+          [
+            120.0542284,
+            30.2980533
+          ],
+          [
+            120.0546204,
+            30.2979332
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cutting": "both",
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0484522,
+            30.2983407
+          ],
+          [
+            120.0505827,
+            30.2982441
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "layer": "-1",
+        "motorroad": "yes",
+        "name": "文一路隧道",
+        "oneway": "yes",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1310491,
+            30.2906838
+          ],
+          [
+            120.1296198,
+            30.2906366
+          ],
+          [
+            120.1289201,
+            30.2906099
+          ],
+          [
+            120.1282149,
+            30.2905874
+          ],
+          [
+            120.1278601,
+            30.290578
+          ],
+          [
+            120.1276208,
+            30.2905693
+          ],
+          [
+            120.1124788,
+            30.2897798
+          ],
+          [
+            120.1103238,
+            30.2895904
+          ],
+          [
+            120.1097501,
+            30.2895528
+          ],
+          [
+            120.1091599,
+            30.2895071
+          ],
+          [
+            120.1058419,
+            30.2893302
+          ],
+          [
+            120.105175,
+            30.2893047
+          ],
+          [
+            120.1046179,
+            30.2892898
+          ],
+          [
+            120.1042027,
+            30.289266
+          ],
+          [
+            120.1038143,
+            30.2892448
+          ],
+          [
+            120.1034681,
+            30.2892273
+          ],
+          [
+            120.1030615,
+            30.2892037
+          ],
+          [
+            120.1026434,
+            30.2891716
+          ],
+          [
+            120.1022384,
+            30.2891542
+          ],
+          [
+            120.0949355,
+            30.2888335
+          ],
+          [
+            120.0944651,
+            30.2888332
+          ],
+          [
+            120.0941015,
+            30.2888402
+          ],
+          [
+            120.0937259,
+            30.2888531
+          ],
+          [
+            120.0934146,
+            30.2888669
+          ],
+          [
+            120.0931673,
+            30.2888813
+          ],
+          [
+            120.0927873,
+            30.2889069
+          ],
+          [
+            120.0871756,
+            30.2892402
+          ],
+          [
+            120.0866212,
+            30.2892657
+          ],
+          [
+            120.0860785,
+            30.2892872
+          ],
+          [
+            120.0855563,
+            30.2892966
+          ],
+          [
+            120.0850746,
+            30.289299
+          ],
+          [
+            120.0829047,
+            30.2893158
+          ],
+          [
+            120.0807559,
+            30.2893441
+          ],
+          [
+            120.0804773,
+            30.2893435
+          ],
+          [
+            120.0801793,
+            30.2893397
+          ],
+          [
+            120.0796086,
+            30.2893168
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0832225,
+            30.3169016
+          ],
+          [
+            120.0827726,
+            30.3166977
+          ],
+          [
+            120.0824006,
+            30.3165549
+          ],
+          [
+            120.0820211,
+            30.3163976
+          ],
+          [
+            120.0814922,
+            30.3161196
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.079233,
+            30.31528
+          ],
+          [
+            120.078366,
+            30.3148963
+          ],
+          [
+            120.0776637,
+            30.3145855
+          ],
+          [
+            120.0759331,
+            30.3138492
+          ],
+          [
+            120.0751369,
+            30.3135124
+          ],
+          [
+            120.0748762,
+            30.3133934
+          ],
+          [
+            120.07452,
+            30.3132308
+          ],
+          [
+            120.0741789,
+            30.3130916
+          ],
+          [
+            120.0739222,
+            30.3129839
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0751369,
+            30.3135124
+          ],
+          [
+            120.0750235,
+            30.3136628
+          ],
+          [
+            120.0750064,
+            30.3137079
+          ],
+          [
+            120.0749633,
+            30.3138217
+          ],
+          [
+            120.0749492,
+            30.3139805
+          ],
+          [
+            120.0749595,
+            30.3141411
+          ],
+          [
+            120.0749695,
+            30.3142456
+          ],
+          [
+            120.0749633,
+            30.3143686
+          ],
+          [
+            120.0749236,
+            30.3144574
+          ],
+          [
+            120.0748544,
+            30.3145739
+          ],
+          [
+            120.0747379,
+            30.3147478
+          ],
+          [
+            120.0746696,
+            30.3149032
+          ],
+          [
+            120.0744466,
+            30.3154501
+          ],
+          [
+            120.0742165,
+            30.3161328
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0731652,
+            30.3181755
+          ],
+          [
+            120.07313,
+            30.3180534
+          ],
+          [
+            120.0732143,
+            30.3177911
+          ],
+          [
+            120.0738011,
+            30.3159654
+          ],
+          [
+            120.0738074,
+            30.3159459
+          ],
+          [
+            120.0739547,
+            30.3154226
+          ],
+          [
+            120.074029,
+            30.3151507
+          ],
+          [
+            120.0742449,
+            30.3145427
+          ],
+          [
+            120.0743652,
+            30.3142433
+          ],
+          [
+            120.0745032,
+            30.3137025
+          ],
+          [
+            120.07452,
+            30.3132308
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0683288,
+            30.3101858
+          ],
+          [
+            120.0696221,
+            30.3107576
+          ],
+          [
+            120.06994,
+            30.3109017
+          ],
+          [
+            120.0707378,
+            30.3112634
+          ],
+          [
+            120.0734214,
+            30.3123992
+          ],
+          [
+            120.0735086,
+            30.3124178
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0785074,
+            30.3144402
+          ],
+          [
+            120.0788562,
+            30.3146096
+          ],
+          [
+            120.0793421,
+            30.3148271
+          ],
+          [
+            120.0800608,
+            30.3151372
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0832225,
+            30.3169016
+          ],
+          [
+            120.0819497,
+            30.3164522
+          ],
+          [
+            120.0814471,
+            30.3162292
+          ],
+          [
+            120.0813887,
+            30.3162051
+          ],
+          [
+            120.080564,
+            30.3158664
+          ],
+          [
+            120.080088,
+            30.3156619
+          ],
+          [
+            120.079233,
+            30.31528
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "layer": "-1",
+        "motorroad": "yes",
+        "name": "文一路隧道",
+        "oneway": "yes",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0796212,
+            30.2892068
+          ],
+          [
+            120.0804252,
+            30.2892369
+          ],
+          [
+            120.080785,
+            30.2892377
+          ],
+          [
+            120.0811977,
+            30.2892367
+          ],
+          [
+            120.08296,
+            30.2892063
+          ],
+          [
+            120.083127,
+            30.2892062
+          ],
+          [
+            120.0832726,
+            30.2892051
+          ],
+          [
+            120.0845416,
+            30.2891715
+          ],
+          [
+            120.0850787,
+            30.2891587
+          ],
+          [
+            120.0859128,
+            30.2891458
+          ],
+          [
+            120.0864326,
+            30.2891313
+          ],
+          [
+            120.0869797,
+            30.2891039
+          ],
+          [
+            120.0869874,
+            30.2891027
+          ],
+          [
+            120.0928812,
+            30.2887304
+          ],
+          [
+            120.0932218,
+            30.2887114
+          ],
+          [
+            120.0935977,
+            30.2887003
+          ],
+          [
+            120.0939046,
+            30.2886927
+          ],
+          [
+            120.0942036,
+            30.2886979
+          ],
+          [
+            120.0945395,
+            30.2887099
+          ],
+          [
+            120.1026459,
+            30.2890449
+          ],
+          [
+            120.1034823,
+            30.2890795
+          ],
+          [
+            120.1049548,
+            30.2891792
+          ],
+          [
+            120.1055984,
+            30.2892139
+          ],
+          [
+            120.1091547,
+            30.2894128
+          ],
+          [
+            120.1103493,
+            30.2894701
+          ],
+          [
+            120.1124737,
+            30.2895796
+          ],
+          [
+            120.1272369,
+            30.290362
+          ],
+          [
+            120.1275092,
+            30.290377
+          ],
+          [
+            120.1277758,
+            30.2903938
+          ],
+          [
+            120.1281135,
+            30.2904188
+          ],
+          [
+            120.1289593,
+            30.2904901
+          ],
+          [
+            120.1292833,
+            30.2905149
+          ],
+          [
+            120.1296335,
+            30.2905338
+          ],
+          [
+            120.1305991,
+            30.2905763
+          ],
+          [
+            120.1310615,
+            30.2905911
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "layer": "-1",
+        "motorroad": "yes",
+        "name": "文一路隧道",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0780221,
+            30.2892736
+          ],
+          [
+            120.0764844,
+            30.2892382
+          ],
+          [
+            120.0760177,
+            30.2892361
+          ],
+          [
+            120.0755185,
+            30.2892387
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0876526,
+            30.2891538
+          ],
+          [
+            120.0861484,
+            30.289225
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0857334,
+            30.2892446
+          ],
+          [
+            120.0835172,
+            30.2892886
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.085518,
+            30.2891327
+          ],
+          [
+            120.085838,
+            30.289119
+          ],
+          [
+            120.0876479,
+            30.2890421
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "maxspeed": "60",
+        "name": "莫干山路",
+        "name:en": "Moganshan Road",
+        "name:zh": "莫干山路",
+        "name:zh-Latn-pinyin": "Mògànshān Lù",
+        "oneway": "yes",
+        "source": "survey",
+        "stopping": "no",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1067271,
+            30.3197898
+          ],
+          [
+            120.1063911,
+            30.320148
+          ],
+          [
+            120.1058353,
+            30.3207767
+          ],
+          [
+            120.1053508,
+            30.3213272
+          ],
+          [
+            120.1052458,
+            30.3214449
+          ],
+          [
+            120.1048674,
+            30.3218753
+          ],
+          [
+            120.1042436,
+            30.3225849
+          ],
+          [
+            120.1038888,
+            30.3230938
+          ],
+          [
+            120.1036794,
+            30.3234429
+          ],
+          [
+            120.1034297,
+            30.3239933
+          ],
+          [
+            120.1031949,
+            30.3244154
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1084889,
+            30.295986
+          ],
+          [
+            120.1074372,
+            30.2959769
+          ],
+          [
+            120.1058973,
+            30.2959615
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi Road (West)",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0505637,
+            30.2891433
+          ],
+          [
+            120.0497411,
+            30.289154
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "bridge:name": "五常港桥",
+        "cycleway": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "layer": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi Road (West)",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0542733,
+            30.2891396
+          ],
+          [
+            120.0505637,
+            30.2891433
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0803632,
+            30.2890274
+          ],
+          [
+            120.0809681,
+            30.2891828
+          ],
+          [
+            120.0829429,
+            30.2891864
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "3",
+        "lit": "yes",
+        "name": "紫金港路",
+        "name:en": "Zijingang Road",
+        "name:zh": "紫金港路",
+        "name:zh-Latn-pinyin": "Zǐjīngǎng Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0821416,
+            30.2829257
+          ],
+          [
+            120.0817289,
+            30.2838821
+          ],
+          [
+            120.0815226,
+            30.2843858
+          ],
+          [
+            120.081361,
+            30.2848256
+          ],
+          [
+            120.0812561,
+            30.2852325
+          ],
+          [
+            120.0811464,
+            30.2864686
+          ],
+          [
+            120.0811364,
+            30.28669
+          ],
+          [
+            120.0811144,
+            30.2873012
+          ],
+          [
+            120.0811068,
+            30.2880628
+          ],
+          [
+            120.0809792,
+            30.2890916
+          ],
+          [
+            120.0809681,
+            30.2891828
+          ],
+          [
+            120.0809625,
+            30.2893323
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes",
+        "source": "bing"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0717022,
+            30.3229133
+          ],
+          [
+            120.0716885,
+            30.3226689
+          ],
+          [
+            120.0717137,
+            30.3225872
+          ],
+          [
+            120.072,
+            30.3216611
+          ],
+          [
+            120.0721362,
+            30.3212207
+          ],
+          [
+            120.0724287,
+            30.3203471
+          ],
+          [
+            120.0726959,
+            30.3194662
+          ],
+          [
+            120.0729288,
+            30.3189537
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0859162,
+            30.3176913
+          ],
+          [
+            120.0871383,
+            30.3182254
+          ],
+          [
+            120.0893133,
+            30.3191095
+          ],
+          [
+            120.0894746,
+            30.3191885
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0894746,
+            30.3191885
+          ],
+          [
+            120.0893425,
+            30.3195154
+          ],
+          [
+            120.0890483,
+            30.3202556
+          ],
+          [
+            120.0888838,
+            30.3206667
+          ],
+          [
+            120.0885458,
+            30.3215072
+          ],
+          [
+            120.0883351,
+            30.3220312
+          ],
+          [
+            120.088122,
+            30.3225863
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0894746,
+            30.3191885
+          ],
+          [
+            120.0914603,
+            30.3200615
+          ],
+          [
+            120.0918276,
+            30.3202194
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0901433,
+            30.3171618
+          ],
+          [
+            120.0903876,
+            30.3165429
+          ],
+          [
+            120.0904816,
+            30.316288
+          ],
+          [
+            120.0906229,
+            30.3158341
+          ],
+          [
+            120.0907754,
+            30.3154099
+          ],
+          [
+            120.0908681,
+            30.3149289
+          ],
+          [
+            120.0909611,
+            30.3144473
+          ],
+          [
+            120.0909823,
+            30.3143376
+          ],
+          [
+            120.0910582,
+            30.313885
+          ],
+          [
+            120.0910688,
+            30.3138216
+          ],
+          [
+            120.0910869,
+            30.3137092
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0753242,
+            30.2957331
+          ],
+          [
+            120.075911,
+            30.2956776
+          ],
+          [
+            120.076434,
+            30.2956384
+          ],
+          [
+            120.0772914,
+            30.2956277
+          ],
+          [
+            120.0783435,
+            30.2956368
+          ],
+          [
+            120.0785619,
+            30.2956412
+          ],
+          [
+            120.0788942,
+            30.2957269
+          ],
+          [
+            120.0801112,
+            30.2963219
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0894617,
+            30.2970752
+          ],
+          [
+            120.0905614,
+            30.2970806
+          ],
+          [
+            120.0923091,
+            30.2970921
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0894668,
+            30.2972158
+          ],
+          [
+            120.0889076,
+            30.2972174
+          ],
+          [
+            120.0885128,
+            30.2972276
+          ],
+          [
+            120.0881677,
+            30.2972425
+          ],
+          [
+            120.0879294,
+            30.2972585
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "layer": "-2",
+        "motorroad": "yes",
+        "name": "紫金港路隧道",
+        "oneway": "yes",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0770729,
+            30.2999662
+          ],
+          [
+            120.0772519,
+            30.2993864
+          ],
+          [
+            120.0773499,
+            30.299069
+          ],
+          [
+            120.0774595,
+            30.2987614
+          ],
+          [
+            120.078296,
+            30.2966407
+          ],
+          [
+            120.0790752,
+            30.2947253
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0879426,
+            30.2970845
+          ],
+          [
+            120.0884977,
+            30.2970723
+          ],
+          [
+            120.0888957,
+            30.2970678
+          ],
+          [
+            120.0891761,
+            30.2970715
+          ],
+          [
+            120.0894617,
+            30.2970752
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0932517,
+            30.321199
+          ],
+          [
+            120.0921862,
+            30.3207773
+          ],
+          [
+            120.0917004,
+            30.3204847
+          ],
+          [
+            120.0893425,
+            30.3195154
+          ],
+          [
+            120.0891803,
+            30.3194577
+          ],
+          [
+            120.0869883,
+            30.3184761
+          ],
+          [
+            120.085871,
+            30.3179884
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0918276,
+            30.3202194
+          ],
+          [
+            120.0923221,
+            30.3203225
+          ],
+          [
+            120.0934422,
+            30.3207859
+          ],
+          [
+            120.0936954,
+            30.320887
+          ],
+          [
+            120.0937636,
+            30.3209107
+          ],
+          [
+            120.0940388,
+            30.3210383
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.085871,
+            30.3179884
+          ],
+          [
+            120.085705,
+            30.3179203
+          ],
+          [
+            120.0832225,
+            30.3169016
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0879294,
+            30.2972585
+          ],
+          [
+            120.0877289,
+            30.2972547
+          ],
+          [
+            120.0866636,
+            30.2972336
+          ],
+          [
+            120.0830554,
+            30.2972039
+          ],
+          [
+            120.0825447,
+            30.2971812
+          ],
+          [
+            120.0821677,
+            30.2971285
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0932472,
+            30.292599
+          ],
+          [
+            120.0932125,
+            30.2928647
+          ],
+          [
+            120.0931973,
+            30.2932507
+          ],
+          [
+            120.0932131,
+            30.2940905
+          ],
+          [
+            120.0932209,
+            30.2945074
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0938486,
+            30.2887514
+          ],
+          [
+            120.0935669,
+            30.2887635
+          ],
+          [
+            120.0901385,
+            30.2889995
+          ],
+          [
+            120.0894737,
+            30.2890404
+          ],
+          [
+            120.0878849,
+            30.2891382
+          ],
+          [
+            120.0876526,
+            30.2891538
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "文一西路隧道",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0751629,
+            30.2892295
+          ],
+          [
+            120.0742268,
+            30.2891892
+          ],
+          [
+            120.0733834,
+            30.2891693
+          ],
+          [
+            120.072362,
+            30.2891503
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "layer": "-1",
+        "motorroad": "yes",
+        "name": "文一路隧道",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0756154,
+            30.2890807
+          ],
+          [
+            120.0760647,
+            30.2891087
+          ],
+          [
+            120.0765227,
+            30.289124
+          ],
+          [
+            120.0780333,
+            30.2891644
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "layer": "-1",
+        "motorroad": "yes",
+        "name": "文一西路隧道",
+        "oneway": "yes",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.072362,
+            30.2891503
+          ],
+          [
+            120.0713506,
+            30.2891592
+          ],
+          [
+            120.0703166,
+            30.2891531
+          ],
+          [
+            120.0683799,
+            30.2891502
+          ],
+          [
+            120.0659927,
+            30.2891197
+          ],
+          [
+            120.0648834,
+            30.2891197
+          ],
+          [
+            120.0618361,
+            30.2891233
+          ],
+          [
+            120.059538,
+            30.2891121
+          ],
+          [
+            120.0583587,
+            30.2891293
+          ],
+          [
+            120.0564284,
+            30.2891811
+          ],
+          [
+            120.0559408,
+            30.2892004
+          ],
+          [
+            120.0554868,
+            30.2892169
+          ],
+          [
+            120.0537348,
+            30.2893197
+          ],
+          [
+            120.0528812,
+            30.2893633
+          ],
+          [
+            120.0523899,
+            30.2893836
+          ],
+          [
+            120.0519512,
+            30.2893975
+          ],
+          [
+            120.0503886,
+            30.2894206
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0800608,
+            30.3151372
+          ],
+          [
+            120.0807861,
+            30.3156303
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.093292,
+            30.3025176
+          ],
+          [
+            120.0932854,
+            30.30257
+          ],
+          [
+            120.0932833,
+            30.3025914
+          ],
+          [
+            120.0932702,
+            30.3027244
+          ],
+          [
+            120.0932192,
+            30.3032422
+          ],
+          [
+            120.0931941,
+            30.3034965
+          ],
+          [
+            120.0931533,
+            30.303704
+          ],
+          [
+            120.0929688,
+            30.3046415
+          ],
+          [
+            120.0928626,
+            30.3051616
+          ],
+          [
+            120.0927505,
+            30.305801
+          ],
+          [
+            120.0926265,
+            30.3065084
+          ],
+          [
+            120.0926229,
+            30.3065291
+          ],
+          [
+            120.0923683,
+            30.3078715
+          ],
+          [
+            120.0923237,
+            30.3081066
+          ],
+          [
+            120.0923175,
+            30.3081393
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "杭三大桥",
+        "name:en": "Gudun Road",
+        "name:zh": "杭三大桥",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0931129,
+            30.2957815
+          ],
+          [
+            120.0931092,
+            30.29523
+          ],
+          [
+            120.0930971,
+            30.2945091
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0930971,
+            30.2945091
+          ],
+          [
+            120.0930904,
+            30.294176
+          ],
+          [
+            120.0930695,
+            30.2931712
+          ],
+          [
+            120.093068,
+            30.2931006
+          ],
+          [
+            120.0931064,
+            30.2925999
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "杭三大桥",
+        "name:en": "Gudun Road",
+        "name:zh": "杭三大桥",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0932209,
+            30.2945074
+          ],
+          [
+            120.0932299,
+            30.2949856
+          ],
+          [
+            120.0932483,
+            30.2957418
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.083007,
+            30.2892971
+          ],
+          [
+            120.0817858,
+            30.289305
+          ],
+          [
+            120.0809625,
+            30.2893323
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "layer": "1",
+        "lit": "yes",
+        "name": "谢家桥",
+        "name:zh": "谢家桥",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0829429,
+            30.2891864
+          ],
+          [
+            120.0836236,
+            30.2891876
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "layer": "1",
+        "lit": "yes",
+        "name": "谢家桥",
+        "name:zh": "谢家桥",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0835172,
+            30.2892886
+          ],
+          [
+            120.083007,
+            30.2892971
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0836236,
+            30.2891876
+          ],
+          [
+            120.0851939,
+            30.2891421
+          ],
+          [
+            120.085518,
+            30.2891327
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0921374,
+            30.3083614
+          ],
+          [
+            120.0921867,
+            30.3081017
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0921867,
+            30.3081017
+          ],
+          [
+            120.0921981,
+            30.3080414
+          ],
+          [
+            120.0922846,
+            30.3075862
+          ],
+          [
+            120.0923243,
+            30.3073773
+          ],
+          [
+            120.0924568,
+            30.3066796
+          ],
+          [
+            120.0924879,
+            30.3065158
+          ],
+          [
+            120.0927487,
+            30.3051492
+          ],
+          [
+            120.0929721,
+            30.3040439
+          ],
+          [
+            120.0930198,
+            30.3036661
+          ],
+          [
+            120.0930417,
+            30.303493
+          ],
+          [
+            120.0930884,
+            30.3027246
+          ],
+          [
+            120.0930972,
+            30.3025803
+          ],
+          [
+            120.0930977,
+            30.3025723
+          ],
+          [
+            120.0930997,
+            30.3025145
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0923175,
+            30.3081393
+          ],
+          [
+            120.0922683,
+            30.308399
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0920966,
+            30.3093058
+          ],
+          [
+            120.0917081,
+            30.3112807
+          ],
+          [
+            120.0916284,
+            30.311691
+          ],
+          [
+            120.0914235,
+            30.3127277
+          ],
+          [
+            120.0912948,
+            30.3133618
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0801734,
+            30.3153598
+          ],
+          [
+            120.0807861,
+            30.3156303
+          ],
+          [
+            120.0817124,
+            30.3160082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0739521,
+            30.3128734
+          ],
+          [
+            120.0734764,
+            30.312675
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "highway": "motorway",
+        "lanes": "2",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0512089,
+            30.3133546
+          ],
+          [
+            120.0500448,
+            30.3176204
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "bridge": "yes",
+        "highway": "motorway",
+        "lanes": "2",
+        "layer": "1",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0513043,
+            30.3129826
+          ],
+          [
+            120.0512089,
+            30.3133546
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "highway": "motorway",
+        "lanes": "2",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0511842,
+            30.3129473
+          ],
+          [
+            120.0512804,
+            30.312589
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "bridge": "yes",
+        "highway": "motorway",
+        "lanes": "2",
+        "layer": "1",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0510752,
+            30.3133301
+          ],
+          [
+            120.0511842,
+            30.3129473
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "bridge": "yes",
+        "highway": "motorway",
+        "lanes": "2",
+        "layer": "1",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0512804,
+            30.312589
+          ],
+          [
+            120.0513804,
+            30.312247
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "highway": "motorway",
+        "lanes": "2",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0513852,
+            30.3126424
+          ],
+          [
+            120.0513043,
+            30.3129826
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "bridge": "yes",
+        "highway": "motorway",
+        "lanes": "2",
+        "layer": "1",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0514857,
+            30.3123005
+          ],
+          [
+            120.0513852,
+            30.3126424
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0919625,
+            30.3092787
+          ],
+          [
+            120.0919817,
+            30.3091814
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0911332,
+            30.3134919
+          ],
+          [
+            120.0911739,
+            30.3132804
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0912575,
+            30.3135856
+          ],
+          [
+            120.0912128,
+            30.3137984
+          ],
+          [
+            120.0911919,
+            30.313912
+          ],
+          [
+            120.0909961,
+            30.3149769
+          ],
+          [
+            120.0908919,
+            30.3154993
+          ],
+          [
+            120.0907311,
+            30.3159911
+          ],
+          [
+            120.0905298,
+            30.3165772
+          ],
+          [
+            120.0904963,
+            30.3166581
+          ],
+          [
+            120.0902736,
+            30.3171961
+          ],
+          [
+            120.0901995,
+            30.3173808
+          ],
+          [
+            120.0894746,
+            30.3191885
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0912948,
+            30.3133618
+          ],
+          [
+            120.0912575,
+            30.3135856
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥路",
+        "name:en": "Shixiang Road",
+        "name:zh": "石祥路",
+        "name:zh-Latn-pinyin": "Shíxiáng Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0963165,
+            30.3221561
+          ],
+          [
+            120.0964152,
+            30.3221936
+          ],
+          [
+            120.0971685,
+            30.3224791
+          ],
+          [
+            120.09793,
+            30.3227262
+          ],
+          [
+            120.099298,
+            30.3231751
+          ],
+          [
+            120.1003914,
+            30.3235472
+          ],
+          [
+            120.1016971,
+            30.3239984
+          ],
+          [
+            120.1028257,
+            30.3243223
+          ],
+          [
+            120.1030156,
+            30.3243519
+          ],
+          [
+            120.1031949,
+            30.3244154
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0602688,
+            30.297796
+          ],
+          [
+            120.0594306,
+            30.2978412
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0613754,
+            30.2976764
+          ],
+          [
+            120.0606726,
+            30.2977772
+          ],
+          [
+            120.0602688,
+            30.297796
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0592486,
+            30.2977104
+          ],
+          [
+            120.0601172,
+            30.2976733
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0601172,
+            30.2976733
+          ],
+          [
+            120.0606999,
+            30.2976236
+          ],
+          [
+            120.0612978,
+            30.2975425
+          ],
+          [
+            120.0621651,
+            30.2973467
+          ],
+          [
+            120.0624003,
+            30.2972915
+          ],
+          [
+            120.0635006,
+            30.2970331
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0739222,
+            30.3129839
+          ],
+          [
+            120.0735073,
+            30.3128199
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0735073,
+            30.3128199
+          ],
+          [
+            120.0727938,
+            30.3125262
+          ],
+          [
+            120.0710746,
+            30.3117759
+          ],
+          [
+            120.0692478,
+            30.3110026
+          ],
+          [
+            120.0682336,
+            30.3106409
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0637223,
+            30.3087934
+          ],
+          [
+            120.0632533,
+            30.308618
+          ],
+          [
+            120.0626897,
+            30.3084088
+          ],
+          [
+            120.0624088,
+            30.3083046
+          ],
+          [
+            120.0619437,
+            30.3081327
+          ],
+          [
+            120.0615594,
+            30.3079906
+          ],
+          [
+            120.0599337,
+            30.3073088
+          ],
+          [
+            120.0596301,
+            30.3071878
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1046392,
+            30.2959815
+          ],
+          [
+            120.1042101,
+            30.2959723
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1058973,
+            30.2959615
+          ],
+          [
+            120.1049263,
+            30.2959867
+          ],
+          [
+            120.1046392,
+            30.2959815
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥路",
+        "name:en": "Shixiang Road",
+        "name:zh": "石祥路",
+        "name:zh-Latn-pinyin": "Shíxiáng Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1028602,
+            30.3248105
+          ],
+          [
+            120.1026264,
+            30.3246793
+          ],
+          [
+            120.1022939,
+            30.3245518
+          ],
+          [
+            120.101455,
+            30.3242415
+          ],
+          [
+            120.0993899,
+            30.3235158
+          ],
+          [
+            120.0973972,
+            30.3228218
+          ],
+          [
+            120.0970566,
+            30.3226627
+          ],
+          [
+            120.0961662,
+            30.3223236
+          ],
+          [
+            120.0960646,
+            30.3222849
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0734764,
+            30.312675
+          ],
+          [
+            120.0703096,
+            30.3113668
+          ],
+          [
+            120.0691001,
+            30.3108368
+          ],
+          [
+            120.0682654,
+            30.3104891
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.080743,
+            30.3157631
+          ],
+          [
+            120.0768568,
+            30.3141287
+          ],
+          [
+            120.0755402,
+            30.3135647
+          ],
+          [
+            120.0739521,
+            30.3128734
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name:en": "Fenggu Tunnel",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1046415,
+            30.2959079
+          ],
+          [
+            120.1042074,
+            30.2958981
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name:en": "Fenggu Tunnel",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1042074,
+            30.2958981
+          ],
+          [
+            120.1024767,
+            30.2958671
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0683991,
+            30.2968052
+          ],
+          [
+            120.0667953,
+            30.2967844
+          ],
+          [
+            120.0654884,
+            30.2967914
+          ],
+          [
+            120.0654099,
+            30.2967918
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0688158,
+            30.2967939
+          ],
+          [
+            120.0683991,
+            30.2968052
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name:en": "Fenggu Tunnel",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1046462,
+            30.2957986
+          ],
+          [
+            120.1058243,
+            30.295816
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name:en": "Fenggu Tunnel",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1042195,
+            30.2957997
+          ],
+          [
+            120.1046462,
+            30.2957986
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路 Wenyi Road (West)",
+        "name:en": "Wenyi Road (West)",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0582153,
+            30.289168
+          ],
+          [
+            120.0576293,
+            30.2891622
+          ],
+          [
+            120.057299,
+            30.2891422
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0735086,
+            30.3124178
+          ],
+          [
+            120.0739749,
+            30.3126039
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0739749,
+            30.3126039
+          ],
+          [
+            120.0744823,
+            30.3127819
+          ],
+          [
+            120.0748008,
+            30.3128613
+          ],
+          [
+            120.0751972,
+            30.3129683
+          ],
+          [
+            120.075452,
+            30.3130569
+          ],
+          [
+            120.0758095,
+            30.3132035
+          ],
+          [
+            120.0776959,
+            30.3140682
+          ],
+          [
+            120.0785074,
+            30.3144402
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0683455,
+            30.2966552
+          ],
+          [
+            120.0687705,
+            30.2966559
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0654173,
+            30.2966379
+          ],
+          [
+            120.0655087,
+            30.2966381
+          ],
+          [
+            120.0673255,
+            30.2966419
+          ],
+          [
+            120.0683455,
+            30.2966552
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0740211,
+            30.312758
+          ],
+          [
+            120.074778,
+            30.313084
+          ],
+          [
+            120.0801734,
+            30.3153598
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.073472,
+            30.3125284
+          ],
+          [
+            120.0740211,
+            30.312758
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1046375,
+            30.2957196
+          ],
+          [
+            120.1058243,
+            30.295816
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1042476,
+            30.295714
+          ],
+          [
+            120.1046375,
+            30.2957196
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "bridge": "yes",
+        "highway": "motorway",
+        "lanes": "2",
+        "layer": "1",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0507517,
+            30.2998683
+          ],
+          [
+            120.0510679,
+            30.3003396
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "highway": "motorway",
+        "lanes": "2",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0452714,
+            30.2909845
+          ],
+          [
+            120.0458863,
+            30.2922171
+          ],
+          [
+            120.0465216,
+            30.2934047
+          ],
+          [
+            120.0472186,
+            30.2945532
+          ],
+          [
+            120.0487406,
+            30.2968502
+          ],
+          [
+            120.0494884,
+            30.2980229
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "highway": "motorway",
+        "lanes": "2",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0493628,
+            30.2980022
+          ],
+          [
+            120.0486319,
+            30.2968999
+          ],
+          [
+            120.0471227,
+            30.2945974
+          ],
+          [
+            120.0464384,
+            30.2934489
+          ],
+          [
+            120.0457757,
+            30.2922642
+          ],
+          [
+            120.0451583,
+            30.2910382
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "bridge": "yes",
+        "highway": "motorway",
+        "lanes": "2",
+        "layer": "1",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0509681,
+            30.3003964
+          ],
+          [
+            120.0506492,
+            30.2999194
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "highway": "motorway",
+        "lanes": "2",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0513804,
+            30.312247
+          ],
+          [
+            120.0514755,
+            30.3118821
+          ],
+          [
+            120.0526119,
+            30.3075203
+          ],
+          [
+            120.052713,
+            30.3069451
+          ],
+          [
+            120.0527749,
+            30.3064374
+          ],
+          [
+            120.0527938,
+            30.306124
+          ],
+          [
+            120.0528009,
+            30.3058612
+          ],
+          [
+            120.0527577,
+            30.3052727
+          ],
+          [
+            120.0527262,
+            30.304897
+          ],
+          [
+            120.0526007,
+            30.3040442
+          ],
+          [
+            120.0524742,
+            30.3034236
+          ],
+          [
+            120.0521052,
+            30.3023663
+          ],
+          [
+            120.0516357,
+            30.3014574
+          ],
+          [
+            120.0510095,
+            30.300458
+          ],
+          [
+            120.0509681,
+            30.3003964
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0800608,
+            30.3151372
+          ],
+          [
+            120.0804423,
+            30.3153361
+          ],
+          [
+            120.0808493,
+            30.3155103
+          ],
+          [
+            120.0813448,
+            30.3157119
+          ],
+          [
+            120.0819925,
+            30.315993
+          ],
+          [
+            120.0825977,
+            30.3162313
+          ],
+          [
+            120.0827852,
+            30.3163291
+          ],
+          [
+            120.0829786,
+            30.3164693
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "viaduct",
+        "highway": "trunk",
+        "lanes": "3",
+        "layer": "3",
+        "maxspeed": "80",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.047688,
+            30.3047
+          ],
+          [
+            120.049025,
+            30.3047491
+          ],
+          [
+            120.0507584,
+            30.3047787
+          ],
+          [
+            120.0522382,
+            30.3048124
+          ],
+          [
+            120.0527777,
+            30.3048346
+          ],
+          [
+            120.0532145,
+            30.304863
+          ],
+          [
+            120.0536139,
+            30.3048983
+          ],
+          [
+            120.0539763,
+            30.304931
+          ],
+          [
+            120.0545459,
+            30.3049948
+          ],
+          [
+            120.0549622,
+            30.305068
+          ],
+          [
+            120.0553477,
+            30.3051476
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0682336,
+            30.3106409
+          ],
+          [
+            120.0680368,
+            30.3105592
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0630698,
+            30.3083623
+          ],
+          [
+            120.0622172,
+            30.3079944
+          ],
+          [
+            120.0594015,
+            30.3068098
+          ],
+          [
+            120.0576519,
+            30.3060866
+          ],
+          [
+            120.0570622,
+            30.3058446
+          ],
+          [
+            120.0568505,
+            30.3057579
+          ],
+          [
+            120.0563936,
+            30.3055883
+          ],
+          [
+            120.0560193,
+            30.3054542
+          ],
+          [
+            120.0557785,
+            30.3053797
+          ],
+          [
+            120.0553302,
+            30.305265
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "lanes": "3",
+        "layer": "1",
+        "maxspeed": "80",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0553477,
+            30.3051476
+          ],
+          [
+            120.0555735,
+            30.3052025
+          ],
+          [
+            120.0558688,
+            30.3052653
+          ],
+          [
+            120.0562904,
+            30.3053795
+          ],
+          [
+            120.0566109,
+            30.3054923
+          ],
+          [
+            120.057347,
+            30.3057257
+          ],
+          [
+            120.0594522,
+            30.3067003
+          ],
+          [
+            120.0631242,
+            30.3082448
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0680368,
+            30.3105592
+          ],
+          [
+            120.0668175,
+            30.3100266
+          ],
+          [
+            120.0651696,
+            30.3093625
+          ],
+          [
+            120.0638413,
+            30.3088344
+          ],
+          [
+            120.0637223,
+            30.3087934
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0611948,
+            30.3070984
+          ],
+          [
+            120.0616648,
+            30.3073314
+          ],
+          [
+            120.0620214,
+            30.3074973
+          ],
+          [
+            120.0625126,
+            30.3077137
+          ],
+          [
+            120.0629563,
+            30.3078922
+          ],
+          [
+            120.0636938,
+            30.3082159
+          ],
+          [
+            120.0638844,
+            30.3084293
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "viaduct",
+        "highway": "trunk",
+        "layer": "3",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0553302,
+            30.305265
+          ],
+          [
+            120.0549843,
+            30.3051935
+          ],
+          [
+            120.0546546,
+            30.3051299
+          ],
+          [
+            120.0542069,
+            30.3050727
+          ],
+          [
+            120.0537161,
+            30.3050256
+          ],
+          [
+            120.0532132,
+            30.3049787
+          ],
+          [
+            120.0528363,
+            30.3049459
+          ],
+          [
+            120.0525232,
+            30.3049315
+          ],
+          [
+            120.0519337,
+            30.304913
+          ],
+          [
+            120.0515365,
+            30.3049054
+          ],
+          [
+            120.0510898,
+            30.3048978
+          ],
+          [
+            120.0476896,
+            30.3048072
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0658393,
+            30.3094579
+          ],
+          [
+            120.0640395,
+            30.3087679
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0640978,
+            30.3086416
+          ],
+          [
+            120.0659184,
+            30.309337
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes",
+        "source": "bing"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.073069,
+            30.3184976
+          ],
+          [
+            120.0731652,
+            30.3181755
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "紫金港北路",
+        "oneway": "yes",
+        "source": "bing"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0729288,
+            30.3189537
+          ],
+          [
+            120.073069,
+            30.3184976
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "紫金港北路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0734957,
+            30.3186702
+          ],
+          [
+            120.0733487,
+            30.3190771
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0735248,
+            30.3183598
+          ],
+          [
+            120.0734957,
+            30.3186702
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "文一西路隧道",
+        "oneway": "yes",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0503886,
+            30.2894206
+          ],
+          [
+            120.0454158,
+            30.2894835
+          ],
+          [
+            120.0435221,
+            30.2894929
+          ],
+          [
+            120.0427518,
+            30.2894867
+          ],
+          [
+            120.0421868,
+            30.2894497
+          ],
+          [
+            120.0416387,
+            30.2893837
+          ],
+          [
+            120.0410698,
+            30.2892903
+          ],
+          [
+            120.0402729,
+            30.289125
+          ],
+          [
+            120.0392432,
+            30.2888689
+          ],
+          [
+            120.0378676,
+            30.288476
+          ],
+          [
+            120.0362356,
+            30.2880067
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0645252,
+            30.2892109
+          ],
+          [
+            120.0625869,
+            30.2891864
+          ],
+          [
+            120.0615793,
+            30.2891926
+          ],
+          [
+            120.0596786,
+            30.2891619
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.076752,
+            30.2893984
+          ],
+          [
+            120.0754383,
+            30.2893877
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0754383,
+            30.2893877
+          ],
+          [
+            120.0751603,
+            30.289378
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "文一西路隧道",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0755185,
+            30.2892387
+          ],
+          [
+            120.0754795,
+            30.2892385
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "文一西路隧道",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0754795,
+            30.2892385
+          ],
+          [
+            120.0751629,
+            30.2892295
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路 Wenyi Road (West)",
+        "name:en": "Wenyi Road (West)",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0590811,
+            30.2891688
+          ],
+          [
+            120.0582153,
+            30.289168
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "lanes": "2",
+        "layer": "1",
+        "lit": "yes",
+        "name": "文一西路 Wenyi Road (West)",
+        "name:en": "Wenyi Road (West)",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0593595,
+            30.2891651
+          ],
+          [
+            120.0590811,
+            30.2891688
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.071962,
+            30.2892583
+          ],
+          [
+            120.0717967,
+            30.2892134
+          ],
+          [
+            120.0715922,
+            30.2891847
+          ],
+          [
+            120.0713823,
+            30.2891744
+          ],
+          [
+            120.070374,
+            30.289175
+          ],
+          [
+            120.0699341,
+            30.2891909
+          ],
+          [
+            120.0688892,
+            30.2891669
+          ],
+          [
+            120.0681344,
+            30.2891675
+          ],
+          [
+            120.0679068,
+            30.2891677
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "layer": "1",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0679068,
+            30.2891677
+          ],
+          [
+            120.0675611,
+            30.2891672
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0949317,
+            30.3217584
+          ],
+          [
+            120.0948893,
+            30.3217405
+          ],
+          [
+            120.0942335,
+            30.3214497
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0949957,
+            30.3216402
+          ],
+          [
+            120.0957216,
+            30.3219774
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0942335,
+            30.3214497
+          ],
+          [
+            120.0938896,
+            30.3212972
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0939334,
+            30.3212037
+          ],
+          [
+            120.0942895,
+            30.32135
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.095611,
+            30.3220444
+          ],
+          [
+            120.0949317,
+            30.3217584
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0942895,
+            30.32135
+          ],
+          [
+            120.0949957,
+            30.3216402
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0917447,
+            30.3202801
+          ],
+          [
+            120.0927215,
+            30.3206936
+          ],
+          [
+            120.0939334,
+            30.3212037
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0926439,
+            30.3207846
+          ],
+          [
+            120.0916732,
+            30.320369
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "embankment": "yes",
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0668808,
+            30.3098959
+          ],
+          [
+            120.0658393,
+            30.3094579
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "embankment": "yes",
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0659184,
+            30.309337
+          ],
+          [
+            120.0669502,
+            30.3097945
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0729496,
+            30.3203545
+          ],
+          [
+            120.0727899,
+            30.3208233
+          ],
+          [
+            120.0727594,
+            30.3209129
+          ],
+          [
+            120.0724737,
+            30.3217634
+          ],
+          [
+            120.072187,
+            30.322599
+          ],
+          [
+            120.0721598,
+            30.3226783
+          ],
+          [
+            120.0719602,
+            30.3228844
+          ],
+          [
+            120.0716279,
+            30.3240173
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0669502,
+            30.3097945
+          ],
+          [
+            120.0681027,
+            30.3102786
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0680729,
+            30.3104058
+          ],
+          [
+            120.0668808,
+            30.3098959
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0638844,
+            30.3084293
+          ],
+          [
+            120.0640196,
+            30.3084771
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0681436,
+            30.3101045
+          ],
+          [
+            120.0683288,
+            30.3101858
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0681027,
+            30.3102786
+          ],
+          [
+            120.068292,
+            30.3103616
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0682654,
+            30.3104891
+          ],
+          [
+            120.0680729,
+            30.3104058
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "lanes": "2",
+        "layer": "-2",
+        "maxspeed": "60",
+        "motorroad": "yes",
+        "name": "紫金港路隧道",
+        "oneway": "yes",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.076662,
+            30.303502
+          ],
+          [
+            120.0768476,
+            30.3017069
+          ],
+          [
+            120.0769617,
+            30.3007211
+          ],
+          [
+            120.0770065,
+            30.3003865
+          ],
+          [
+            120.0770729,
+            30.2999662
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "lanes": "2",
+        "layer": "-2",
+        "maxspeed": "60",
+        "motorroad": "yes",
+        "name": "紫金港路隧道",
+        "oneway": "yes",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0791774,
+            30.2947455
+          ],
+          [
+            120.0784569,
+            30.2966685
+          ],
+          [
+            120.078017,
+            30.2977523
+          ],
+          [
+            120.077755,
+            30.2984497
+          ],
+          [
+            120.0775416,
+            30.2989803
+          ],
+          [
+            120.0773626,
+            30.2995216
+          ],
+          [
+            120.0772902,
+            30.2997897
+          ],
+          [
+            120.077221,
+            30.3000871
+          ],
+          [
+            120.0771773,
+            30.3003336
+          ],
+          [
+            120.0771398,
+            30.300612
+          ],
+          [
+            120.0770049,
+            30.3016975
+          ],
+          [
+            120.0768263,
+            30.3035328
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "lanes": "2",
+        "layer": "-2",
+        "maxspeed": "60",
+        "motorroad": "yes",
+        "name": "紫金港路隧道",
+        "oneway": "yes",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0768263,
+            30.3035328
+          ],
+          [
+            120.0767728,
+            30.3040963
+          ],
+          [
+            120.0767335,
+            30.3045437
+          ],
+          [
+            120.076689,
+            30.3048433
+          ],
+          [
+            120.0766165,
+            30.3052449
+          ],
+          [
+            120.0762796,
+            30.307169
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "lanes": "2",
+        "layer": "-2",
+        "maxspeed": "60",
+        "motorroad": "yes",
+        "name": "紫金港路隧道",
+        "oneway": "yes",
+        "tunnel": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0761162,
+            30.3071199
+          ],
+          [
+            120.0765265,
+            30.3047907
+          ],
+          [
+            120.0765677,
+            30.3044779
+          ],
+          [
+            120.0766148,
+            30.3040237
+          ],
+          [
+            120.076662,
+            30.303502
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1026419,
+            30.289049
+          ],
+          [
+            120.1029438,
+            30.2890366
+          ],
+          [
+            120.1030922,
+            30.2890311
+          ],
+          [
+            120.1039389,
+            30.2890691
+          ],
+          [
+            120.1051829,
+            30.2891462
+          ],
+          [
+            120.1057592,
+            30.289182
+          ],
+          [
+            120.1078157,
+            30.2893069
+          ],
+          [
+            120.1088059,
+            30.2893395
+          ],
+          [
+            120.1090096,
+            30.2893621
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1059835,
+            30.2893133
+          ],
+          [
+            120.1051274,
+            30.2892625
+          ],
+          [
+            120.1049124,
+            30.289251
+          ],
+          [
+            120.104087,
+            30.2892067
+          ],
+          [
+            120.1030388,
+            30.2892387
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "bridge:name": "莲花桥",
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "layer": "1",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1026319,
+            30.2891474
+          ],
+          [
+            120.102218,
+            30.2891324
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "highway": "motorway",
+        "lanes": "2",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0506492,
+            30.2999194
+          ],
+          [
+            120.0499915,
+            30.2989594
+          ],
+          [
+            120.0498745,
+            30.2987886
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "bridge": "yes",
+        "highway": "motorway",
+        "lanes": "2",
+        "layer": "1",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0498745,
+            30.2987886
+          ],
+          [
+            120.0493628,
+            30.2980022
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "highway": "motorway",
+        "lanes": "2",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.049996,
+            30.2987657
+          ],
+          [
+            120.0500803,
+            30.2988886
+          ],
+          [
+            120.0507517,
+            30.2998683
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "杭州绕城高速",
+        "bridge": "yes",
+        "highway": "motorway",
+        "lanes": "2",
+        "layer": "1",
+        "loc_name": "杭宁高速",
+        "name": "长深高速",
+        "name:zh-Hant": "長深高速",
+        "oneway": "yes",
+        "ref": "G25;G2504"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0494884,
+            30.2980229
+          ],
+          [
+            120.049996,
+            30.2987657
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0675611,
+            30.2891672
+          ],
+          [
+            120.0669194,
+            30.2891632
+          ],
+          [
+            120.0667829,
+            30.2891624
+          ],
+          [
+            120.0659365,
+            30.28918
+          ],
+          [
+            120.0646578,
+            30.2892096
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路 Wenyi Road (West)",
+        "name:en": "Wenyi Road (West)",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0596786,
+            30.2891619
+          ],
+          [
+            120.0595272,
+            30.2891616
+          ],
+          [
+            120.0593595,
+            30.2891651
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cutting": "yes",
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "文一路隧道",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0796086,
+            30.2893168
+          ],
+          [
+            120.078516,
+            30.289285
+          ],
+          [
+            120.0781155,
+            30.2892758
+          ],
+          [
+            120.0780221,
+            30.2892736
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cutting": "yes",
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "文一路隧道",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0780333,
+            30.2891644
+          ],
+          [
+            120.0796212,
+            30.2892068
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "layer": "1",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0640395,
+            30.3087679
+          ],
+          [
+            120.0630698,
+            30.3083623
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "lanes": "3",
+        "layer": "1",
+        "maxspeed": "80",
+        "motorroad": "yes",
+        "name": "留石高架路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0631242,
+            30.3082448
+          ],
+          [
+            120.0640978,
+            30.3086416
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "60",
+        "motorroad": "yes",
+        "name": "紫金港路隧道",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0740472,
+            30.315826
+          ],
+          [
+            120.0742226,
+            30.3152965
+          ],
+          [
+            120.0743175,
+            30.3150173
+          ],
+          [
+            120.074415,
+            30.3147166
+          ],
+          [
+            120.0746518,
+            30.3139543
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0735248,
+            30.3183598
+          ],
+          [
+            120.0735754,
+            30.3182495
+          ],
+          [
+            120.07377,
+            30.3176071
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "motorroad": "yes",
+        "name": "紫金港路隧道",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0747709,
+            30.3139824
+          ],
+          [
+            120.0745329,
+            30.3147538
+          ],
+          [
+            120.074421,
+            30.3151151
+          ],
+          [
+            120.0743278,
+            30.3154015
+          ],
+          [
+            120.0741783,
+            30.3158343
+          ],
+          [
+            120.0740489,
+            30.3162303
+          ],
+          [
+            120.0737229,
+            30.3172792
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "trunk",
+        "lanes": "2",
+        "maxspeed": "60",
+        "motorroad": "yes",
+        "name": "紫金港路隧道",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0735867,
+            30.3172456
+          ],
+          [
+            120.0736545,
+            30.3170335
+          ],
+          [
+            120.0738566,
+            30.3163985
+          ],
+          [
+            120.0739459,
+            30.3161249
+          ],
+          [
+            120.0740472,
+            30.315826
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "紫金港北路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0730342,
+            30.3189834
+          ],
+          [
+            120.0731694,
+            30.3185614
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0734391,
+            30.3181865
+          ],
+          [
+            120.0734051,
+            30.3182932
+          ],
+          [
+            120.0733388,
+            30.3186162
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "紫金港北路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0733388,
+            30.3186162
+          ],
+          [
+            120.0731994,
+            30.3190282
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港路隧道",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0737229,
+            30.3172792
+          ],
+          [
+            120.0734391,
+            30.3181865
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0732965,
+            30.318133
+          ],
+          [
+            120.0733635,
+            30.3179033
+          ],
+          [
+            120.0734681,
+            30.3176168
+          ],
+          [
+            120.0735867,
+            30.3172456
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "trunk",
+        "lanes": "3",
+        "lit": "yes",
+        "motorroad": "yes",
+        "name": "紫金港立交",
+        "name:en": "Zijinggang Road",
+        "name:zh": "紫金港立交",
+        "name:zh-Latn-pinyin": "Zǐjīnggǎng Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0797363,
+            30.2928623
+          ],
+          [
+            120.0799011,
+            30.2923289
+          ],
+          [
+            120.0800641,
+            30.2917991
+          ],
+          [
+            120.0802053,
+            30.2913276
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "trunk",
+        "lanes": "3",
+        "lit": "yes",
+        "motorroad": "yes",
+        "name": "紫金港立交",
+        "name:en": "Zijinggang Road",
+        "name:zh": "紫金港立交",
+        "name:zh-Latn-pinyin": "Zǐjīnggǎng Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0801334,
+            30.2919837
+          ],
+          [
+            120.0799439,
+            30.2925748
+          ],
+          [
+            120.0798477,
+            30.2928835
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "trunk",
+        "lanes": "3",
+        "lit": "yes",
+        "motorroad": "yes",
+        "name": "紫金港立交",
+        "name:en": "Zijinggang Road",
+        "name:zh": "紫金港立交",
+        "name:zh-Latn-pinyin": "Zǐjīnggǎng Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0803122,
+            30.2913503
+          ],
+          [
+            120.0801334,
+            30.2919837
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0971685,
+            30.3224791
+          ],
+          [
+            120.0974962,
+            30.3226783
+          ],
+          [
+            120.1015646,
+            30.3240693
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0942027,
+            30.3211111
+          ],
+          [
+            120.0949189,
+            30.3214293
+          ],
+          [
+            120.0960966,
+            30.3220472
+          ],
+          [
+            120.0961892,
+            30.3220958
+          ],
+          [
+            120.0963165,
+            30.3221561
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0940388,
+            30.3210383
+          ],
+          [
+            120.0942027,
+            30.3211111
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0938289,
+            30.3214394
+          ],
+          [
+            120.0932517,
+            30.321199
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0940008,
+            30.321511
+          ],
+          [
+            120.0938289,
+            30.3214394
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "石祥西路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0640196,
+            30.3084771
+          ],
+          [
+            120.065296,
+            30.3089202
+          ],
+          [
+            120.0661232,
+            30.3092665
+          ],
+          [
+            120.0670303,
+            30.3096494
+          ],
+          [
+            120.0675803,
+            30.3098722
+          ],
+          [
+            120.0681436,
+            30.3101045
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0751603,
+            30.289378
+          ],
+          [
+            120.0740106,
+            30.2893603
+          ],
+          [
+            120.0724176,
+            30.2893458
+          ],
+          [
+            120.071962,
+            30.2892583
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0911739,
+            30.3132804
+          ],
+          [
+            120.0914602,
+            30.3116038
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0889241,
+            30.3201678
+          ],
+          [
+            120.0891803,
+            30.3194577
+          ],
+          [
+            120.0893133,
+            30.3191095
+          ],
+          [
+            120.0900669,
+            30.3173411
+          ],
+          [
+            120.0901433,
+            30.3171618
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0861484,
+            30.289225
+          ],
+          [
+            120.0857334,
+            30.2892446
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0879967,
+            30.3225437
+          ],
+          [
+            120.0886619,
+            30.3208634
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0886619,
+            30.3208634
+          ],
+          [
+            120.0888256,
+            30.3204499
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0932796,
+            30.3008553
+          ],
+          [
+            120.093283,
+            30.30116
+          ],
+          [
+            120.093299,
+            30.3022222
+          ],
+          [
+            120.0933007,
+            30.3023505
+          ],
+          [
+            120.0932954,
+            30.3024057
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0932708,
+            30.2998356
+          ],
+          [
+            120.0932796,
+            30.3008553
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0932692,
+            30.2970684
+          ],
+          [
+            120.0932694,
+            30.297218
+          ],
+          [
+            120.0932693,
+            30.2974394
+          ],
+          [
+            120.0932685,
+            30.2985264
+          ],
+          [
+            120.0932685,
+            30.2986146
+          ],
+          [
+            120.0932677,
+            30.2997835
+          ],
+          [
+            120.0932708,
+            30.2998356
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0917685,
+            30.310126
+          ],
+          [
+            120.0919625,
+            30.3092787
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0914602,
+            30.3116038
+          ],
+          [
+            120.0917685,
+            30.310126
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0910869,
+            30.3137092
+          ],
+          [
+            120.0911024,
+            30.3136366
+          ],
+          [
+            120.0911332,
+            30.3134919
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0931033,
+            30.3024066
+          ],
+          [
+            120.0931042,
+            30.3023513
+          ],
+          [
+            120.0931066,
+            30.3022228
+          ],
+          [
+            120.0931223,
+            30.3013531
+          ],
+          [
+            120.0931267,
+            30.3011092
+          ],
+          [
+            120.0930903,
+            30.3000914
+          ],
+          [
+            120.0930826,
+            30.2998756
+          ],
+          [
+            120.0930821,
+            30.2996681
+          ],
+          [
+            120.0930826,
+            30.2993387
+          ],
+          [
+            120.0930838,
+            30.2974423
+          ],
+          [
+            120.0930844,
+            30.2972967
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0919817,
+            30.3091814
+          ],
+          [
+            120.0919952,
+            30.3091103
+          ],
+          [
+            120.0921374,
+            30.3083614
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0922683,
+            30.308399
+          ],
+          [
+            120.0921149,
+            30.3092077
+          ],
+          [
+            120.0920966,
+            30.3093058
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0932954,
+            30.3024057
+          ],
+          [
+            120.093292,
+            30.3025176
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0547932,
+            30.2981699
+          ],
+          [
+            120.05329,
+            30.2982604
+          ],
+          [
+            120.0529724,
+            30.2982795
+          ],
+          [
+            120.0505881,
+            30.2983734
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0933293,
+            30.2914336
+          ],
+          [
+            120.0934892,
+            30.2905967
+          ],
+          [
+            120.0938486,
+            30.2887514
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0931064,
+            30.2925999
+          ],
+          [
+            120.0933293,
+            30.2914336
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0939417,
+            30.2887494
+          ],
+          [
+            120.0933224,
+            30.2921822
+          ],
+          [
+            120.0932472,
+            30.292599
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0546204,
+            30.2979332
+          ],
+          [
+            120.0562182,
+            30.2978365
+          ],
+          [
+            120.0570504,
+            30.2977862
+          ],
+          [
+            120.0577129,
+            30.2977934
+          ],
+          [
+            120.0592486,
+            30.2977104
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0505827,
+            30.2982441
+          ],
+          [
+            120.0512802,
+            30.2982154
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0638294,
+            30.2970989
+          ],
+          [
+            120.0633739,
+            30.2972016
+          ],
+          [
+            120.0624283,
+            30.2974291
+          ],
+          [
+            120.0613754,
+            30.2976764
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0654099,
+            30.2967918
+          ],
+          [
+            120.0652227,
+            30.2968139
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1089955,
+            30.289549
+          ],
+          [
+            120.1087677,
+            30.289455
+          ],
+          [
+            120.1061219,
+            30.2893268
+          ],
+          [
+            120.1059835,
+            30.2893133
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.102218,
+            30.2891324
+          ],
+          [
+            120.1012217,
+            30.2891026
+          ],
+          [
+            120.1006548,
+            30.2890856
+          ],
+          [
+            120.0985686,
+            30.2889601
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0722926,
+            30.2962792
+          ],
+          [
+            120.0726052,
+            30.2962268
+          ],
+          [
+            120.0732657,
+            30.296116
+          ],
+          [
+            120.0738314,
+            30.2960134
+          ],
+          [
+            120.0742676,
+            30.2959342
+          ],
+          [
+            120.0751417,
+            30.2957686
+          ],
+          [
+            120.0753242,
+            30.2957331
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0689687,
+            30.2966557
+          ],
+          [
+            120.0696333,
+            30.296652
+          ],
+          [
+            120.0702905,
+            30.2966113
+          ],
+          [
+            120.0705299,
+            30.2965776
+          ],
+          [
+            120.0707178,
+            30.2965511
+          ],
+          [
+            120.070772,
+            30.2965435
+          ],
+          [
+            120.0719601,
+            30.296345
+          ],
+          [
+            120.0720109,
+            30.2963349
+          ],
+          [
+            120.0722926,
+            30.2962792
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0646578,
+            30.2892096
+          ],
+          [
+            120.0645252,
+            30.2892109
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0930844,
+            30.2972967
+          ],
+          [
+            120.0915754,
+            30.2972728
+          ],
+          [
+            120.0910197,
+            30.2972699
+          ],
+          [
+            120.0902936,
+            30.2972702
+          ],
+          [
+            120.0894668,
+            30.2972158
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0930997,
+            30.3025145
+          ],
+          [
+            120.0931033,
+            30.3024066
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0723217,
+            30.2964067
+          ],
+          [
+            120.0720397,
+            30.2964711
+          ],
+          [
+            120.0720128,
+            30.2964772
+          ],
+          [
+            120.0710063,
+            30.296646
+          ],
+          [
+            120.0704502,
+            30.296724
+          ],
+          [
+            120.0698291,
+            30.296775
+          ],
+          [
+            120.0693207,
+            30.2967954
+          ],
+          [
+            120.0690629,
+            30.2967946
+          ],
+          [
+            120.0690157,
+            30.2967945
+          ],
+          [
+            120.0688158,
+            30.2967939
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0932483,
+            30.2957418
+          ],
+          [
+            120.0932669,
+            30.2969967
+          ],
+          [
+            120.0932692,
+            30.2970684
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0894617,
+            30.2970752
+          ],
+          [
+            120.0899916,
+            30.2970058
+          ],
+          [
+            120.091307,
+            30.2969966
+          ],
+          [
+            120.0919019,
+            30.2969987
+          ],
+          [
+            120.0930837,
+            30.296996
+          ],
+          [
+            120.0932692,
+            30.2970684
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "余杭塘路",
+        "name:en": "Yuhangtang Road",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0687705,
+            30.2966559
+          ],
+          [
+            120.0689687,
+            30.2966557
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "古墩路",
+        "name:en": "Gudun Road",
+        "name:zh": "古墩路",
+        "name:zh-Latn-pinyin": "Gǔdūn Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0888256,
+            30.3204499
+          ],
+          [
+            120.0889241,
+            30.3201678
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "maxspeed": "60",
+        "name": "莫干山路",
+        "name:en": "Moganshan Road",
+        "name:zh": "莫干山路",
+        "name:zh-Latn-pinyin": "Mògànshān Lù",
+        "oneway": "yes",
+        "source": "survey",
+        "stopping": "no"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1040705,
+            30.3226776
+          ],
+          [
+            120.1043325,
+            30.322371
+          ],
+          [
+            120.1043922,
+            30.3223011
+          ],
+          [
+            120.1052663,
+            30.3213014
+          ],
+          [
+            120.105301,
+            30.3212642
+          ],
+          [
+            120.1059924,
+            30.3204643
+          ],
+          [
+            120.1063984,
+            30.3199692
+          ],
+          [
+            120.1066264,
+            30.3197151
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "maxspeed": "60",
+        "name": "莫干山路",
+        "name:en": "Moganshan Road",
+        "name:zh": "莫干山路",
+        "name:zh-Latn-pinyin": "Mògànshān Lù",
+        "oneway": "yes",
+        "source": "survey",
+        "stopping": "no",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1067931,
+            30.3197058
+          ],
+          [
+            120.1067271,
+            30.3197898
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "trunk",
+        "lanes": "3",
+        "lit": "yes",
+        "motorroad": "yes",
+        "name": "紫金港路隧道",
+        "name:en": "Zijinggang Road",
+        "name:zh": "紫金港路隧道",
+        "name:zh-Latn-pinyin": "Zǐjīnggǎng Lù",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0796288,
+            30.2932145
+          ],
+          [
+            120.0797363,
+            30.2928623
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0731694,
+            30.3185614
+          ],
+          [
+            120.0732687,
+            30.3182285
+          ],
+          [
+            120.0732965,
+            30.318133
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.07377,
+            30.3176071
+          ],
+          [
+            120.0742165,
+            30.3161328
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "cycleway": "lane",
+        "highway": "primary",
+        "lanes": "2",
+        "lit": "yes",
+        "name": "文一西路",
+        "name:en": "Wenyi West Road",
+        "name:zh": "文一西路",
+        "name:zh-Latn-pinyin": "Wényī Xī Lù",
+        "oneway": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1030388,
+            30.2892387
+          ],
+          [
+            120.1029048,
+            30.2892132
+          ],
+          [
+            120.1026319,
+            30.2891474
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "maxspeed": "60",
+        "name": "莫干山路",
+        "name:en": "Moganshan Road",
+        "name:zh": "莫干山路",
+        "name:zh-Latn-pinyin": "Mògànshān Lù",
+        "oneway": "yes",
+        "source": "survey",
+        "stopping": "no"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1066264,
+            30.3197151
+          ],
+          [
+            120.1066918,
+            30.319645
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "maxspeed": "60",
+        "name": "莫干山路",
+        "name:en": "Moganshan Road",
+        "name:zh": "莫干山路",
+        "name:zh-Latn-pinyin": "Mògànshān Lù",
+        "oneway": "yes",
+        "source": "survey",
+        "stopping": "no"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.1066918,
+            30.319645
+          ],
+          [
+            120.1071105,
+            30.3191554
+          ],
+          [
+            120.1074761,
+            30.318741
+          ],
+          [
+            120.1081649,
+            30.3179602
+          ],
+          [
+            120.1085489,
+            30.3174981
+          ],
+          [
+            120.1089009,
+            30.3171084
+          ],
+          [
+            120.1096447,
+            30.3162567
+          ],
+          [
+            120.1097605,
+            30.3161421
+          ],
+          [
+            120.1100076,
+            30.3159189
+          ],
+          [
+            120.110356,
+            30.31561
+          ],
+          [
+            120.1104081,
+            30.3155688
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "maxspeed": "60",
+        "name": "莫干山路",
+        "name:en": "Moganshan Road",
+        "name:zh": "莫干山路",
+        "name:zh-Latn-pinyin": "Mògànshān Lù",
+        "oneway": "yes",
+        "source": "survey",
+        "stopping": "no",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.110512,
+            30.3156506
+          ],
+          [
+            120.1099683,
+            30.3161204
+          ],
+          [
+            120.1097206,
+            30.3163725
+          ],
+          [
+            120.1094303,
+            30.3166931
+          ],
+          [
+            120.1088413,
+            30.3173531
+          ],
+          [
+            120.1082266,
+            30.3180803
+          ],
+          [
+            120.107953,
+            30.3183906
+          ],
+          [
+            120.1067931,
+            30.3197058
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "highway": "primary",
+        "name": "紫金港北路",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            120.0733487,
+            30.3190771
+          ],
+          [
+            120.0730559,
+            30.3200122
+          ],
+          [
+            120.0729496,
+            30.3203545
+          ]
+        ]
+      }
+    }
+  ]
+}

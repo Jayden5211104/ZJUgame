@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浙大模拟器 - 背景故事</title>
+    <link rel="stylesheet" href="beginning.css">
+</head>
+<body>
+    <div id="beginning-app">
+        <div class="loading-screen">
+            <div class="loading-spinner"></div>
+            <p>加载中...</p>
+        </div>
+    </div>
+
+    <!-- 跳过按钮 -->
+    <button class="skip-btn" onclick="BeginningSystem.skip()" title="使用默认设定跳过背景故事">
+        跳过 ⏭
+    </button>
+
+    <script src="beginning.js?v=3"></script>
+    <script>
+        // 完成后通知父窗口
+        function completeBeginning(initialState) {
+            // 如果在 iframe 中，通知父窗口
+            if (window.parent !== window) {
+                window.parent.postMessage({
+                    type: 'BEGINNING_COMPLETE',
+                    initialState: initialState
+                }, '*');
+            } else {
+                // 如果是独立页面，跳转到主游戏
+                localStorage.setItem('zju_initial_state', JSON.stringify(initialState));
+                window.location.href = '../index.html';
+            }
+        }
+
+        // 启动背景故事系统
+        BeginningSystem.start(completeBeginning);
+    </script>
+</body>
+</html>

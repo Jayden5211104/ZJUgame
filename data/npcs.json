@@ -1,0 +1,372 @@
+{
+  "npcs": [
+    {
+      "id": "professor_wang",
+      "name": "王教授",
+      "avatar": "👨‍🏫",
+      "type": "academic",
+      "description": "严格但公正的高数教授",
+      "initialAffinity": 0,
+      "affinityDecayRate": 2,
+      "affinityDecayInterval": 4,
+      "encounterConditions": {
+        "locations": ["library", "east", "west"],
+        "baseProbability": 0.15,
+        "weekRange": [1, 16]
+      },
+      "interactions": [
+        {
+          "id": "ask_question",
+          "name": "请教问题",
+          "icon": "❓",
+          "unlockAffinity": -100,
+          "statRequirements": {
+            "gpa": 2.0
+          },
+          "outcomes": [
+            {
+              "condition": { "gpa": 3.8 },
+              "probability": 1.0,
+              "affinityChange": 8,
+              "effects": { "gpa": 0.15, "happiness": 5 },
+              "text": "教授很欣赏你的好学,耐心解答了你的问题,还推荐了几本参考书"
+            },
+            {
+              "condition": { "gpa": 3.0 },
+              "probability": 1.0,
+              "affinityChange": 5,
+              "effects": { "gpa": 0.1, "happiness": 3 },
+              "text": "教授认真解答了你的问题"
+            },
+            {
+              "condition": { "gpa": 2.0 },
+              "probability": 1.0,
+              "affinityChange": 2,
+              "effects": { "gpa": 0.05 },
+              "text": "教授简单指点了你,建议你多看书"
+            }
+          ]
+        },
+        {
+          "id": "research_assistant",
+          "name": "申请科研助理",
+          "icon": "🔬",
+          "unlockAffinity": 40,
+          "statRequirements": { "gpa": 3.8, "network": 50 },
+          "oneTimeOnly": true,
+          "outcomes": [
+            {
+              "condition": { "gpa": 4.0 },
+              "probability": 0.8,
+              "affinityChange": 20,
+              "effects": { "gpa": 0.3, "money": 2000, "network": 20, "body": -10, "hair": -5 },
+              "text": "教授同意让你加入课题组!虽然辛苦但收获很大",
+              "setFlag": "research_path"
+            },
+            {
+              "condition": {},
+              "probability": 0.2,
+              "affinityChange": -5,
+              "effects": { "happiness": -10 },
+              "text": "教授表示课题组暂时没有名额,让你下学期再试试"
+            }
+          ]
+        },
+        {
+          "id": "recommendation_letter",
+          "name": "请求推荐信",
+          "icon": "📝",
+          "unlockAffinity": 60,
+          "statRequirements": { "gpa": 3.9 },
+          "requiresFlag": "research_path",
+          "oneTimeOnly": true,
+          "outcomes": [
+            {
+              "condition": {},
+              "probability": 1.0,
+              "affinityChange": 10,
+              "effects": { "network": 30 },
+              "text": "教授欣然同意为你写推荐信,这对你的未来很有帮助!",
+              "setFlag": "professor_recommendation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roommate_li",
+      "name": "李室友",
+      "avatar": "🧑",
+      "type": "social",
+      "description": "热情开朗的室友,游戏高手",
+      "initialAffinity": 20,
+      "affinityDecayRate": 3,
+      "affinityDecayInterval": 3,
+      "encounterConditions": {
+        "locations": ["dorm"],
+        "baseProbability": 0.3
+      },
+      "interactions": [
+        {
+          "id": "play_games",
+          "name": "一起打游戏",
+          "icon": "🎮",
+          "unlockAffinity": 0,
+          "outcomes": [
+            {
+              "condition": { "happiness": 50 },
+              "affinityChange": 8,
+              "effects": { "happiness": 15, "network": 5, "body": -5, "gpa": -0.05, "hair": -2 },
+              "text": "和室友开黑到深夜,很开心但有点累"
+            }
+          ]
+        },
+        {
+          "id": "heart_to_heart",
+          "name": "深夜谈心",
+          "icon": "💭",
+          "unlockAffinity": 30,
+          "outcomes": [
+            {
+              "condition": {},
+              "affinityChange": 10,
+              "effects": { "happiness": 20, "network": 10 },
+              "text": "你们聊了很多,室友分享了他的故事,你们的关系更近了"
+            }
+          ]
+        },
+        {
+          "id": "borrow_money",
+          "name": "借点生活费",
+          "icon": "💰",
+          "unlockAffinity": 40,
+          "statRequirements": { "money": -200 },
+          "outcomes": [
+            {
+              "condition": {},
+              "affinityChange": -15,
+              "effects": { "money": 500 },
+              "text": "室友借给你500元应急,记得还哦",
+              "setFlag": "debt_to_roommate_500"
+            }
+          ]
+        },
+        {
+          "id": "return_money",
+          "name": "还钱",
+          "icon": "💵",
+          "unlockAffinity": -100,
+          "requiresFlag": "debt_to_roommate_500",
+          "statRequirements": { "money": 500 },
+          "outcomes": [
+            {
+              "condition": {},
+              "affinityChange": 20,
+              "effects": { "money": -500 },
+              "text": "室友很高兴你主动还钱,对你更信任了",
+              "clearFlag": "debt_to_roommate_500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canteen_aunt",
+      "name": "食堂阿姨",
+      "avatar": "👵",
+      "type": "life",
+      "description": "慈祥的食堂阿姨,手抖程度随好感度变化",
+      "initialAffinity": 10,
+      "affinityDecayRate": 1,
+      "affinityDecayInterval": 5,
+      "encounterConditions": {
+        "locations": ["canteen"],
+        "baseProbability": 0.25
+      },
+      "interactions": [
+        {
+          "id": "chat",
+          "name": "闲聊几句",
+          "icon": "💬",
+          "unlockAffinity": -100,
+          "outcomes": [
+            {
+              "condition": {},
+              "affinityChange": 3,
+              "effects": { "happiness": 5 },
+              "text": "阿姨关心地问你最近学习怎么样,还叮嘱你要按时吃饭"
+            }
+          ]
+        },
+        {
+          "id": "get_meal",
+          "name": "打饭",
+          "icon": "🍱",
+          "unlockAffinity": -100,
+          "outcomes": [
+            {
+              "condition": { "affinity": 60 },
+              "affinityChange": 2,
+              "effects": { "body": 18, "money": -8, "happiness": 12 },
+              "text": "阿姨手一抖,给你多打了好多肉!今天吃得特别满足"
+            },
+            {
+              "condition": { "affinity": 30 },
+              "affinityChange": 1,
+              "effects": { "body": 12, "money": -10, "happiness": 5 },
+              "text": "阿姨给你打了正常分量,还多给了点菜"
+            },
+            {
+              "condition": {},
+              "affinityChange": 0,
+              "effects": { "body": 8, "money": -10 },
+              "text": "正常分量的一餐"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mysterious_senior",
+      "name": "神秘学姐",
+      "avatar": "👩‍🎓",
+      "type": "special",
+      "description": "传说中的学神学姐,总是在图书馆最深处",
+      "initialAffinity": 0,
+      "affinityDecayRate": 0,
+      "affinityDecayInterval": 999,
+      "encounterConditions": {
+        "locations": ["library"],
+        "baseProbability": 0.05,
+        "weekRange": [8, 15],
+        "statRequirements": { "gpa": 3.5 },
+        "maxEncountersPerSemester": 2
+      },
+      "interactions": [
+        {
+          "id": "get_notes",
+          "name": "请教学习方法",
+          "icon": "📖",
+          "unlockAffinity": -100,
+          "outcomes": [
+            {
+              "condition": { "gpa": 4.0 },
+              "affinityChange": 15,
+              "effects": { "gpa": 0.25, "network": 15, "happiness": 10 },
+              "text": "学姐欣赏你的努力,分享了她的笔记和学习经验,还留了联系方式",
+              "setFlag": "senior_mentorship"
+            },
+            {
+              "condition": { "gpa": 3.5 },
+              "affinityChange": 8,
+              "effects": { "gpa": 0.15, "happiness": 5 },
+              "text": "学姐给了你一些学习建议,很有启发"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "club_senior",
+      "name": "社团学长",
+      "avatar": "🎨",
+      "type": "social",
+      "description": "活跃的社团负责人,人脉广泛",
+      "initialAffinity": 0,
+      "affinityDecayRate": 2,
+      "affinityDecayInterval": 4,
+      "encounterConditions": {
+        "locations": ["east", "west", "gym"],
+        "baseProbability": 0.12,
+        "weekRange": [1, 16]
+      },
+      "interactions": [
+        {
+          "id": "join_club",
+          "name": "加入社团",
+          "icon": "✨",
+          "unlockAffinity": 0,
+          "oneTimeOnly": true,
+          "outcomes": [
+            {
+              "condition": {},
+              "affinityChange": 20,
+              "effects": { "network": 25, "happiness": 15, "money": -100 },
+              "text": "学长热情地欢迎你加入社团,介绍了很多新朋友",
+              "setFlag": "club_member"
+            }
+          ]
+        },
+        {
+          "id": "club_activity",
+          "name": "参加社团活动",
+          "icon": "🎪",
+          "unlockAffinity": 20,
+          "requiresFlag": "club_member",
+          "outcomes": [
+            {
+              "condition": {},
+              "affinityChange": 5,
+              "effects": { "network": 10, "happiness": 12, "body": -5, "money": -50 },
+              "text": "社团活动很有趣,认识了更多志同道合的朋友"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "counselor",
+      "name": "辅导员",
+      "avatar": "👔",
+      "type": "academic",
+      "description": "负责任的辅导员老师",
+      "initialAffinity": 10,
+      "affinityDecayRate": 1,
+      "affinityDecayInterval": 6,
+      "encounterConditions": {
+        "locations": ["east", "west"],
+        "baseProbability": 0.08,
+        "weekRange": [1, 16]
+      },
+      "interactions": [
+        {
+          "id": "report_situation",
+          "name": "汇报情况",
+          "icon": "📋",
+          "unlockAffinity": -100,
+          "outcomes": [
+            {
+              "condition": { "gpa": 3.5, "network": 60, "body": 60 },
+              "affinityChange": 10,
+              "effects": { "happiness": 10, "network": 5 },
+              "text": "辅导员很满意你的全面发展,表扬了你"
+            },
+            {
+              "condition": {},
+              "affinityChange": 3,
+              "effects": { "happiness": 3 },
+              "text": "辅导员了解了你的情况,鼓励你继续努力"
+            }
+          ]
+        },
+        {
+          "id": "scholarship_recommendation",
+          "name": "申请奖学金推荐",
+          "icon": "🏆",
+          "unlockAffinity": 50,
+          "statRequirements": { "gpa": 3.8, "network": 70 },
+          "oneTimeOnly": true,
+          "outcomes": [
+            {
+              "condition": {},
+              "affinityChange": 15,
+              "effects": { "money": 5000, "network": 20 },
+              "text": "辅导员为你写了推荐信,你成功获得了奖学金!",
+              "setFlag": "scholarship_winner"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

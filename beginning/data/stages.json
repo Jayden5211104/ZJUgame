@@ -1,0 +1,39 @@
+{
+  "stages": [
+    {
+      "id": "birth",
+      "title": "出生 (2006年)",
+      "narrative": "2006年夏天，伴随一声啼哭，你来到了这个世界。父母看着你，眼中满是期待。你出生在一个怎样的家庭？这将决定你的起点，影响成长环境和人生视野。",
+      "background": "bg_birth.jpg",
+      "dataFile": "birth.json"
+    },
+    {
+      "id": "childhood",
+      "title": "童年 (2012年)",
+      "narrative": "六岁的你，背着小书包踏进小学大门。童年是无忧无虑的时光，也是性格形成的关键期。你结识了第一批朋友，培养了最初的兴趣爱好。",
+      "background": "bg_childhood.jpg",
+      "dataFile": "childhood.json"
+    },
+    {
+      "id": "middle",
+      "title": "初中 (2018年)",
+      "narrative": "十二岁的你步入初中校园，青春期开始了，学业压力也真正到来。课程更加复杂，竞争愈发激烈。这三年是从少年到青年的过渡期。",
+      "background": "bg_middle.jpg",
+      "dataFile": "middle.json"
+    },
+    {
+      "id": "high",
+      "title": "高中 (2021-2024年)",
+      "narrative": "十五岁的你踏进高中校门，迎接人生最重要的三年。高考倒计时牌高挂，每天早起晚归、题海战术，一切为了考上理想大学。",
+      "background": "bg_high.jpg",
+      "dataFile": "high.json"
+    },
+    {
+      "id": "gaokao",
+      "title": "高考 (2024年6月)",
+      "narrative": "2024年6月7日，高考第一天。考场内你握着笔，深吸一口气翻开试卷。十二年寒窗苦读，都为了这一刻。最终，浙江大学的录取通知书来了！",
+      "background": "bg_gaokao.jpg",
+      "dataFile": "gaokao.json"
+    }
+  ]
+}

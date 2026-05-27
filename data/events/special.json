@@ -1,0 +1,60 @@
+{
+  "category": "special",
+  "events": [
+    {
+      "id": "event_special_001",
+      "title": "群聊乌龙抉择",
+      "trigger": { "slots": ["social"], "probability": 0.15, "conditions": {} },
+      "location": { "name": "宿舍", "coords": [30.3045, 120.0870], "icon": "📱" },
+      "scene": { "text": "学院大群有人发帖子，众人跟风刷屏，你指尖悬在发送键上...", "tags": ["群聊乌龙"] },
+      "choices": [
+        { "id": "choice_1", "text": "手速跟帖", "hint": "跟风发送", "result": { "text": "乌龙曝光后全群静默——你发错了内容！社死现场...", "effects": { "happiness": -10, "network": -5 } } },
+        { "id": "choice_2", "text": "默默截图发小群求证，未跟风", "hint": "谨慎行事", "result": { "text": "群友爆笑澄清时你暗自点赞，收获人间清醒室友夸奖", "effects": { "happiness": 3, "network": 5 } } }
+      ]
+    },
+    {
+      "id": "event_special_002",
+      "title": "笔试按钮抉择",
+      "trigger": { "slots": ["study"], "probability": 0.1, "conditions": {} },
+      "location": { "name": "宿舍", "coords": [30.3045, 120.0870], "icon": "💻" },
+      "scene": { "text": "牛客网实习笔试中，两道编程题刚打开，右下角突现神秘按钮，心跳加速...", "tags": ["笔试"] },
+      "choices": [
+        { "id": "choice_1", "text": "肯定是开始键！果断猛戳", "hint": "直觉行动", "result": { "text": "弹窗提交成功——答题时长1秒！简历石沉大海...", "effects": { "happiness": -15, "network": -3 } } },
+        { "id": "choice_2", "text": "深呼吸，仔细排查界面角落", "hint": "冷静观察", "result": { "text": "找到开始答题按钮，冷静作答通关！HR邮件秒回，获得面试机会", "effects": { "happiness": 8, "network": 4 } } }
+      ]
+    },
+    {
+      "id": "event_special_003",
+      "title": "地铁省电抉择",
+      "trigger": { "slots": ["leisure"], "probability": 0.2, "conditions": {} },
+      "location": { "name": "地铁", "coords": [30.2900, 120.1000], "icon": "🚇" },
+      "scene": { "text": "返校地铁上手机电量1%，你想开省电模式，手指在屏幕边缘试探...", "tags": ["闪光灯社死"] },
+      "choices": [
+        { "id": "choice_1", "text": "专注操作省电模式", "hint": "紧急操作", "result": { "text": "误触闪光灯！对面大叔警惕盯你三秒...下车后狂刷手机压惊", "effects": { "happiness": -8, "network": -2 } } },
+        { "id": "choice_2", "text": "收起手机，默念撑到出站", "hint": "放弃操作", "result": { "text": "出站瞬间电量归零，但全程无事发生！下次充电宝焊手上", "effects": { "happiness": 3 } } }
+      ]
+    },
+    {
+      "id": "event_special_004",
+      "title": "组会投屏抉择",
+      "trigger": { "slots": ["study"], "probability": 0.15, "conditions": {} },
+      "location": { "name": "实验楼", "coords": [30.3088, 120.0905], "icon": "🖥️" },
+      "scene": { "text": "组会汇报结束，你松口气想摸鱼看寝室群，手机刚亮屏...", "tags": ["投屏"] },
+      "choices": [
+        { "id": "choice_1", "text": "直接点开群聊", "hint": "放飞自我", "result": { "text": "群聊内容投屏全场！导师笑：我读博时群名更野~ 尴尬中带点亲切", "effects": { "happiness": -8, "network": 3 } } },
+        { "id": "choice_2", "text": "警觉扫了眼投影仪，缩回手指", "hint": "及时止损", "result": { "text": "发现投屏未断！秒退界面，冷汗涔涔。当晚请室友喝奶茶压惊", "effects": { "happiness": 5, "money": -15 } } }
+      ]
+    },
+    {
+      "id": "event_special_005",
+      "title": "图书馆耳机外放事件",
+      "trigger": { "slots": ["leisure", "study"], "probability": 0.2, "conditions": {} },
+      "location": { "name": "图书馆", "coords": [30.3085, 120.0875], "icon": "🎧" },
+      "scene": { "text": "在图书馆美美插好耳机决定休闲一会，然而你不知道的是，一场突如其来的外放正在悄然酝酿...你要打开网易云音乐", "tags": ["耳机外放", "图书馆"] },
+      "choices": [
+        { "id": "choice_1", "text": "按下喜欢的DJ音乐播放按钮", "hint": "开始放松", "result": { "text": "在你对面睡觉的老哥从桌子上爬起来和你对视。摘下耳机后，发现耳机在外放...", "effects": { "happiness": -10, "network": -4 } } },
+        { "id": "choice_2", "text": "没有按，准备去倒水", "hint": "临时起意", "result": { "text": "在放下耳机的一瞬间，耳机插头掉落。发现耳机刚才没插紧，幸好没播放音乐", "effects": { "happiness": 5 } } }
+      ]
+    }
+  ]
+}

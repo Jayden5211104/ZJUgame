@@ -1,0 +1,60 @@
+{
+  "category": "life",
+  "events": [
+    {
+      "id": "event_life_001",
+      "title": "校园出行抉择",
+      "trigger": { "slots": ["study", "social"], "probability": 0.3, "conditions": {} },
+      "location": { "name": "东教学区", "coords": [30.3095, 120.0890], "icon": "🚌" },
+      "scene": { "text": "你要从紫金港东教学区去西教学区上课，还有10分钟上课，距离较远，纠结坐小白、宝宝巴士，还是骑小龟...", "tags": ["小白", "小龟", "宝宝巴士"] },
+      "choices": [
+        { "id": "choice_1", "text": "坐小白/宝宝巴士，省时省力", "hint": "公共交通", "result": { "text": "顺利赶上上课！但小白/宝宝巴士人太多，挤得不舒服...", "effects": { "body": 2, "happiness": -1 } } },
+        { "id": "choice_2", "text": "骑小龟，灵活快捷", "hint": "自由出行", "result": { "text": "顺利赶上上课，还提前5分钟到！但路上遇到浙大妖风，差点被吹倒", "effects": { "body": -3, "happiness": 3 } } }
+      ]
+    },
+    {
+      "id": "event_life_002",
+      "title": "三墩镇职业技术学院吐槽现场",
+      "trigger": { "slots": ["social", "leisure"], "probability": 0.2, "conditions": {} },
+      "location": { "name": "校外", "coords": [30.3100, 120.0950], "icon": "🗣️" },
+      "scene": { "text": "校外人员问你在哪上学，你说浙江大学，对方反问：是不是三墩镇职业技术学院？听说你们学校食堂特别好...", "tags": ["三墩镇职业技术学院"] },
+      "choices": [
+        { "id": "choice_1", "text": "笑着承认，还安利对方去堕落街吃大鸡腿", "hint": "自嘲玩梗", "result": { "text": "对方觉得你很亲切，成功安利浙大美食！解锁美食推广大使成就", "effects": { "network": 1, "happiness": 5 } } },
+        { "id": "choice_2", "text": "严肃纠正：是浙江大学，不是职业技术学院", "hint": "维护校誉", "result": { "text": "对方有点尴尬，快速离开。但维护了学校排面，心里美滋滋", "effects": { "network": -1, "happiness": 2 } } }
+      ]
+    },
+    {
+      "id": "event_life_003",
+      "title": "科研实验翻车吐槽",
+      "trigger": { "slots": ["study"], "probability": 0.25, "conditions": {} },
+      "location": { "name": "实验楼", "coords": [30.3088, 120.0905], "icon": "🔬" },
+      "scene": { "text": "你在实验室做科研实验，连续失败3次，导师过来问你进度怎么样，还调侃你：再失败，就不用做了，先找女朋友...", "tags": ["实验室"] },
+      "choices": [
+        { "id": "choice_1", "text": "笑着吐槽实验太难，然后请教导师问题", "hint": "主动求助", "result": { "text": "导师耐心指导你，实验终于成功！吐槽缓解压力，和导师关系更好了", "effects": { "network": 5, "happiness": 3, "gpa": 0.1 } } },
+        { "id": "choice_2", "text": "沉默不语，继续埋头做实验", "hint": "闷头苦干", "result": { "text": "自己摸索出实验问题，实验成功！但心里压抑，导师觉得你不够主动...", "effects": { "happiness": -3, "network": -1, "gpa": 0.1 } } }
+      ]
+    },
+    {
+      "id": "event_life_004",
+      "title": "水课座位抉择",
+      "trigger": { "slots": ["study", "leisure"], "probability": 0.3, "conditions": {} },
+      "location": { "name": "西教学区", "coords": [30.3100, 120.0820], "icon": "📖" },
+      "scene": { "text": "水课，前四排没有人坐，此时你纠结坐哪里...", "tags": ["水课", "座位"] },
+      "choices": [
+        { "id": "choice_1", "text": "坐在第四排", "hint": "最危险的地方最安全", "result": { "text": "老师采取了敌退我进策略，夸叽一下坐到了第五排桌子上开始讲课。你暗自庆幸自己的决定", "effects": { "happiness": 5 } } },
+        { "id": "choice_2", "text": "和别人一样，坐在第5排", "hint": "随大流", "result": { "text": "老师坐在你旁边的桌子上。你紧张且认真地听水课老师讲他出国的经历和感情生活...", "effects": { "happiness": -2, "network": 3 } } }
+      ]
+    },
+    {
+      "id": "event_life_005",
+      "title": "拿外卖事件",
+      "trigger": { "slots": ["leisure", "health"], "probability": 0.25, "conditions": {} },
+      "location": { "name": "外卖柜", "coords": [30.3050, 120.0860], "icon": "📦" },
+      "scene": { "text": "点完外卖后，外卖小哥打来电话：外卖给您放在三号柜上了。此时你如何回复...", "tags": ["外卖", "外卖柜"] },
+      "choices": [
+        { "id": "choice_1", "text": "嗯嗯嗯好的，谢谢。帮我拍张照片", "hint": "确认位置", "result": { "text": "发现外卖真的在三号柜上面。你因为身高不够，蹦着拿外卖时把旁边的外卖带落到地上...", "effects": { "happiness": -8, "network": -3, "money": -30 } } },
+        { "id": "choice_2", "text": "好的，告诉我在柜子的哪个仓口", "hint": "问清楚", "result": { "text": "外卖小哥说柜子口满了，你表示够不到，小哥给你放在下面了。成功吃到美味的外卖", "effects": { "happiness": 5, "body": 3 } } }
+      ]
+    }
+  ]
+}

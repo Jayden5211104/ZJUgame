@@ -1,0 +1,158 @@
+/**
+ * 玻璃拟态主题
+ * Glass Morphism Theme
+ */
+
+/* ========================================
+   主题变量
+   ======================================== */
+:root[data-theme="glass"] {
+    /* 主题色 */
+    --color-primary: #00d4ff;
+    --color-secondary: #a855f7;
+    --color-accent: #ff6b6b;
+
+    /* 背景渐变 */
+    --bg-gradient: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    --gradient-primary: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+
+    /* 玻璃效果 */
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --glass-dark-bg: rgba(0, 0, 0, 0.3);
+    --glass-dark-border: rgba(255, 255, 255, 0.1);
+
+    /* 字体 */
+    --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-size-base: 16px;
+
+    /* 圆角 */
+    --border-radius: 16px;
+    --border-radius-sm: 12px;
+    --border-radius-lg: 24px;
+
+    /* 阴影 */
+    --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.2);
+    --shadow-hover: 0 10px 30px rgba(0, 212, 255, 0.4);
+}
+
+/* ========================================
+   背景样式
+   ======================================== */
+body[data-theme="glass"] {
+    background: var(--bg-gradient);
+    font-family: var(--font-family);
+}
+
+/* 动态背景光球 */
+body[data-theme="glass"]::before {
+    content: '';
+    position: fixed;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(0, 212, 255, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(168, 85, 247, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 40% 80%, rgba(255, 107, 107, 0.05) 0%, transparent 50%);
+    animation: bgFlow 20s ease-in-out infinite;
+    pointer-events: none;
+    z-index: -1;
+}
+
+@keyframes bgFlow {
+    0%, 100% { transform: translate(0, 0) rotate(0deg); }
+    33% { transform: translate(-5%, 5%) rotate(120deg); }
+    66% { transform: translate(5%, -5%) rotate(240deg); }
+}
+
+/* ========================================
+   玻璃卡片组件
+   ======================================== */
+body[data-theme="glass"] .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-glass);
+}
+
+body[data-theme="glass"] .glass-dark {
+    background: var(--glass-dark-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-dark-border);
+    border-radius: var(--border-radius);
+}
+
+/* ========================================
+   按钮样式
+   ======================================== */
+body[data-theme="glass"] .start-btn,
+body[data-theme="glass"] .week-start-btn,
+body[data-theme="glass"] .result-continue-btn,
+body[data-theme="glass"] .next-week-btn,
+body[data-theme="glass"] .restart-btn {
+    background: var(--gradient-primary);
+    border: none;
+    border-radius: 30px;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+body[data-theme="glass"] .start-btn:hover,
+body[data-theme="glass"] .week-start-btn:hover,
+body[data-theme="glass"] .result-continue-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* ========================================
+   选项按钮
+   ======================================== */
+body[data-theme="glass"] .choice-btn {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--border-radius-sm);
+    transition: all 0.3s ease;
+}
+
+body[data-theme="glass"] .choice-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateX(8px);
+    border-color: var(--color-primary);
+}
+
+/* ========================================
+   状态栏样式
+   ======================================== */
+body[data-theme="glass"] .stat-fill-mini.hair {
+    background: linear-gradient(90deg, #ff6b6b, #feca57);
+}
+body[data-theme="glass"] .stat-fill-mini.body {
+    background: linear-gradient(90deg, #00d4ff, #0099ff);
+}
+body[data-theme="glass"] .stat-fill-mini.gpa {
+    background: linear-gradient(90deg, #5f27cd, #a55eea);
+}
+body[data-theme="glass"] .stat-fill-mini.happiness {
+    background: linear-gradient(90deg, #00d2d3, #54a0ff);
+}
+body[data-theme="glass"] .stat-fill-mini.network {
+    background: linear-gradient(90deg, #ff9ff3, #f368e0);
+}
+
+/* ========================================
+   标题渐变
+   ======================================== */
+body[data-theme="glass"] .game-title,
+body[data-theme="glass"] .week-start-title,
+body[data-theme="glass"] .week-num {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}

@@ -1,0 +1,480 @@
+/**
+ * ZJU Simulator - Component Styles
+ * Status bar, cards, progress bars, and UI components
+ */
+
+/* Status Bar */
+#status-bar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    padding: 12px 24px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.stat-icon {
+    font-size: 18px;
+}
+
+.stat-value {
+    font-size: 13px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.stat-bar-mini {
+    width: 45px;
+    height: 5px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.stat-fill-mini {
+    height: 100%;
+    border-radius: 3px;
+    transition: width 0.5s ease;
+}
+
+.stat-fill-mini.hair {
+    background: linear-gradient(90deg, #ff6b6b, #feca57);
+}
+
+.stat-fill-mini.body {
+    background: linear-gradient(90deg, #00d4ff, #0099ff);
+}
+
+.stat-fill-mini.gpa {
+    background: linear-gradient(90deg, #5f27cd, #a55eea);
+}
+
+.stat-fill-mini.happiness {
+    background: linear-gradient(90deg, #00d2d3, #54a0ff);
+}
+
+.stat-fill-mini.network {
+    background: linear-gradient(90deg, #ff9ff3, #f368e0);
+}
+
+/* Stat Icon Wrapper */
+.stat-icon-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    margin-right: 6px;
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.stat-item[data-stat="hair"] .stat-icon-wrapper {
+    background: radial-gradient(circle, rgba(255,107,107,0.3), transparent);
+}
+
+.stat-item[data-stat="body"] .stat-icon-wrapper {
+    background: radial-gradient(circle, rgba(0,212,255,0.3), transparent);
+}
+
+.stat-item[data-stat="gpa"] .stat-icon-wrapper {
+    background: radial-gradient(circle, rgba(165,94,234,0.3), transparent);
+}
+
+.stat-item[data-stat="happiness"] .stat-icon-wrapper {
+    background: radial-gradient(circle, rgba(0,210,211,0.3), transparent);
+}
+
+.stat-item[data-stat="network"] .stat-icon-wrapper {
+    background: radial-gradient(circle, rgba(255,159,243,0.3), transparent);
+}
+
+.stat-item[data-stat="money"] .stat-icon-wrapper {
+    background: radial-gradient(circle, rgba(255,215,0,0.3), transparent);
+}
+
+/* Time Display */
+#time-display {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    padding: 10px 16px;
+    color: #fff;
+    text-align: center;
+}
+
+#time-display .week-num {
+    font-size: 22px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #00d4ff, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#time-display .semester {
+    font-size: 11px;
+    color: rgba(255,255,255,0.7);
+}
+
+/* Week Progress */
+.week-progress {
+    position: fixed;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    padding: 16px 32px;
+    text-align: center;
+}
+
+.week-progress .day-label {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.days-row {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.day-item {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+    background: rgba(255,255,255,0.1);
+    transition: all 0.3s ease;
+}
+
+.day-item.completed {
+    background: rgba(46,204,113,0.3);
+    color: #2ecc71;
+}
+
+.day-item.current {
+    background: linear-gradient(135deg, #00d4ff, #a855f7);
+    color: #fff;
+    transform: scale(1.15);
+    box-shadow: 0 0 16px rgba(0,212,255,0.5);
+}
+
+/* Event Card */
+.event-card {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px 24px;
+    color: #fff;
+    max-height: 50vh;
+    overflow-y: auto;
+}
+
+.event-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.event-icon {
+    font-size: 36px;
+}
+
+.event-title {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.event-scene {
+    font-size: 14px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 16px;
+}
+
+.event-tags {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.event-tag {
+    padding: 3px 10px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 16px;
+    font-size: 11px;
+    color: #00d4ff;
+}
+
+.event-thumbnail {
+    width: calc(100% + 48px);
+    height: 160px;
+    object-fit: cover;
+    border-radius: 16px 16px 0 0;
+    margin: -20px -24px 20px -24px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Choice Buttons */
+.event-choices {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.choice-btn {
+    width: 100%;
+    padding: 14px 18px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 10px;
+    color: #fff;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.choice-btn:hover {
+    background: rgba(255,255,255,0.15);
+    transform: translateX(6px);
+    border-color: #00d4ff;
+}
+
+.choice-text {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.choice-hint {
+    font-size: 12px;
+    color: rgba(255,255,255,0.6);
+}
+
+/* Result Card */
+.result-card {
+    width: 100%;
+    max-width: 500px;
+    padding: 24px;
+    text-align: center;
+    color: #fff;
+}
+
+.result-text {
+    font-size: 15px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.9);
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.result-effects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.effect-item {
+    padding: 6px 14px;
+    border-radius: 18px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.effect-item.positive {
+    background: rgba(46,204,113,0.2);
+    color: #2ecc71;
+}
+
+.effect-item.negative {
+    background: rgba(231,76,60,0.2);
+    color: #e74c3c;
+}
+
+.result-continue-btn {
+    padding: 12px 40px;
+    font-size: 15px;
+    background: linear-gradient(135deg, #00d4ff, #a855f7);
+    border: none;
+    border-radius: 25px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.result-illustration {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin: 0 auto 15px auto;
+    display: block;
+    image-rendering: pixelated;
+}
+
+/* Summary Card */
+.summary-card {
+    width: 90%;
+    max-width: 480px;
+    padding: 28px;
+    text-align: center;
+    color: #fff;
+}
+
+.summary-title {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #00d4ff, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.summary-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.summary-stat {
+    padding: 14px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 10px;
+}
+
+.summary-stat .icon {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.summary-stat .value {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.summary-stat .change {
+    font-size: 11px;
+    margin-top: 3px;
+}
+
+.summary-stat .change.positive {
+    color: #2ecc71;
+}
+
+.summary-stat .change.negative {
+    color: #e74c3c;
+}
+
+.next-week-btn {
+    padding: 14px 40px;
+    font-size: 16px;
+    background: linear-gradient(135deg, #00d4ff, #a855f7);
+    border: none;
+    border-radius: 25px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.mascot-image {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin: 0 auto 10px auto;
+    display: block;
+    image-rendering: pixelated;
+}
+
+/* Map Markers - GTA Style */
+.location-marker {
+    width: 28px;
+    height: 28px;
+    background: #F3FF08;
+    border: 2px solid #000;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 0 12px rgba(243,255,8,0.6), 0 2px 6px rgba(0,0,0,0.5);
+    transition: all 0.2s;
+    z-index: 50;
+    animation: gtaPulse 2s ease-in-out infinite;
+}
+
+.location-marker:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 20px rgba(243,255,8,0.9), 0 4px 10px rgba(0,0,0,0.6);
+}
+
+.location-marker-wrapper {
+    background: transparent !important;
+    border: none !important;
+}
+
+.location-icon-container {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+.location-icon-container:hover {
+    transform: scale(1.2) translateY(-5px);
+    z-index: 100;
+}
+
+.location-pixel-icon {
+    width: 100%;
+    height: 100%;
+    image-rendering: pixelated;
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.4));
+}
+
+/* GTA Style Tooltip */
+.leaflet-tooltip {
+    background: rgba(0,0,0,0.9) !important;
+    color: #F3FF08 !important;
+    border: 1px solid #F3FF08 !important;
+    border-radius: 0 !important;
+    font-weight: bold !important;
+    text-shadow: 0 0 8px rgba(243,255,8,0.5);
+    padding: 4px 10px !important;
+}
+
+.leaflet-tooltip::before {
+    border-top-color: #F3FF08 !important;
+}
+
+/* Restart Button */
+.restart-btn {
+    padding: 14px 40px;
+    font-size: 16px;
+    background: linear-gradient(135deg, #00d4ff, #a855f7);
+    border: none;
+    border-radius: 25px;
+    color: #fff;
+    cursor: pointer;
+}

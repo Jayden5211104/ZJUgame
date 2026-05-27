@@ -1,0 +1,238 @@
+{
+  "category": "study",
+  "events": [
+    {
+      "id": "event_study_001",
+      "title": "选课彩票系统惊魂",
+      "trigger": {
+        "slots": ["study"],
+        "probability": 0.4,
+        "conditions": {
+          "week": 1,
+          "semester": "start"
+        }
+      },
+      "location": {
+        "name": "宿舍",
+        "coords": [30.3045, 120.0870],
+        "icon": "💻"
+      },
+      "scene": {
+        "text": "选课开放，你盯着彩票系统，纠结抢热门通识课《恋爱心理学》（抢课难度5颗星），还是选稳妥的《大学生心理健康》（抢课难度2颗星）...",
+        "tags": ["彩票系统", "选课"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "熬夜蹲点，抢热门通识课",
+          "hint": "赌一把",
+          "result": {
+            "text": "运气爆棚，成功抢到课！但熬夜蹲点，第二天早八迟到...",
+            "effects": {
+              "happiness": 12,
+              "hair": -6,
+              "body": -5
+            }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "不凑热闹，选稳妥的通识课",
+          "hint": "求稳",
+          "result": {
+            "text": "顺利选到课，不用熬夜。但看到同学抢到热门课，有点羡慕...",
+            "effects": {
+              "happiness": -3,
+              "network": -1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_study_002",
+      "title": "Pre鹅颈现场",
+      "trigger": {
+        "slots": ["study", "social"],
+        "probability": 0.3,
+        "conditions": {}
+      },
+      "location": {
+        "name": "东教学区",
+        "coords": [30.3095, 120.0890],
+        "icon": "🏫"
+      },
+      "scene": {
+        "text": "小组Pre展示，有组员为了拿高分，刻意堆砌工作量，还在展示时故意延长时间，抢你的发言机会...",
+        "tags": ["鹅颈", "Pre"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "展示结束后，私下和组员沟通",
+          "hint": "明确分工，避免内耗",
+          "result": {
+            "text": "组员意识到问题，后续分工明确，Pre最终拿到高分！虽然沟通时有点争执...",
+            "effects": {
+              "network": 4,
+              "happiness": -1,
+              "gpa": 0.1
+            }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "忍气吞声，敷衍完成后续任务",
+          "hint": "避免冲突",
+          "result": {
+            "text": "Pre分数一般，和组员关系变差。后续小组作业没人愿意和你组队...",
+            "effects": {
+              "network": -3,
+              "gpa": -0.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_study_003",
+      "title": "考试周刷夜抉择",
+      "trigger": {
+        "slots": ["study"],
+        "probability": 0.5,
+        "conditions": {}
+      },
+      "location": {
+        "name": "图书馆",
+        "coords": [30.3085, 120.0875],
+        "icon": "📚"
+      },
+      "scene": {
+        "text": "考试周来临，你有3门专业课要考，知识点太多记不住，纠结是熬夜刷夜复习，还是按时睡觉，第二天早起复习...",
+        "tags": ["考试周", "刷夜"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "熬夜刷夜，背知识点、刷历年真题",
+          "hint": "拼了",
+          "result": {
+            "text": "知识点记住了很多，考试发挥不错！但熬夜伤身体，第二天考试时有点犯困...",
+            "effects": {
+              "gpa": 0.2,
+              "hair": -10,
+              "body": -8
+            }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "按时睡觉，第二天早起复习",
+          "hint": "养精蓄锐",
+          "result": {
+            "text": "体力充沛，考试时状态好。但复习时间不够，有部分知识点没记住，考试丢分...",
+            "effects": {
+              "happiness": 2,
+              "body": 5,
+              "gpa": -0.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_study_004",
+      "title": "期中周摆烂vs内卷抉择",
+      "trigger": {
+        "slots": ["study", "leisure"],
+        "probability": 0.4,
+        "conditions": {}
+      },
+      "location": {
+        "name": "宿舍",
+        "coords": [30.3045, 120.0870],
+        "icon": "🏠"
+      },
+      "scene": {
+        "text": "期中周来临，没有期末考试那么紧张，但有多门作业和小测，室友们都在图书馆内卷，而你只想在寝室摆烂刷手机...",
+        "tags": ["期中周", "内卷"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "加入内卷大军，去图书馆赶作业",
+          "hint": "和室友一起学习",
+          "result": {
+            "text": "作业按时完成，小测发挥出色！和室友一起内卷，感情更好了。但连续久坐，有点疲惫...",
+            "effects": {
+              "network": 4,
+              "body": -3,
+              "happiness": -2,
+              "gpa": 0.1
+            }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "适度摆烂，先刷一小时手机，再赶作业",
+          "hint": "放松一下",
+          "result": {
+            "text": "刷手机放松解压，作业赶得仓促，小测丢了几分。被室友调侃期中摆烂，期末必惨",
+            "effects": {
+              "happiness": 6,
+              "body": 1,
+              "network": -1,
+              "gpa": -0.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_study_005",
+      "title": "早八普化实验课迟到",
+      "trigger": {
+        "slots": ["study"],
+        "probability": 0.25,
+        "conditions": {
+          "timeOfDay": "morning"
+        }
+      },
+      "location": {
+        "name": "实验楼",
+        "coords": [30.3088, 120.0905],
+        "icon": "🔬"
+      },
+      "scene": {
+        "text": "早八普化实验课，你迟到了。你站在门口，老师发现你迟到了，说：你才大一，6点半起床背会儿单词，吃个早饭，再过来也差不多。",
+        "tags": ["早八", "实验课"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "默不作声，找座位做实验",
+          "hint": "认怂",
+          "result": {
+            "text": "课后因为迟到被扣了平时分，心里有点委屈...",
+            "effects": {
+              "happiness": -5,
+              "gpa": -0.1
+            }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "说自己已经大四了",
+          "hint": "演技派",
+          "result": {
+            "text": "老师一愣，说：既然你大四了我就原谅你一次吧。你暗自庆幸，差点笑出来",
+            "effects": {
+              "happiness": 8,
+              "network": 2
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

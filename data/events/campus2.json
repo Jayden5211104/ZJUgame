@@ -1,0 +1,605 @@
+{
+  "category": "campus2",
+  "events": [
+    {
+      "id": "event_campus_021",
+      "title": "宿舍卫生检查",
+      "trigger": { "slots": ["life"], "probability": 0.3 },
+      "location": { "name": "宿舍", "icon": "🧹" },
+      "scene": {
+        "text": "宿管半小时后突击检查，宿舍一团糟...",
+        "tags": ["突击检查", "宿舍"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "独自疯狂收拾",
+          "hint": "一人扛",
+          "result": {
+            "text": "整洁度大增！个人责任感提升，但累到不行",
+            "effects": { "body": -8, "happiness": 5, "network": 2 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "喊室友分工",
+          "hint": "团队协作",
+          "result": {
+            "text": "效率提升！团队默契增加",
+            "effects": { "network": 8, "happiness": 3 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_022",
+      "title": "校园跑打卡捷径",
+      "trigger": { "slots": ["sports"], "probability": 0.3 },
+      "location": { "name": "操场", "icon": "🏃" },
+      "scene": {
+        "text": "校园跑APP显示今日需完成3公里，但下雨...",
+        "tags": ["代跑传说", "校园跑"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "冒雨认真跑",
+          "hint": "坚持锻炼",
+          "result": {
+            "text": "健康提升！毅力增加！但感冒了，室友送药",
+            "effects": { "body": 10, "happiness": 3, "network": 2 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "找同学代刷",
+          "hint": "走捷径",
+          "result": {
+            "text": "任务完成，但被举报了！体育分清零",
+            "effects": { "gpa": -15, "network": -10, "happiness": -10 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_023",
+      "title": "毕业照心机穿搭",
+      "trigger": { "slots": ["social"], "probability": 0.2 },
+      "location": { "name": "校园", "icon": "📸" },
+      "scene": {
+        "text": "毕业典礼当天，礼服和便服二选一...",
+        "tags": ["毕业照", "C位之争"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "穿定制礼服",
+          "hint": "隆重出场",
+          "result": {
+            "text": "魅力值大增！照片效果极佳！但撞衫了...",
+            "effects": { "network": 8, "happiness": 5, "money": -200 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "个性便服",
+          "hint": "做自己",
+          "result": {
+            "text": "独特性展现！风格吸睛，社交值上升",
+            "effects": { "network": 5, "happiness": 8 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_024",
+      "title": "期末小组作业分配",
+      "trigger": { "slots": ["study"], "probability": 0.35 },
+      "location": { "name": "图书馆", "icon": "👥" },
+      "scene": {
+        "text": "组队后，有人想划水，你负责30%任务...",
+        "tags": ["小组恩怨", "作业"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "默默做完全部",
+          "hint": "老好人",
+          "result": {
+            "text": "能力提升！老师好感度增加！但被组员白嫖，愤怒值上升",
+            "effects": { "gpa": 10, "happiness": -8, "body": -5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "公开摊牌重分",
+          "hint": "据理力争",
+          "result": {
+            "text": "团队效率提升！公平值增加！但吵架了",
+            "effects": { "gpa": 5, "network": -3, "happiness": 3 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_025",
+      "title": "校园音乐节即兴表演",
+      "trigger": { "slots": ["social"], "probability": 0.15 },
+      "location": { "name": "体育馆", "icon": "🎸" },
+      "scene": {
+        "text": "音乐节报名截止前1小时，你犹豫是否上台...",
+        "tags": ["草根逆袭", "音乐节"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "报名弹吉他唱原创歌",
+          "hint": "豁出去",
+          "result": {
+            "text": "成功！魅力暴涨，人气飙升，粉丝私信不断！",
+            "effects": { "network": 20, "happiness": 25, "hair": -3 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "当观众默默欣赏",
+          "hint": "稳妥",
+          "result": {
+            "text": "心情不错，但看到别人出彩，后悔值上升",
+            "effects": { "happiness": 5, "network": -2 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_026",
+      "title": "毕业旅行资金规划",
+      "trigger": { "slots": ["life"], "probability": 0.2 },
+      "location": { "name": "宿舍", "icon": "✈️" },
+      "scene": {
+        "text": "毕业旅行预算5000元，可选海边或山区支教...",
+        "tags": ["理想与现实", "毕业旅行"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "豪华海边游",
+          "hint": "享受生活",
+          "result": {
+            "text": "幸福感爆棚！回忆值满满！但挥霍过度，毕业租房压力大",
+            "effects": { "happiness": 30, "money": -4500, "network": 10 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "山区支教",
+          "hint": "奉献社会",
+          "result": {
+            "text": "责任感提升！人生阅历增加！遇见改变一生的孩子",
+            "effects": { "happiness": 15, "network": 15, "money": -2000, "body": -5 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_027",
+      "title": "毕业典礼惊喜彩蛋",
+      "trigger": { "slots": ["special"], "probability": 0.1 },
+      "location": { "name": "大礼堂", "icon": "🎓" },
+      "scene": {
+        "text": "校长宣布优秀毕业生可提一个请求，你站在台上...",
+        "tags": ["人生转折点", "毕业典礼"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "申请保研名额",
+          "hint": "学术之路",
+          "result": {
+            "text": "学术之路开启！未来潜力大增！导师推荐成功！",
+            "effects": { "gpa": 20, "network": 10, "happiness": 15 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "请求创业支持",
+          "hint": "创业梦",
+          "result": {
+            "text": "创业基金到手！勇气大增！校友投资成功！",
+            "effects": { "money": 5000, "happiness": 20, "network": 15 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_028",
+      "title": "食堂打饭社死现场",
+      "trigger": { "slots": ["food"], "probability": 0.3 },
+      "location": { "name": "食堂", "icon": "🍗" },
+      "scene": {
+        "text": "食堂阿姨手抖，你眼睁睁看着鸡腿掉进菜汤，犹豫是否要捞...",
+        "tags": ["打饭玄学", "食堂"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "迅速捞出鸡腿，高喊"没事还能吃！"",
+          "hint": "勇敢捞",
+          "result": {
+            "text": "获得"汤泡鸡腿"！省下5元！但被拍视频上传校园墙...",
+            "effects": { "money": 5, "network": -15, "happiness": -10 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "忍痛放弃，换一份青菜",
+          "hint": "保持体面",
+          "result": {
+            "text": "健康+3！但被阿姨补一句"小伙子真讲究"，周围同学憋笑",
+            "effects": { "body": 3, "happiness": -3, "money": -5 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_029",
+      "title": "表白墙翻车名场面",
+      "trigger": { "slots": ["social"], "probability": 0.2 },
+      "location": { "name": "宿舍", "icon": "💔" },
+      "scene": {
+        "text": "匿名投稿表白crush，手滑选成"公开发布"，全校可见...",
+        "tags": ["互联网社死", "表白墙"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "立刻删帖并装死",
+          "hint": "亡羊补牢",
+          "result": {
+            "text": "被截图转发了！宿舍群疯狂@你...",
+            "effects": { "network": -10, "happiness": -15 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "破罐破摔，公开追人",
+          "hint": "勇敢面对",
+          "result": {
+            "text": "crush接受了！好感度暴涨！",
+            "effects": { "network": 15, "happiness": 30 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_030",
+      "title": "考试传答案乌龙",
+      "trigger": { "slots": ["study"], "probability": 0.25 },
+      "location": { "name": "教学楼", "icon": "📝" },
+      "scene": {
+        "text": "考完高数，室友发微信："快传答案，急！"",
+        "tags": ["监考老师凝视", "考试"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "拍照发群，附言"仅供参考"",
+          "hint": "帮室友",
+          "result": {
+            "text": "答案正确，室友感激！但良心有点不安",
+            "effects": { "network": 8, "happiness": -3 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "装没看见，专心复习下一科",
+          "hint": "坚守原则",
+          "result": {
+            "text": "室友好感-5，但避免了风险",
+            "effects": { "network": -5, "gpa": 3, "happiness": 2 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_031",
+      "title": "帮室友带饭的灾难",
+      "trigger": { "slots": ["food"], "probability": 0.3 },
+      "location": { "name": "食堂", "icon": "🍜" },
+      "scene": {
+        "text": "室友卧床，求带麻辣烫+冰可乐，你拎着饭盒冲过宿舍楼...",
+        "tags": ["外卖杀手", "带饭"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "全程狂奔，但打翻半碗汤",
+          "hint": "速度优先",
+          "result": {
+            "text": "室友满意度-10！汤汁溅到路人，被学姐怒吼赔偿...",
+            "effects": { "network": -8, "money": -30, "body": -5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "稳中求胜，但超时20分钟",
+          "hint": "稳妥优先",
+          "result": {
+            "text": "麻辣烫变凉，室友怨气值上升！但发现室友隐藏的吃货属性",
+            "effects": { "network": -3, "happiness": 3 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_032",
+      "title": "选修课点名大冒险",
+      "trigger": { "slots": ["study"], "probability": 0.35 },
+      "location": { "name": "教学楼", "icon": "🎲" },
+      "scene": {
+        "text": "选修课老师突然要求"随机回答问题"，你正刷手机...",
+        "tags": ["课堂死神点名", "选修课"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "站起来瞎编，比如"这道题让我想到量子纠缠"",
+          "hint": "即兴发挥",
+          "result": {
+            "text": "老师被忽悠！课堂参与分+5！获得"抽象派答手"称号",
+            "effects": { "gpa": 5, "happiness": 8, "network": 3 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "假装信号差，拖延时间",
+          "hint": "拖延战术",
+          "result": {
+            "text": "同桌偷偷给答案，知识+3！",
+            "effects": { "gpa": 3, "network": 2 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_033",
+      "title": "宿舍停电的奇葩夜",
+      "trigger": { "slots": ["life"], "probability": 0.2 },
+      "location": { "name": "宿舍", "icon": "🕯️" },
+      "scene": {
+        "text": "宿舍突然停电，手机只剩10%电，走廊阴森...",
+        "tags": ["都市传说之夜", "停电"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "点蜡烛玩笔仙，体验刺激",
+          "hint": "作死一下",
+          "result": {
+            "text": "成功召唤！解锁"灵异事件亲历者"成就！但吓到尖叫，宿管来查房",
+            "effects": { "happiness": -10, "network": 5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "裹被子睡觉，保命要紧",
+          "hint": "稳妥",
+          "result": {
+            "text": "安稳度过！但次日听室友描述"走廊有诡异脚步声"，后悔值上升",
+            "effects": { "body": 5, "happiness": -3 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_034",
+      "title": "毕业照C位争夺战",
+      "trigger": { "slots": ["social"], "probability": 0.2 },
+      "location": { "name": "校园", "icon": "📷" },
+      "scene": {
+        "text": "毕业照站位，你发现C位空着，但旁边是院长...",
+        "tags": ["社交修罗场", "毕业照"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "大步流星站C位，假装自信",
+          "hint": "冲！",
+          "result": {
+            "text": "院长微笑点头！魅力值大增！",
+            "effects": { "network": 15, "happiness": 10 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "默默退到后排，保平安",
+          "hint": "低调",
+          "result": {
+            "text": "照片毫无亮点，但院长注意到你的"低调品格"，意外获得实习推荐信",
+            "effects": { "network": 8, "money": 500 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_035",
+      "title": "社团面试名场面",
+      "trigger": { "slots": ["social"], "probability": 0.25 },
+      "location": { "name": "活动中心", "icon": "🎭" },
+      "scene": {
+        "text": "戏剧社面试，要求即兴表演"失恋崩溃"，你抽到用垃圾桶当道具...",
+        "tags": ["表演艺术", "社团面试"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "激情演绎，把垃圾桶踢翻",
+          "hint": "全情投入",
+          "result": {
+            "text": "评委大笑通过！演技大增！",
+            "effects": { "network": 10, "happiness": 12 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "文静哭泣，与垃圾桶对戏",
+          "hint": "含蓄表达",
+          "result": {
+            "text": "平淡通过，但被吐槽"缺乏张力"",
+            "effects": { "network": 3, "happiness": 2 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_036",
+      "title": "期末突击复习的魔幻夜",
+      "trigger": { "slots": ["study"], "probability": 0.3 },
+      "location": { "name": "图书馆", "icon": "☕" },
+      "scene": {
+        "text": "通宵复习，第5杯咖啡下肚，开始出现幻觉...",
+        "tags": ["学术走火入魔", "期末]"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "继续硬撑，和PPT对话",
+          "hint": "拼了",
+          "result": {
+            "text": "写出神论文！教授震惊！但被室友拍下传网，社交评价两极分化",
+            "effects": { "gpa": 15, "hair": -10, "body": -10, "happiness": -5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "果断睡觉，保命要紧",
+          "hint": "休息一下",
+          "result": {
+            "text": "考试状态一般，但梦到了考点，知识理解提升",
+            "effects": { "body": 8, "gpa": 5, "happiness": 3 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_037",
+      "title": "校园跑代刷的代价",
+      "trigger": { "slots": ["sports"], "probability": 0.25 },
+      "location": { "name": "宿舍", "icon": "📱" },
+      "scene": {
+        "text": "校园跑还差10公里，室友愿代刷但收50元...",
+        "tags": ["灰色产业链", "代刷"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "咬牙答应，解决烦恼",
+          "hint": "花钱买方便",
+          "result": {
+            "text": "任务完成！但室友反水要挟...",
+            "effects": { "money": -50, "network": -8, "happiness": -5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "怒斥室友，自己跑",
+          "hint": "坚持原则",
+          "result": {
+            "text": "健康提升！诚信增加！但途中抽筋被保安送医务室",
+            "effects": { "body": 8, "happiness": 3, "network": -2 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_038",
+      "title": "毕业聚餐的尴尬酒局",
+      "trigger": { "slots": ["social"], "probability": 0.2 },
+      "location": { "name": "餐厅", "icon": "🍻" },
+      "scene": {
+        "text": "导师劝酒，你已醉，但杯还在递来...",
+        "tags": ["职场初体验", "酒局"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "豪迈干杯，表演即兴诗",
+          "hint": "放飞自我",
+          "result": {
+            "text": "导师大笑！人缘大增！但语无伦次被录像，成为校友群永久表情包",
+            "effects": { "network": 8, "happiness": -5, "body": -8 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "假装晕倒，逃避酒局",
+          "hint": "演技救命",
+          "result": {
+            "text": "成功脱身！尴尬值下降",
+            "effects": { "happiness": 5, "body": 3 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_039",
+      "title": "校园卡余额的绝望时刻",
+      "trigger": { "slots": ["life"], "probability": 0.3 },
+      "location": { "name": "食堂", "icon": "💸" },
+      "scene": {
+        "text": "校园卡只剩2元，食堂和打印店二选一...",
+        "tags": ["贫困生模拟器", "余额危机"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "买馒头充饥，忍一忍",
+          "hint": "先填肚子",
+          "result": {
+            "text": "体力恢复！但遇到"豪华套餐诱惑"，心理防线崩溃",
+            "effects": { "body": 2, "happiness": -5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "打印论文，赌明天",
+          "hint": "学业优先",
+          "result": {
+            "text": "学业进度提升！饿晕答辩时教授同情，室友投喂，解锁"生死之交"羁绊",
+            "effects": { "gpa": 8, "network": 5, "body": -5 }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_campus_040",
+      "title": "毕业旅行的魔幻队友",
+      "trigger": { "slots": ["social"], "probability": 0.2 },
+      "location": { "name": "火车站", "icon": "🚂" },
+      "scene": {
+        "text": "室友非要带唢呐去海边毕业旅行，你劝阻无效...",
+        "tags": ["社交灾难片", "毕业旅行"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "忍了，维持表面和谐",
+          "hint": "和平共处",
+          "result": {
+            "text": "旅行欢乐值+5！但室友在海滩吹《哀乐》，被保安驱逐...",
+            "effects": { "happiness": -8, "network": -5 }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "翻脸，拒绝同行",
+          "hint": "坚持立场",
+          "result": {
+            "text": "找到新队友，旅行体验大增！",
+            "effects": { "happiness": 15, "network": 5 }
+          }
+        }
+      ]
+    }
+  ]
+}

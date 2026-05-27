@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浙大模拟器 | ZJU Simulator</title>
+
+    <!-- 外部依赖 -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <!-- 样式 -->
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/modal.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/theme-glass.css" />
+    <link rel="stylesheet" href="css/theme-pixel.css" />
+
+    <!-- 配置 -->
+    <script src="js/config/constants.js"></script>
+    <script src="js/config/locations.js"></script>
+
+    <!-- 核心模块 -->
+    <script src="js/core/EventSystem.js"></script>
+    <script src="js/core/TimeSystem.js"></script>
+    <script src="js/core/GameCore.js"></script>
+    <script src="js/core/SemesterGoalSystem.js"></script>
+    <script src="js/core/EndingSystem.js"></script>
+    <script src="js/core/AIClient.js"></script>
+    <script src="js/core/AIEventBridge.js"></script>
+
+    <!-- UI 模块 -->
+    <script src="js/ui/UIManager.js"></script>
+    <script src="js/ui/MapRenderer.js"></script>
+    <script src="js/ui/EventUI.js"></script>
+    <script src="js/ui/SemesterGoalUI.js"></script>
+    <script src="js/ui/EndingUI.js"></script>
+    <script src="js/ui/ThemeManager.js"></script>
+
+    <!-- 应用入口 -->
+    <script src="js/app.js"></script>
+
+    <!-- Beginning 模块集成脚本 -->
+    <script>
+        // Beginning 模块配置
+        window.beginningConfig = null;
+
+        // 加载 beginning 配置
+        fetch('config.json')
+            .then(r => r.json())
+            .then(config => {
+                window.beginningConfig = config;
+                console.log('[Main] Beginning 配置已加载:', config.enableBeginning ? '已启用' : '未启用');
+            })
+            .catch(err => {
+                console.warn('[Main] 无法加载 config.json', err);
+            });
+
+        // 启动 beginning 模块（由 App.startGame 调用）
+        window.startBeginning = function(callback) {
+            const config = window.beginningConfig;
+            if (!config || !config.enableBeginning) {
+                console.log('[Main] Beginning 模块未启用，直接开始游戏');
+                callback(null);
+                return;
+            }
+
+            // 检查是否已有初始状态且不强制重置
+            const savedState = localStorage.getItem('zju_initial_state');
+            if (savedState && !config.forceResetBeginning) {
+                console.log('[Main] 检测到已保存的初始状态，跳过 beginning');
+                callback(JSON.parse(savedState));
+                return;
+            }
+
+            console.log('[Main] 启动 Beginning 模块');
+
+            // 加载 beginning iframe
+            document.getElementById('beginning-frame').src = config.beginningPath;
+            document.getElementById('beginning-container').style.display = 'block';
+
+            // 监听 beginning 完成事件
+            const messageHandler = (event) => {
+                if (event.data.type === 'BEGINNING_COMPLETE') {
+                    console.log('[Main] Beginning 模块完成，初始状态:', event.data.initialState);
+
+                    // 保存初始状态
+                    localStorage.setItem('zju_initial_state', JSON.stringify(event.data.initialState));
+
+                    // 隐藏 beginning
+                    document.getElementById('beginning-container').style.display = 'none';
+
+                    // 移除监听器
+                    window.removeEventListener('message', messageHandler);
+
+                    // 回调
+                    callback(event.data.initialState);
+                }
+            };
+            window.addEventListener('message', messageHandler);
+        };
+    </script>
+</head>
+<body>
+    <!-- Beginning 模块容器 (iframe) -->
+    <div id="beginning-container" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 10000; background: #000;">
+        <iframe id="beginning-frame" src="" style="width: 100%; height: 100%; border: none;"></iframe>
+    </div>
+
+    <!-- 开始屏幕 -->
+    <div id="start-screen">
+        <div class="title-particles" id="title-particles"></div>
+        <div class="game-title">浙大模拟器</div>
+        <div class="game-subtitle">能毕业就是胜利</div>
+        <div class="player-name-input-container">
+            <input type="text" id="player-name-input" placeholder="输入你的名字" maxlength="10" />
+        </div>
+        <button class="start-btn">开始挑战</button>
+        <div class="stats-preview">
+            <div class="stat-preview-item"><div class="icon">💇</div><div class="name">发量</div></div>
+            <div class="stat-preview-item"><div class="icon">💪</div><div class="name">身体</div></div>
+            <div class="stat-preview-item"><div class="icon">📊</div><div class="name">绩点</div></div>
+            <div class="stat-preview-item"><div class="icon">😊</div><div class="name">快乐</div></div>
+            <div class="stat-preview-item"><div class="icon">👥</div><div class="name">人脉</div></div>
+            <div class="stat-preview-item"><div class="icon">💰</div><div class="name">金钱</div></div>
+        </div>
+    </div>
+
+    <!-- 游戏主容器 -->
+    <div id="game-container">
+        <!-- 顶部状态栏 -->
+        <div id="status-bar" class="glass">
+            <div class="stat-item">
+                <span class="stat-icon">💇</span>
+                <div>
+                    <div class="stat-bar-mini"><div class="stat-fill-mini hair" id="hair-bar"></div></div>
+                    <span class="stat-value" id="hair-value">80%</span>
+                </div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-icon">💪</span>
+                <div>
+                    <div class="stat-bar-mini"><div class="stat-fill-mini body" id="body-bar"></div></div>
+                    <span class="stat-value" id="body-value">70%</span>
+                </div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-icon">📊</span>
+                <div>
+                    <div class="stat-bar-mini"><div class="stat-fill-mini gpa" id="gpa-bar"></div></div>
+                    <span class="stat-value" id="gpa-value">3.5</span>
+                </div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-icon">😊</span>
+                <div>
+                    <div class="stat-bar-mini"><div class="stat-fill-mini happiness" id="happiness-bar"></div></div>
+                    <span class="stat-value" id="happiness-value">75%</span>
+                </div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-icon">👥</span>
+                <div>
+                    <div class="stat-bar-mini"><div class="stat-fill-mini network" id="network-bar"></div></div>
+                    <span class="stat-value" id="network-value">60%</span>
+                </div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-icon">💰</span>
+                <span class="stat-value" id="money-value">1500</span>
+            </div>
+        </div>
+
+        <!-- 主布局 -->
+        <div class="main-layout">
+            <!-- 左侧主区域 -->
+            <div class="main-area">
+                <!-- 周开始界面 -->
+                <div id="week-start">
+                    <div class="week-start-card glass">
+                        <div class="week-start-title" id="week-start-title">第1周</div>
+                        <div class="week-start-subtitle" id="week-start-subtitle">大一·秋季学期</div>
+                        <button class="week-start-btn">开始本周</button>
+                    </div>
+                </div>
+
+                <!-- 执行阶段 -->
+                <div id="execution-phase">
+                    <!-- 等待事件提示 -->
+                    <div class="waiting-prompt" id="waiting-prompt">
+                        <div class="icon">🎯</div>
+                        <div class="text">等待今日事件...</div>
+                    </div>
+
+                    <!-- 事件卡片 -->
+                    <div class="event-card-wrapper" id="event-card-wrapper">
+                        <div class="event-card glass" id="event-card-content"></div>
+                    </div>
+
+                    <!-- 结果卡片 -->
+                    <div class="result-card-wrapper" id="result-card-wrapper">
+                        <div class="result-card glass" id="result-card-content"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 右侧边栏 -->
+            <div class="side-panel">
+                <!-- 小地图 -->
+                <div class="mini-map-container glass-dark">
+                    <div id="mini-map"></div>
+                    <button id="map-mode-btn" class="map-mode-btn" title="切换地图模式">
+                        <span class="icon">🗺️</span>
+                    </button>
+                </div>
+
+                <!-- 时间面板 -->
+                <div class="time-panel glass-dark">
+                    <div class="week-num" id="week-num">第1周</div>
+                    <div class="semester" id="semester-name">大一·秋</div>
+                    <div class="days-row">
+                        <div class="day-item" data-day="0">一</div>
+                        <div class="day-item" data-day="1">二</div>
+                        <div class="day-item" data-day="2">三</div>
+                        <div class="day-item" data-day="3">四</div>
+                        <div class="day-item" data-day="4">五</div>
+                        <div class="day-item" data-day="5">六</div>
+                        <div class="day-item" data-day="6">日</div>
+                    </div>
+                </div>
+
+                <!-- 地图模式下的事件面板 -->
+                <div class="event-floating-panel" id="event-floating-panel">
+                    <div class="event-title" id="floating-event-title">等待事件...</div>
+                    <div class="event-desc" id="floating-event-desc"></div>
+                    <div class="event-choices" id="floating-event-choices"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 周总结 -->
+    <div id="week-summary">
+        <div class="summary-card glass" id="summary-content"></div>
+    </div>
+
+    <!-- 游戏结束 -->
+    <div id="game-over">
+        <div class="game-over-icon" id="game-over-icon">💀</div>
+        <div class="game-over-title">Game Over</div>
+        <div class="game-over-subtitle" id="game-over-subtitle"></div>
+        <div class="game-over-message" id="game-over-message"></div>
+        <button class="restart-btn">重新开始</button>
+    </div>
+
+    <!-- 胜利 -->
+    <div id="victory">
+        <div class="victory-icon">🎓</div>
+        <div class="victory-title">恭喜毕业！</div>
+        <div class="victory-message" id="victory-message"></div>
+        <button class="restart-btn">再来一次</button>
+    </div>
+
+    <!-- 学期目标选择模态框 (yb功能) -->
+    <div id="semester-goal-modal">
+        <div class="goal-selection-card glass">
+            <h2>选择本学期目标</h2>
+            <p class="semester-info" id="goal-semester-info">大一·秋季学期</p>
+            <div class="goals-grid" id="goals-grid"></div>
+            <button class="confirm-goal-btn" id="confirm-goal-btn" disabled>确认选择</button>
+        </div>
+    </div>
+
+    <!-- 特殊结局模态框 (yb功能) -->
+    <div id="special-ending-modal">
+        <div class="special-ending-card glass" id="special-ending-content"></div>
+    </div>
+
+    <!-- 自定义目标创建模态框 (yb功能) -->
+    <div id="custom-goal-modal">
+        <div class="custom-goal-card glass">
+            <h2>创建自定义目标</h2>
+            <div class="custom-goal-form">
+                <div class="form-group">
+                    <label>目标名称</label>
+                    <input type="text" id="custom-goal-name" placeholder="例如: 成为编程高手" maxlength="20" />
+                </div>
+                <div class="form-group">
+                    <label>目标描述</label>
+                    <textarea id="custom-goal-desc" placeholder="描述你的目标..." maxlength="100"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>目标要求 (设置学期末需要达到的属性值)</label>
+                    <div class="requirements-grid">
+                        <div class="req-item">
+                            <span>📊 GPA ≥</span>
+                            <input type="number" id="req-gpa" min="0" max="5" step="0.1" value="3.5" />
+                        </div>
+                        <div class="req-item">
+                            <span>💪 体力 ≥</span>
+                            <input type="number" id="req-body" min="0" max="100" value="60" />
+                        </div>
+                        <div class="req-item">
+                            <span>😊 快乐 ≥</span>
+                            <input type="number" id="req-happiness" min="0" max="100" value="60" />
+                        </div>
+                        <div class="req-item">
+                            <span>👥 人脉 ≥</span>
+                            <input type="number" id="req-network" min="0" max="100" value="60" />
+                        </div>
+                        <div class="req-item">
+                            <span>💰 金钱 ≥</span>
+                            <input type="number" id="req-money" min="0" max="10000" step="100" value="2000" />
+                        </div>
+                        <div class="req-item">
+                            <span>💇 发量 ≥</span>
+                            <input type="number" id="req-hair" min="0" max="100" value="60" />
+                        </div>
+                    </div>
+                </div>
+                <div class="custom-goal-actions">
+                    <button class="cancel-custom-btn" id="cancel-custom-btn">取消</button>
+                    <button class="confirm-custom-btn" id="confirm-custom-btn">确认创建</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

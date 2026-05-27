@@ -1,0 +1,87 @@
+{
+  "version": "1.0",
+  "description": "浙大紫金港校区游戏地点（基于OSM真实坐标）",
+  "locations": [
+    {
+      "id": "library",
+      "name": "图书馆",
+      "fullName": "浙江大学基础图书馆",
+      "coords": [30.3058128, 120.0835955],
+      "icon": "📚",
+      "type": "study",
+      "description": "藏书百万，自习圣地"
+    },
+    {
+      "id": "canteen_east",
+      "name": "东区食堂",
+      "fullName": "紫金港东区食堂",
+      "coords": [30.3103801, 120.0802326],
+      "icon": "🍜",
+      "type": "food",
+      "description": "各色美食，填饱肚子"
+    },
+    {
+      "id": "canteen_west",
+      "name": "西区食堂",
+      "fullName": "紫金港西区食堂",
+      "coords": [30.3103338, 120.0794709],
+      "icon": "🍜",
+      "type": "food",
+      "description": "各色美食，填饱肚子"
+    },
+    {
+      "id": "east",
+      "name": "东教学区",
+      "fullName": "东1-东7教学楼",
+      "coords": [30.305022, 120.0833537],
+      "icon": "🏫",
+      "type": "class",
+      "description": "上课听讲，期末考试"
+    },
+    {
+      "id": "west",
+      "name": "西教学区",
+      "fullName": "西1-西4教学楼",
+      "coords": [30.3050509, 120.0796001],
+      "icon": "📖",
+      "type": "class",
+      "description": "通识课程，人文社科"
+    },
+    {
+      "id": "track",
+      "name": "田径场",
+      "fullName": "紫金港东田径场",
+      "coords": [30.3081196, 120.0788592],
+      "icon": "🏃",
+      "type": "sports",
+      "description": "体测跑步，挥洒汗水"
+    },
+    {
+      "id": "gym",
+      "name": "风雨操场",
+      "fullName": "紫金港风雨操场",
+      "coords": [30.308868, 120.0853996],
+      "icon": "🏀",
+      "type": "sports",
+      "description": "室内运动，打球健身"
+    },
+    {
+      "id": "dorm_lantian",
+      "name": "蓝田学园",
+      "fullName": "蓝田1-6舍",
+      "coords": [30.3120086, 120.0763868],
+      "icon": "🏠",
+      "type": "dorm",
+      "description": "休息睡觉，打游戏"
+    },
+    {
+      "id": "lake",
+      "name": "启真湖",
+      "fullName": "启真湖畔",
+      "coords": [30.3065899, 120.083343],
+      "icon": "🌊",
+      "type": "relax",
+      "description": "湖边散步，放松心情"
+    }
+  ]
+}

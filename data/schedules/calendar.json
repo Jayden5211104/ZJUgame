@@ -1,0 +1,95 @@
+{
+  "academicYear": {
+    "fallSemester": {
+      "start": { "month": 9, "week": 1 },
+      "end": { "month": 1, "week": 3 },
+      "specialWeeks": {
+        "military": { "weeks": [1, 2], "grade": "freshman" },
+        "midterm": { "weeks": [8, 9] },
+        "final": { "weeks": [18, 19, 20] }
+      }
+    },
+    "springSemester": {
+      "start": { "month": 2, "week": 3 },
+      "end": { "month": 7, "week": 1 },
+      "specialWeeks": {
+        "midterm": { "weeks": [8, 9] },
+        "final": { "weeks": [18, 19, 20] }
+      }
+    },
+    "winterVacation": {
+      "start": { "month": 1, "week": 4 },
+      "end": { "month": 2, "week": 2 }
+    },
+    "summerVacation": {
+      "start": { "month": 7, "week": 2 },
+      "end": { "month": 8, "week": 4 }
+    }
+  },
+  "gradeNames": {
+    "1": { "fall": "大一·秋", "spring": "大一·春" },
+    "2": { "fall": "大二·秋", "spring": "大二·春" },
+    "3": { "fall": "大三·秋", "spring": "大三·春" },
+    "4": { "fall": "大四·秋", "spring": "大四·春" }
+  },
+  "monthlyEvents": {
+    "9": ["开学", "军训", "社团招新"],
+    "10": ["国庆假期", "毅行"],
+    "11": ["期中考试"],
+    "12": ["选课周", "圣诞活动"],
+    "1": ["期末考试", "放假"],
+    "2": ["寒假", "开学"],
+    "3": ["选课周"],
+    "4": ["清明假期", "毅行"],
+    "5": ["五一假期", "期中考试"],
+    "6": ["期末考试", "毕业季"],
+    "7": ["暑假"],
+    "8": ["暑假"]
+  },
+  "weeklyEventProbability": {
+    "monday": { "base": 0.6, "bias": ["study"] },
+    "tuesday": { "base": 0.5, "bias": [] },
+    "wednesday": { "base": 0.5, "bias": [] },
+    "thursday": { "base": 0.5, "bias": [] },
+    "friday": { "base": 0.7, "bias": ["social"] },
+    "saturday": { "base": 0.8, "bias": ["leisure", "food"] },
+    "sunday": { "base": 0.6, "bias": [] }
+  },
+  "dailySchedule": {
+    "timeSlots": [
+      { "id": "morning", "name": "上午", "hours": [8, 12] },
+      { "id": "afternoon", "name": "下午", "hours": [14, 18] },
+      { "id": "evening", "name": "晚上", "hours": [19, 22] },
+      { "id": "night", "name": "深夜", "hours": [23, 2] }
+    ]
+  },
+  "gameSettings": {
+    "startYear": 2024,
+    "startMonth": 9,
+    "totalWeeks": 160,
+    "weekDuration": 7,
+    "dayAnimationSpeed": 1000,
+    "cardsPerWeek": { "min": 5, "max": 7 }
+  },
+  "deathConditions": {
+    "hair": { "threshold": 0, "message": "你的最后一根头发在通宵自习室悄然离去...辅导员建议你休学调养" },
+    "body": { "threshold": 0, "message": "体测成绩不合格，你被体育部请去喝茶后再也没回来" },
+    "gpa": { "threshold": 1.5, "consecutive": 2, "message": "连续两学期学业警告，教务处来信：建议转专业到隔壁技校" },
+    "happiness": { "threshold": 0, "message": "你决定退学回家种地，浙大的卷不适合你" },
+    "network": { "threshold": 0, "message": "你已经三个月没和人说过话，室友开始怀疑你是AI生成的" },
+    "money": { "threshold": 0, "message": "你饿着肚子倒在了去食堂的路上...最后一个念头是：学渣粽真香" }
+  },
+  "initialStats": {
+    "hair": 80,
+    "body": 70,
+    "gpa": 3.5,
+    "happiness": 75,
+    "network": 60,
+    "money": 1500
+  },
+  "monthlyIncome": {
+    "livingExpense": 1500,
+    "scholarshipChance": 0.1,
+    "scholarshipAmount": 3000
+  }
+}

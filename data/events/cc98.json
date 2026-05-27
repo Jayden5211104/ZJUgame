@@ -1,0 +1,60 @@
+{
+  "category": "cc98",
+  "events": [
+    {
+      "id": "event_cc98_001",
+      "title": "CC98论坛吵架",
+      "trigger": { "slots": ["social", "leisure"], "probability": 0.25, "conditions": {} },
+      "location": { "name": "宿舍", "coords": [30.3045, 120.0870], "icon": "💻" },
+      "scene": { "text": "你在98论坛发了一条吐槽帖子，有人在评论区反驳你，还带了脏话...", "tags": ["98论坛"] },
+      "choices": [
+        { "id": "choice_1", "text": "理性回怼，摆事实讲道理", "hint": "不骂脏话", "result": { "text": "论坛网友站在你这边，帖子点赞量暴涨！但对方持续抬杠，浪费你30分钟时间...", "effects": { "network": 8, "happiness": 5 } } },
+        { "id": "choice_2", "text": "忽略评论，删除帖子，专注做自己的事", "hint": "避免网络争吵", "result": { "text": "避免了网络争吵，节省时间。但心里有点憋屈", "effects": { "happiness": -2 } } }
+      ]
+    },
+    {
+      "id": "event_cc98_002",
+      "title": "CC98床板励志纸条热帖",
+      "trigger": { "slots": ["social", "leisure"], "probability": 0.15, "conditions": {} },
+      "location": { "name": "学生宿舍", "coords": [30.3045, 120.0870], "icon": "🏠" },
+      "scene": { "text": "你搬入新宿舍，躺下时发现上铺床板底部贴着一张泛黄的纸条，写着好好学习，天天向上，还有署名和2001年的日期...", "tags": ["床板励志纸条"] },
+      "choices": [
+        { "id": "choice_1", "text": "拍纸条照片发CC98", "hint": "分享感动", "result": { "text": "帖子快速火出圈，坛友纷纷留言共鸣，点赞量破千！", "effects": { "network": 10, "happiness": 8, "body": -2 } } },
+        { "id": "choice_2", "text": "不发帖，默默把纸条收好，当作自己的学习动力", "hint": "守住小惊喜", "result": { "text": "每天看到纸条都能提升学习动力，学习效率提高", "effects": { "happiness": 4, "gpa": 0.1 } } }
+      ]
+    },
+    {
+      "id": "event_cc98_003",
+      "title": "CC98失物招领求助",
+      "trigger": { "slots": ["social"], "probability": 0.2, "conditions": {} },
+      "location": { "name": "校园内", "coords": [30.3070, 120.0860], "icon": "🎒" },
+      "scene": { "text": "你在校园里丢失了装有钱包和校园卡的书包，急着找回，纠结是在CC98论坛发失物招领帖，还是直接去后勤挂失...", "tags": ["CC98失物招领"] },
+      "choices": [
+        { "id": "choice_1", "text": "快速拍现场照片，发CC98失物招领帖", "hint": "寻求坛友帮助", "result": { "text": "热心坛友看到后联系你，成功找回书包！", "effects": { "network": 7, "happiness": 10, "money": -20 } } },
+        { "id": "choice_2", "text": "直接去后勤挂失，不发论坛帖", "hint": "走正规流程", "result": { "text": "校园卡成功挂失，避免财产损失。但书包没有找回，钱包里的现金丢失", "effects": { "body": -3, "happiness": -6, "money": -100 } } }
+      ]
+    },
+    {
+      "id": "event_cc98_004",
+      "title": "CC98闲置交易",
+      "trigger": { "slots": ["social", "leisure"], "probability": 0.25, "conditions": {} },
+      "location": { "name": "宿舍", "coords": [30.3045, 120.0870], "icon": "📚" },
+      "scene": { "text": "你在CC98论坛挂出闲置的专业课课本，标价50元，有坛友私信你砍价到30元，还要求你送货到宿舍楼下...", "tags": ["CC98闲置", "砍价"] },
+      "choices": [
+        { "id": "choice_1", "text": "答应砍价，送货到宿舍楼下", "hint": "成交", "result": { "text": "成功卖出课本，获得30元！坛友满意并给你好评", "effects": { "happiness": 5, "network": 3, "body": -2, "money": 30 } } },
+        { "id": "choice_2", "text": "拒绝砍价，要求对方自提", "hint": "坚持原则", "result": { "text": "坛友放弃购买，课本没有卖出。后续重新挂帖降价", "effects": { "happiness": -4 } } }
+      ]
+    },
+    {
+      "id": "event_cc98_005",
+      "title": "CC98树洞匿名吐槽",
+      "trigger": { "slots": ["leisure", "health"], "probability": 0.3, "conditions": {} },
+      "location": { "name": "宿舍", "coords": [30.3045, 120.0870], "icon": "🕳️" },
+      "scene": { "text": "你因为考试失利心情低落，想找人倾诉又不想暴露身份，纠结是在CC98树洞板块发匿名吐槽帖，还是自己默默消化...", "tags": ["CC98树洞", "匿名倾诉"] },
+      "choices": [
+        { "id": "choice_1", "text": "发匿名吐槽帖，倾诉考试失利的烦恼", "hint": "寻求安慰", "result": { "text": "坛友纷纷留言安慰、分享自己的失利经历，心情舒缓！", "effects": { "happiness": 6, "body": 1 } } },
+        { "id": "choice_2", "text": "自己默默消化，不发树洞帖", "hint": "独自承受", "result": { "text": "节省时间，但心情持续低落。没有获得安慰，情绪内耗", "effects": { "happiness": -5, "body": -3 } } }
+      ]
+    }
+  ]
+}

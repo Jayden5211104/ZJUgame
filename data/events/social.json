@@ -1,0 +1,60 @@
+{
+  "category": "social",
+  "events": [
+    {
+      "id": "event_social_001",
+      "title": "图书馆大声喧哗风波",
+      "trigger": { "slots": ["study"], "probability": 0.3, "conditions": {} },
+      "location": { "name": "图书馆", "coords": [30.3085, 120.0875], "icon": "📚" },
+      "scene": { "text": "你在图书馆复习考试周内容，旁边桌有同学外放视频、大声讨论Pre思路，周围人敢怒不敢言...", "tags": ["考试周", "Pre"] },
+      "choices": [
+        { "id": "choice_1", "text": "上前委婉提醒对方保持安静", "hint": "勇敢发声", "result": { "text": "对方道歉并调低音量，周围同学投来感谢的目光。", "effects": { "network": 5, "happiness": 3 } } },
+        { "id": "choice_2", "text": "忍气吞声，换去图书馆角落复习", "hint": "避免冲突", "result": { "text": "浪费10分钟找位置，复习进度变慢。但避免了冲突。", "effects": { "happiness": 1 } } }
+      ]
+    },
+    {
+      "id": "event_social_002",
+      "title": "寝室噪音两难",
+      "trigger": { "slots": ["health", "study"], "probability": 0.35, "conditions": { "timeOfDay": "night" } },
+      "location": { "name": "学生宿舍", "coords": [30.3045, 120.0870], "icon": "🏠" },
+      "scene": { "text": "晚上11点，室友还在大声打游戏、和朋友语音聊天，你明天有早八，且要赶一份大作业的ddl...", "tags": ["ddl", "大作业"] },
+      "choices": [
+        { "id": "choice_1", "text": "直接和室友沟通，约定小声一点", "hint": "开诚布公", "result": { "text": "室友理解并降低音量，你顺利赶完ddl，和室友关系更融洽。", "effects": { "network": 3, "body": -2 } } },
+        { "id": "choice_2", "text": "戴上耳机，硬扛着赶作业", "hint": "默默忍耐", "result": { "text": "顺利赶完ddl，但耳机戴久了耳朵疼，心里有点委屈。", "effects": { "body": -3, "happiness": -4 } } }
+      ]
+    },
+    {
+      "id": "event_social_003",
+      "title": "毅行组队抉择",
+      "trigger": { "slots": ["social", "health"], "probability": 0.3, "conditions": {} },
+      "location": { "name": "紫金港校门", "coords": [30.3100, 120.0950], "icon": "🚶" },
+      "scene": { "text": "学校举办飘渺毅行活动，需要组队完成，同学邀请你组队，全程20公里，而你当天有一份大作业要交...", "tags": ["毅行"] },
+      "choices": [
+        { "id": "choice_1", "text": "答应组队，提前赶完大作业", "hint": "参加活动", "result": { "text": "顺利赶完大作业，和同学一起完成毅行！虽然累得像狗，但收获满满的快乐和友谊", "effects": { "network": 6, "happiness": 10, "body": -8 } } },
+        { "id": "choice_2", "text": "拒绝组队，专心赶大作业", "hint": "学业为重", "result": { "text": "大作业拿到高分，体力稳定。但错过了毅行活动，有点遗憾。", "effects": { "happiness": -4, "network": -2, "gpa": 0.1 } } }
+      ]
+    },
+    {
+      "id": "event_social_004",
+      "title": "室友约饭",
+      "trigger": { "slots": ["social", "leisure"], "probability": 0.4, "conditions": {} },
+      "location": { "name": "堕落街", "coords": [30.3100, 120.0950], "icon": "🍜" },
+      "scene": { "text": "室友说今晚去堕落街撸串，问你去不去...", "tags": ["社交", "堕落街"] },
+      "choices": [
+        { "id": "choice_1", "text": "一起去", "hint": "增进感情", "result": { "text": "吃得很开心！和室友感情更好了", "effects": { "network": 10, "happiness": 10, "money": -30 } } },
+        { "id": "choice_2", "text": "婉拒", "hint": "省钱", "result": { "text": "室友有点失望，但也理解你", "effects": { "network": -5 } } }
+      ]
+    },
+    {
+      "id": "event_social_005",
+      "title": "校园猫咪互动事件",
+      "trigger": { "slots": ["leisure", "social"], "probability": 0.35, "conditions": {} },
+      "location": { "name": "图书馆门口", "coords": [30.3085, 120.0875], "icon": "🐱" },
+      "scene": { "text": "路过图书馆门口，遇到一只超粘人的浙大流浪猫（俗称浙大小主子），围着你蹭腿要零食，你手里有刚买的面包...", "tags": ["浙大猫咪"] },
+      "choices": [
+        { "id": "choice_1", "text": "分给猫咪一小块面包，陪它玩5分钟", "hint": "猫奴本色", "result": { "text": "猫咪超粘你，被路过同学拍下发到班级群！虽然上课差点迟到，但收获满满的快乐", "effects": { "happiness": 7, "network": 3 } } },
+        { "id": "choice_2", "text": "不舍得给面包，轻轻摸一下就走", "hint": "赶时间", "result": { "text": "顺利赶上上课。但猫咪委屈地叫了一声，你心里有点愧疚...", "effects": { "happiness": -2 } } }
+      ]
+    }
+  ]
+}

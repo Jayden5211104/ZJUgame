@@ -1,0 +1,323 @@
+{
+  "timeCards": [
+    {
+      "id": "time_2h",
+      "type": "time",
+      "name": "时间块",
+      "icon": "⏰",
+      "duration": 2,
+      "description": "2小时可支配时间",
+      "allowedSlots": ["study", "social", "leisure", "health"]
+    },
+    {
+      "id": "time_3h",
+      "type": "time",
+      "name": "充裕时间",
+      "icon": "⏰",
+      "duration": 3,
+      "description": "3小时可支配时间",
+      "allowedSlots": ["study", "social", "leisure", "health"]
+    },
+    {
+      "id": "time_4h",
+      "type": "time",
+      "name": "整块时间",
+      "icon": "⏰",
+      "duration": 4,
+      "description": "4小时可支配时间，适合深度学习",
+      "allowedSlots": ["study", "social", "leisure", "health"]
+    }
+  ],
+  "eventCards": [
+    {
+      "id": "card_food_duoluojie",
+      "type": "event",
+      "name": "堕落街之约",
+      "icon": "🍗",
+      "description": "和同学约好去堕落街干饭",
+      "allowedSlots": ["social", "leisure"],
+      "triggerEvent": "event_food_002"
+    },
+    {
+      "id": "card_food_canteen",
+      "type": "event",
+      "name": "食堂探索",
+      "icon": "🍜",
+      "description": "去食堂尝试新窗口",
+      "allowedSlots": ["social", "health"],
+      "triggerEvent": "event_food_015"
+    },
+    {
+      "id": "card_cc98_browse",
+      "type": "event",
+      "name": "CC98摸鱼",
+      "icon": "💻",
+      "description": "刷一会论坛放松",
+      "allowedSlots": ["leisure"],
+      "triggerEvent": null
+    },
+    {
+      "id": "card_library_study",
+      "type": "event",
+      "name": "图书馆自习",
+      "icon": "📚",
+      "description": "去图书馆占座学习",
+      "allowedSlots": ["study"],
+      "triggerEvent": null
+    },
+    {
+      "id": "card_gym_workout",
+      "type": "event",
+      "name": "健身打卡",
+      "icon": "💪",
+      "description": "去体育馆锻炼",
+      "allowedSlots": ["health"],
+      "triggerEvent": null
+    }
+  ],
+  "taskCards": [
+    {
+      "id": "task_midterm",
+      "type": "task",
+      "name": "期中考试",
+      "icon": "📝",
+      "description": "本周必须参加期中考试",
+      "requiredSlot": "study",
+      "mandatory": true,
+      "triggerEvent": "event_study_017"
+    },
+    {
+      "id": "task_final",
+      "type": "task",
+      "name": "期末考试",
+      "icon": "📝",
+      "description": "本周必须参加期末考试",
+      "requiredSlot": "study",
+      "mandatory": true,
+      "triggerEvent": "event_study_003"
+    },
+    {
+      "id": "task_pe_test",
+      "type": "task",
+      "name": "体测周",
+      "icon": "🏃",
+      "description": "本周必须参加体育测试",
+      "requiredSlot": "health",
+      "mandatory": true,
+      "triggerEvent": null
+    },
+    {
+      "id": "task_military",
+      "type": "task",
+      "name": "军训",
+      "icon": "🎖️",
+      "description": "开学第一周军训",
+      "requiredSlot": "health",
+      "mandatory": true,
+      "triggerEvent": null
+    },
+    {
+      "id": "task_course_selection",
+      "type": "task",
+      "name": "选课周",
+      "icon": "🎰",
+      "description": "选课系统开放，必须选课",
+      "requiredSlot": "study",
+      "mandatory": true,
+      "triggerEvent": "event_study_001"
+    }
+  ],
+  "chanceCards": [
+    {
+      "id": "chance_yixing",
+      "type": "chance",
+      "name": "毅行活动",
+      "icon": "🚶",
+      "description": "飘渺毅行报名中，可选择参加",
+      "allowedSlots": ["social", "health"],
+      "canDiscard": true,
+      "triggerEvent": "event_social_010"
+    },
+    {
+      "id": "chance_club",
+      "type": "chance",
+      "name": "社团招新",
+      "icon": "🎭",
+      "description": "各社团招新中，可选择加入",
+      "allowedSlots": ["social"],
+      "canDiscard": true,
+      "triggerEvent": null
+    },
+    {
+      "id": "chance_bg",
+      "type": "chance",
+      "name": "BG邀请",
+      "icon": "🍽️",
+      "description": "同学拿奖学金请客，要去吗？",
+      "allowedSlots": ["social"],
+      "canDiscard": true,
+      "triggerEvent": "event_social_011"
+    },
+    {
+      "id": "chance_cc98_event",
+      "type": "chance",
+      "name": "邂逅斯年",
+      "icon": "💝",
+      "description": "CC98相亲活动报名中",
+      "allowedSlots": ["social"],
+      "canDiscard": true,
+      "triggerEvent": "event_cc98_022"
+    },
+    {
+      "id": "chance_lecture",
+      "type": "chance",
+      "name": "名师讲座",
+      "icon": "🎤",
+      "description": "图书馆有名师讲座，可选择参加",
+      "allowedSlots": ["study", "social"],
+      "canDiscard": true,
+      "triggerEvent": null
+    }
+  ],
+  "slotConfig": {
+    "study": {
+      "name": "学业优先",
+      "icon": "📚",
+      "description": "学分获取概率↑，压力事件概率↑",
+      "eventWeight": {
+        "study": 1.5,
+        "food": 0.8,
+        "social": 0.6,
+        "life": 0.8,
+        "cc98": 0.5,
+        "special": 0.3
+      },
+      "statModifiers": {
+        "hair": -3,
+        "body": -2
+      }
+    },
+    "social": {
+      "name": "社交活动",
+      "icon": "👥",
+      "description": "人脉事件概率↑，干饭/活动事件↑",
+      "eventWeight": {
+        "study": 0.6,
+        "food": 1.3,
+        "social": 1.5,
+        "life": 1.0,
+        "cc98": 1.2,
+        "special": 0.8
+      },
+      "statModifiers": {
+        "network": 5,
+        "money": -10
+      }
+    },
+    "leisure": {
+      "name": "休闲放松",
+      "icon": "🎮",
+      "description": "快乐恢复↑，摸鱼事件概率↑",
+      "eventWeight": {
+        "study": 0.4,
+        "food": 1.2,
+        "social": 0.8,
+        "life": 1.3,
+        "cc98": 1.4,
+        "special": 1.2
+      },
+      "statModifiers": {
+        "happiness": 8,
+        "hair": 3
+      }
+    },
+    "health": {
+      "name": "健康作息",
+      "icon": "😴",
+      "description": "体力恢复↑，养生事件概率↑",
+      "eventWeight": {
+        "study": 0.5,
+        "food": 1.0,
+        "social": 0.6,
+        "life": 1.2,
+        "cc98": 0.4,
+        "special": 0.5
+      },
+      "statModifiers": {
+        "body": 8,
+        "hair": 5,
+        "happiness": 3
+      }
+    }
+  },
+  "specialSlots": {
+    "freshman_welcome": {
+      "name": "迎新",
+      "icon": "🎉",
+      "description": "开学周特殊槽位",
+      "availableWeeks": [1]
+    },
+    "vacation_home": {
+      "name": "回家",
+      "icon": "🏠",
+      "description": "寒暑假槽位",
+      "availableMonths": [1, 2, 7, 8]
+    },
+    "vacation_intern": {
+      "name": "实习",
+      "icon": "💼",
+      "description": "寒暑假槽位",
+      "availableMonths": [1, 2, 7, 8]
+    },
+    "vacation_research": {
+      "name": "科研",
+      "icon": "🔬",
+      "description": "寒暑假槽位",
+      "availableMonths": [1, 2, 7, 8]
+    },
+    "vacation_travel": {
+      "name": "旅游",
+      "icon": "✈️",
+      "description": "寒暑假槽位",
+      "availableMonths": [1, 2, 7, 8]
+    },
+    "graduation_thesis": {
+      "name": "论文",
+      "icon": "📄",
+      "description": "毕业季槽位",
+      "availableSemester": "senior_spring"
+    },
+    "graduation_job": {
+      "name": "求职",
+      "icon": "👔",
+      "description": "毕业季槽位",
+      "availableSemester": "senior_spring"
+    },
+    "graduation_trip": {
+      "name": "毕业旅行",
+      "icon": "🎓",
+      "description": "毕业季槽位",
+      "availableSemester": "senior_spring"
+    }
+  },
+  "deckDistribution": {
+    "normal": {
+      "timeCards": { "min": 3, "max": 4 },
+      "eventCards": { "min": 1, "max": 2 },
+      "taskCards": { "min": 0, "max": 1 },
+      "chanceCards": { "min": 1, "max": 2 }
+    },
+    "examWeek": {
+      "timeCards": { "min": 2, "max": 3 },
+      "eventCards": { "min": 0, "max": 1 },
+      "taskCards": { "min": 1, "max": 2 },
+      "chanceCards": { "min": 0, "max": 1 }
+    },
+    "vacation": {
+      "timeCards": { "min": 4, "max": 5 },
+      "eventCards": { "min": 1, "max": 2 },
+      "taskCards": { "min": 0, "max": 0 },
+      "chanceCards": { "min": 2, "max": 3 }
+    }
+  }
+}

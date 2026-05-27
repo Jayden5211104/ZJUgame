@@ -1,0 +1,316 @@
+/**
+ * 像素艺术主题
+ * Pixel Art Theme
+ */
+
+/* 导入像素字体 */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* ========================================
+   主题变量
+   ======================================== */
+:root[data-theme="pixel"] {
+    /* 主题色 */
+    --color-primary: #4ecdc4;
+    --color-secondary: #a855f7;
+    --color-accent: #ffd93d;
+
+    /* 像素风格色 */
+    --pixel-bg: #1a1a2e;
+    --pixel-card: #16213e;
+    --pixel-border: #fff;
+    --pixel-shadow: #000;
+
+    /* 字体 */
+    --font-family: 'Press Start 2P', monospace;
+    --font-size-base: 10px;
+    --font-size-sm: 8px;
+    --font-size-lg: 14px;
+
+    /* 圆角（像素风格使用直角）*/
+    --border-radius: 0;
+    --border-radius-sm: 0;
+    --border-radius-lg: 0;
+
+    /* 边框宽度 */
+    --border-width: 4px;
+    --border-width-sm: 2px;
+    --border-width-lg: 6px;
+
+    /* 阴影 */
+    --shadow-pixel: 8px 8px 0 var(--pixel-shadow);
+    --shadow-pixel-hover: 12px 12px 0 var(--pixel-shadow);
+}
+
+/* ========================================
+   背景样式
+   ======================================== */
+body[data-theme="pixel"] {
+    background: var(--pixel-bg);
+    font-family: var(--font-family);
+    image-rendering: pixelated;
+    font-size: var(--font-size-base);
+}
+
+/* 扫描线效果 */
+body[data-theme="pixel"]::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: repeating-linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.1) 0px,
+        rgba(0, 0, 0, 0.1) 1px,
+        transparent 1px,
+        transparent 2px
+    );
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.3;
+}
+
+/* 星星背景 */
+body[data-theme="pixel"]::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, white, transparent),
+        radial-gradient(2px 2px at 60% 70%, white, transparent),
+        radial-gradient(1px 1px at 50% 50%, white, transparent),
+        radial-gradient(1px 1px at 80% 10%, white, transparent),
+        radial-gradient(2px 2px at 90% 60%, white, transparent),
+        radial-gradient(1px 1px at 33% 80%, white, transparent);
+    background-size: 200% 200%;
+    animation: stars 4s ease-in-out infinite;
+    pointer-events: none;
+    z-index: -1;
+    opacity: 0.5;
+}
+
+@keyframes stars {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 0.6; }
+}
+
+/* ========================================
+   像素卡片组件
+   ======================================== */
+body[data-theme="pixel"] .glass,
+body[data-theme="pixel"] .glass-dark {
+    background: var(--pixel-card);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border: var(--border-width) solid var(--pixel-border);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-pixel);
+}
+
+/* 内阴影效果 */
+body[data-theme="pixel"] .glass::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: var(--border-width-sm) solid;
+    border-color: #0f3460 #1a3a5c #1a3a5c #0f3460;
+    pointer-events: none;
+}
+
+/* ========================================
+   按钮样式
+   ======================================== */
+body[data-theme="pixel"] .start-btn,
+body[data-theme="pixel"] .week-start-btn,
+body[data-theme="pixel"] .result-continue-btn,
+body[data-theme="pixel"] .next-week-btn,
+body[data-theme="pixel"] .restart-btn {
+    background: var(--pixel-card);
+    border: var(--border-width) solid var(--pixel-border);
+    border-radius: var(--border-radius);
+    color: #fff;
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    cursor: pointer;
+    transition: all 0.1s ease;
+    box-shadow: var(--shadow-pixel);
+}
+
+body[data-theme="pixel"] .start-btn:hover,
+body[data-theme="pixel"] .week-start-btn:hover,
+body[data-theme="pixel"] .result-continue-btn:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: var(--shadow-pixel-hover);
+}
+
+body[data-theme="pixel"] .start-btn:active,
+body[data-theme="pixel"] .week-start-btn:active,
+body[data-theme="pixel"] .result-continue-btn:active {
+    transform: translate(4px, 4px);
+    box-shadow: 4px 4px 0 var(--pixel-shadow);
+}
+
+/* ========================================
+   选项按钮
+   ======================================== */
+body[data-theme="pixel"] .choice-btn {
+    background: #1a1a2e;
+    border: var(--border-width-sm) solid #444;
+    border-color: #666 #333 #333 #666;
+    border-radius: var(--border-radius);
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    transition: all 0.1s ease;
+}
+
+body[data-theme="pixel"] .choice-btn:hover {
+    background: #2a2a4e;
+    border-color: var(--color-primary);
+    transform: translateX(8px);
+}
+
+body[data-theme="pixel"] .choice-btn:active {
+    transform: translateX(8px) translateY(2px);
+}
+
+/* ========================================
+   状态栏样式 - 像素条
+   ======================================== */
+body[data-theme="pixel"] #status-bar {
+    background: #000;
+    border-bottom: var(--border-width) solid #333;
+    border-radius: 0;
+}
+
+body[data-theme="pixel"] .stat-item {
+    background: #111;
+    border: var(--border-width-sm) solid;
+    border-color: #444 #222 #222 #444;
+    padding: 8px 12px;
+}
+
+body[data-theme="pixel"] .stat-bar-mini {
+    background: #222;
+    border: 1px solid #111;
+    border-radius: 0;
+}
+
+body[data-theme="pixel"] .stat-fill-mini {
+    border-radius: 0;
+}
+
+body[data-theme="pixel"] .stat-fill-mini.hair { background: #ff6b6b; }
+body[data-theme="pixel"] .stat-fill-mini.body { background: #4ecdc4; }
+body[data-theme="pixel"] .stat-fill-mini.gpa { background: #a855f7; }
+body[data-theme="pixel"] .stat-fill-mini.happiness { background: #ffd93d; }
+body[data-theme="pixel"] .stat-fill-mini.network { background: #ff6b9d; }
+
+/* ========================================
+   文字样式
+   ======================================== */
+body[data-theme="pixel"] .game-title {
+    font-family: var(--font-family);
+    text-shadow: 4px 4px 0 var(--pixel-shadow);
+    background: none;
+    -webkit-text-fill-color: var(--color-accent);
+    color: var(--color-accent);
+}
+
+body[data-theme="pixel"] .game-subtitle,
+body[data-theme="pixel"] .week-start-subtitle {
+    font-family: var(--font-family);
+    font-size: var(--font-size-sm);
+}
+
+body[data-theme="pixel"] .week-start-title,
+body[data-theme="pixel"] .week-num {
+    font-family: var(--font-family);
+    text-shadow: 3px 3px 0 var(--pixel-shadow);
+    background: none;
+    -webkit-text-fill-color: var(--color-accent);
+    color: var(--color-accent);
+}
+
+/* ========================================
+   事件卡片
+   ======================================== */
+body[data-theme="pixel"] .event-card {
+    position: relative;
+}
+
+body[data-theme="pixel"] .event-header {
+    background: linear-gradient(180deg, #2d4a6f 0%, #1a3a5c 100%);
+    border-bottom: var(--border-width) solid var(--pixel-border);
+}
+
+body[data-theme="pixel"] .event-icon {
+    image-rendering: pixelated;
+}
+
+body[data-theme="pixel"] .event-title {
+    font-family: var(--font-family);
+    font-size: var(--font-size-lg);
+}
+
+body[data-theme="pixel"] .event-scene,
+body[data-theme="pixel"] .choice-text,
+body[data-theme="pixel"] .result-text {
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    line-height: 2;
+}
+
+/* ========================================
+   时间面板
+   ======================================== */
+body[data-theme="pixel"] .time-panel {
+    background: var(--pixel-card);
+    border: var(--border-width) solid var(--pixel-border);
+    box-shadow: var(--shadow-pixel);
+}
+
+body[data-theme="pixel"] .day-item {
+    border-radius: 0;
+    background: #1a1a2e;
+    border: var(--border-width-sm) solid #333;
+    font-family: var(--font-family);
+    font-size: var(--font-size-sm);
+}
+
+body[data-theme="pixel"] .day-item.current {
+    background: var(--color-accent);
+    border-color: #f39c12;
+    color: #000;
+    animation: pixelBlink 0.5s ease-in-out infinite;
+}
+
+@keyframes pixelBlink {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+/* ========================================
+   特效调整
+   ======================================== */
+body[data-theme="pixel"] .effect-item {
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    border-radius: 0;
+    border: var(--border-width-sm) solid;
+}
+
+body[data-theme="pixel"] .effect-item.positive {
+    border-color: #27ae60;
+}
+
+body[data-theme="pixel"] .effect-item.negative {
+    border-color: #c0392b;
+}

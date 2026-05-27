@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+.env
+*.log
+*.pyc
+CLAUDE.local.md
+CLAUDE.md
+docs/
+run.sh
+map_source/

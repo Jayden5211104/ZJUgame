@@ -1,0 +1,78 @@
+{
+  "endings": [
+    {
+      "id": "research_graduate",
+      "name": "学术之路·保研成功",
+      "icon": "🎓",
+      "priority": 10,
+      "description": "在王教授的推荐下,你成功保研到心仪的学校,继续深造",
+      "requirements": {
+        "gpa": 3.9,
+        "flags": ["research_path", "professor_recommendation"],
+        "npcAffinity": {
+          "professor_wang": 60
+        }
+      },
+      "endingText": "四年的努力没有白费。在王教授的推荐信帮助下,你成功保研到了理想的学校。毕业典礼上,教授欣慰地对你说:'我就知道你能行。'学术的道路还很长,但你已经做好了准备。"
+    },
+    {
+      "id": "social_elite",
+      "name": "社交达人·offer收割机",
+      "icon": "💼",
+      "priority": 8,
+      "description": "凭借广泛的人脉和社团经历,你拿到了多个大厂offer",
+      "requirements": {
+        "network": 85,
+        "flags": ["club_member"],
+        "npcAffinity": {
+          "club_senior": 50,
+          "roommate_li": 60
+        }
+      },
+      "endingText": "四年的社团经历让你积累了丰富的人脉。毕业季,你轻松拿到了多个大厂的offer。社团学长在朋友圈转发了你的好消息,室友也为你高兴。你证明了,社交能力同样是一种竞争力。"
+    },
+    {
+      "id": "balanced_winner",
+      "name": "全面发展·优秀毕业生",
+      "icon": "🌟",
+      "priority": 9,
+      "description": "学习、社交、身体全面发展,获得优秀毕业生称号",
+      "requirements": {
+        "gpa": 3.7,
+        "network": 75,
+        "body": 70,
+        "happiness": 70,
+        "npcAffinity": {
+          "counselor": 60
+        }
+      },
+      "endingText": "你被评为优秀毕业生,辅导员在颁奖典礼上说你是'全面发展的典范'。回首四年,你没有遗憾——学习成绩优异,朋友遍布校园,身体健康,心态阳光。这就是最好的大学生活。"
+    },
+    {
+      "id": "happy_graduate",
+      "name": "快乐至上·无悔青春",
+      "icon": "😊",
+      "priority": 5,
+      "description": "虽然成绩一般,但你度过了快乐充实的四年",
+      "requirements": {
+        "happiness": 85,
+        "npcAffinity": {
+          "roommate_li": 70,
+          "canteen_aunt": 60
+        }
+      },
+      "endingText": "毕业那天,食堂阿姨特意给你多打了一份菜,说'以后就吃不到阿姨的手艺了'。室友拉着你拍了最后一张合照。虽然你的成绩不是最好的,但你收获了真挚的友谊和快乐的回忆。这四年,值了。"
+    },
+    {
+      "id": "normal_graduate",
+      "name": "平凡毕业·新的开始",
+      "icon": "🎒",
+      "priority": 1,
+      "description": "顺利毕业,开启人生新篇章",
+      "requirements": {
+        "gpa": 2.0
+      },
+      "endingText": "你顺利拿到了毕业证和学位证。虽然大学四年平平淡淡,但你也成长了很多。站在校门口,你回头看了一眼这个生活了四年的地方,然后坚定地走向未来。毕业不是结束,而是新的开始。"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "layers": {
+    "roads_secondary": {
+      "file": "layers/roads_secondary.geojson",
+      "count": 418
+    },
+    "roads_primary": {
+      "file": "layers/roads_primary.geojson",
+      "count": 271
+    },
+    "roads_residential": {
+      "file": "layers/roads_residential.geojson",
+      "count": 283
+    },
+    "roads_service": {
+      "file": "layers/roads_service.geojson",
+      "count": 272
+    },
+    "roads_footway": {
+      "file": "layers/roads_footway.geojson",
+      "count": 602
+    },
+    "buildings": {
+      "file": "layers/buildings.geojson",
+      "count": 798
+    },
+    "other_areas": {
+      "file": "layers/other_areas.geojson",
+      "count": 363
+    },
+    "pitch": {
+      "file": "layers/pitch.geojson",
+      "count": 71
+    },
+    "grass": {
+      "file": "layers/grass.geojson",
+      "count": 68
+    },
+    "wood": {
+      "file": "layers/wood.geojson",
+      "count": 26
+    },
+    "water": {
+      "file": "layers/water.geojson",
+      "count": 36
+    },
+    "leisure": {
+      "file": "layers/leisure.geojson",
+      "count": 32
+    }
+  },
+  "order": [
+    "water",
+    "grass",
+    "wood",
+    "leisure",
+    "pitch",
+    "buildings",
+    "roads_service",
+    "roads_footway",
+    "roads_residential",
+    "roads_secondary",
+    "roads_primary"
+  ]
+}

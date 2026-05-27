@@ -1,0 +1,242 @@
+{
+  "category": "food",
+  "events": [
+    {
+      "id": "event_food_001",
+      "title": "早八赶课干饭危机",
+      "trigger": {
+        "slots": ["social", "health"],
+        "probability": 0.3,
+        "conditions": {
+          "timeOfDay": "morning"
+        }
+      },
+      "location": {
+        "name": "教超",
+        "coords": [30.3050, 120.0865],
+        "icon": "🏪"
+      },
+      "scene": {
+        "text": "早八第一节是高数课，你起晚了，离上课只剩15分钟，路过寝室楼下教超和远处食堂，纠结如何解决早餐...",
+        "tags": ["学渣粽", "早八"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "冲去教超买学渣粽+热牛奶",
+          "hint": "快速搞定，花费5元",
+          "result": {
+            "text": "你狼吞虎咽地啃完学渣粽，准时冲进教室。室友发来消息：果然是浙大学渣的标准开局",
+            "effects": {
+              "body": 10,
+              "happiness": 5,
+              "money": -5
+            }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "硬冲食堂买早餐，赌能赶上课",
+          "hint": "豆浆油条，花费8元",
+          "result": {
+            "text": "你买了豆浆油条，路上狂奔还是迟到5分钟，被老师点名：同学，早餐很香吧？全班哄笑...",
+            "effects": {
+              "body": -5,
+              "happiness": -5,
+              "money": -8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_food_002",
+      "title": "堕落街干饭抉择",
+      "trigger": {
+        "slots": ["social", "leisure"],
+        "probability": 0.35,
+        "conditions": {
+          "timeOfDay": "evening"
+        }
+      },
+      "location": {
+        "name": "堕落街",
+        "coords": [30.3100, 120.0950],
+        "icon": "🍗"
+      },
+      "scene": {
+        "text": "晚自习结束，路过紫金港东一门堕落街，香味扑鼻，你手里只剩20元，纠结吃什么...",
+        "tags": ["浙大大鸡腿", "堕落街美食"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "买一根招牌浙大大鸡腿+可乐",
+          "hint": "放纵一下，花费15元",
+          "result": {
+            "text": "你咬下第一口鸡腿，汁水四溢，幸福感爆棚！偶遇同班同学，一起吐槽今天的课真水...",
+            "effects": {
+              "happiness": 15,
+              "body": 8,
+              "network": 3,
+              "money": -15
+            }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "吃一碗堕落街炒粉+煎蛋",
+          "hint": "实惠管饱，花费12元",
+          "result": {
+            "text": "炒粉热气腾腾，饱腹感拉满。室友调侃你太克制，不像在浙里要饭的",
+            "effects": {
+              "body": 12,
+              "happiness": -2,
+              "money": -12
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_food_003",
+      "title": "食堂订餐翻车现场",
+      "trigger": {
+        "slots": ["study", "social"],
+        "probability": 0.25,
+        "conditions": {
+          "timeOfDay": "noon"
+        }
+      },
+      "location": {
+        "name": "紫金港大食堂",
+        "coords": [30.3075, 120.0850],
+        "icon": "🍜"
+      },
+      "scene": {
+        "text": "中午下课后人太多，你在浙大后勤公众号订了一份留食的套餐，约定12点30分取餐，下课冲过去发现取餐队排了超长队伍...",
+        "tags": ["留食", "微信订餐"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "排队等取餐，放弃午休",
+          "hint": "耐心等待",
+          "result": {
+            "text": "花20分钟取到餐，套餐有点凉，口感一般。下午上课犯困，差点睡着...",
+            "effects": {
+              "happiness": -3,
+              "body": -5,
+              "money": -20
+            }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "取消订单，去麦思威买简餐",
+          "hint": "赶去图书馆占座",
+          "result": {
+            "text": "简餐虽然普通，但成功占到图书馆的好位置，下午学习效率很高",
+            "effects": {
+              "happiness": -1,
+              "money": -18
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_food_004",
+      "title": "食堂阿姨手抖惊魂",
+      "trigger": {
+        "slots": ["social", "leisure"],
+        "probability": 0.3,
+        "conditions": {}
+      },
+      "location": {
+        "name": "紫金港大食堂",
+        "coords": [30.3075, 120.0850],
+        "icon": "🍜"
+      },
+      "scene": {
+        "text": "中午去食堂打饭，你点了一份爱吃的糖醋里脊，看着阿姨勺子里满满的肉，心里狂喜，结果阿姨一勺抖三下...",
+        "tags": ["食堂阿姨手抖", "糖醋里脊"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "笑着和阿姨撒娇：阿姨多给点呗，孩子快饿晕了",
+          "hint": "尝试卖萌",
+          "result": {
+            "text": "阿姨被你逗笑，多给了一大勺肉！旁边同学投来羡慕目光，性价比拉满",
+            "effects": {
+              "happiness": 8,
+              "body": 7,
+              "network": 2,
+              "money": -16
+            }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "默默接过餐盘，不说话",
+          "hint": "接受命运",
+          "result": {
+            "text": "餐盘里只剩零星几块肉，没吃饱，下午上课容易饿，专注力下降...",
+            "effects": {
+              "happiness": -5,
+              "body": 4,
+              "money": -16
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "event_food_005",
+      "title": "外卖超时送错校区",
+      "trigger": {
+        "slots": ["leisure", "health"],
+        "probability": 0.2,
+        "conditions": {}
+      },
+      "location": {
+        "name": "宿舍楼下",
+        "coords": [30.3045, 120.0870],
+        "icon": "📦"
+      },
+      "scene": {
+        "text": "下雨天不想去食堂，你在美团点了一份堕落街的外卖，备注送紫金港校区，结果外卖员送错到玉泉校区，还超时40分钟...",
+        "tags": ["跨校区外卖", "外卖超时"]
+      },
+      "choices": [
+        {
+          "id": "choice_1",
+          "text": "联系外卖员，让他送到正确校区",
+          "hint": "耐心等待",
+          "result": {
+            "text": "外卖终于送到，虽然有点凉，但还是吃到了想吃的。外卖员道歉并送了一张优惠券",
+            "effects": {
+              "happiness": 5,
+              "body": -5,
+              "money": -30
+            }
+          }
+        },
+        {
+          "id": "choice_2",
+          "text": "直接取消订单，去寝室楼下教超买简餐",
+          "hint": "快速解决",
+          "result": {
+            "text": "节省等待时间，快速吃到简餐，虽然不好吃但填饱了肚子",
+            "effects": {
+              "happiness": -3,
+              "body": 3,
+              "money": -15
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
